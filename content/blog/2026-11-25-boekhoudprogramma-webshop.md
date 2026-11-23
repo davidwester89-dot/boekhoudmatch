@@ -2,8 +2,8 @@
 title: Boekhoudprogramma voor je webshop: koppelingen, btw en OSS
 seo_title: Boekhoudprogramma webshop: koppelingen, btw en OSS
 description: Welk boekhoudprogramma past bij je webshop? Koppelingen met Shopify en WooCommerce, btw en OSS bij verkoop in de EU, en waar je als zzp'er op let.
-date: 2026-11-20
-updated: 2026-11-20
+date: 2026-11-25
+updated: 2026-11-25
 checked: 2026-11-16
 image: boekhoudprogramma-webshop
 image_alt: Boekhoudprogramma voor je webshop: 8 van de 10 pakketten noemen een koppeling met Shopify en WooCommerce, omzetdrempel van € 10.000 per jaar voor verkoop aan particulieren in de EU, OSS-melding 1 keer per kwartaal
