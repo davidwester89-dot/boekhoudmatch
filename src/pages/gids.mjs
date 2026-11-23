@@ -33,6 +33,15 @@ function tabel(filter, { perAanbieder = false } = {}) {
 ${l.map(({ a, p }) => `<tr><th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a></th><td>${esc(p.naam)}</td><td class="n">${p.prijs === 0 ? 'gratis' : e2(p.prijs)}${a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td><td>${limieten(p)}</td><td>${BTW_L[String(p.btwAangifte)]}</td><td>${bankL(p, a)}</td><td>${yn(p.uren)}</td><td>${rvL(p, a)}</td></tr>`).join('')}
 </tbody></table></div><p>Maandprijzen bij maandbetaling, exclusief btw. <sup>*</sup> Btw niet vermeld door de aanbieder.</p>`;
 }
+// Factuurtabel (factuurprogramma-zzp, 30-11): per aanbieder het goedkoopste pakket waarmee je minstens 5 facturen per maand stuurt.
+// Alleen velden uit pakketten.js; geen factuurlimiet-kolom (limieten staan per pakket op de merkpagina's).
+function factuurtabel() {
+  const kan = (p) => !p.viaBoekhouder && (p.facturen === undefined || p.facturen >= 5);
+  const l = ALFA.map((a) => ({ a, p: a.plannen.filter(kan).sort((x, y) => x.prijs - y.prijs)[0] })).filter((r) => r.p);
+  return `<div class="table-wrap" tabindex="0" role="region" aria-label="Factuurprogramma's"><table class="data"><thead><tr><th>Aanbieder</th><th>Pakket</th><th>Prijs p/m</th><th>Boekhouding</th><th>Offertes</th><th>Bankkoppeling</th></tr></thead><tbody>
+${l.map(({ a, p }) => `<tr><th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a></th><td>${esc(p.naam)}</td><td class="n">${p.prijs === 0 ? 'gratis' : e2(p.prijs)}${p.perFactuur ? ` + ${e2(p.perFactuur)} per factuur` : ''}${a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td><td>${p.boekhouding === false ? 'Nee' : 'Ja'}</td><td>${yn(p.offertes)}</td><td>${bankL(p, a)}</td></tr>`).join('')}
+</tbody></table></div><p>Goedkoopste pakket per aanbieder waarmee je minstens 5 facturen per maand stuurt. Maandprijzen bij maandbetaling, exclusief btw, zonder tijdelijke acties. <sup>*</sup> Btw niet vermeld door de aanbieder.</p>`;
+}
 function sitBlokken(ids) {
   const s = situaties().filter((x) => !ids || ids.includes(x.id));
   return `<div class="grid cards two">${s.map((x) => `<div class="card sit"><span class="tag">${esc(x.titel)}</span><h3><a href="${vendorHref(x.top.a.id)}">${esc(x.top.a.naam)} ${esc(x.top.p.naam)}</a></h3><p class="vprice"><strong>${e2(x.top.prijs)}</strong> p/m</p><p>${esc(x.regel)}${x.alt ? ` Met je eigen boekhouder: ${esc(x.alt.a.naam)} ${esc(x.alt.p.naam)} (${e2(x.alt.prijs)} p/m plus je boekhouder).` : ''}</p></div>`).join('')}</div>`;
@@ -75,6 +84,7 @@ const cta = (q) => `<div class="actions"><a class="btn" href="/boekhoudprogramma
 function blok(line) {
   const [naam, ...args] = line.trim().split(/\s+/);
   if (naam === 'tabel') return tabel(args[0], { perAanbieder: args.includes('per-aanbieder') });
+  if (naam === 'factuurtabel') return factuurtabel();
   if (naam === 'situaties') return sitBlokken(args.length ? args : null);
   if (naam === 'voorbeelden') return voorbeelden(args.length ? args : null);
   if (naam === 'vs') return vs(args[0], args[1]);
@@ -129,7 +139,8 @@ export function gidsHub(gidsen) {
   const groepen = ['Kiezen voor jouw situatie', 'Twee aanbieders naast elkaar', 'Uitleg bij het kiezen'];
   const lijst = (g) => gidsen.filter((p) => GROEP(p.path.slice(1, -1)) === g).map((p) => `<li><a href="${p.path}"><strong>${esc(p.ogTitle)}</strong></a></li>`).join('');
   // Hubdatum is de eigen laatste bodywijziging, niet de nieuwste kind-updated (Jortt v2: niet optillen met 12-11-gidsen).
-  const GIDSEN_HUB_UPDATED = '2026-11-08';
+  // 30-11: eigen bodywijziging door de nieuwe gids /factuurprogramma-zzp/ in de lijst (en hasPart).
+  const GIDSEN_HUB_UPDATED = '2026-11-30';
   const laatste = GIDSEN_HUB_UPDATED;
   return {
     path: '/gidsen/', title: 'Gidsen over boekhoudprogramma\'s voor zzp | BoekhoudMatch', description: `Gidsen bij het kiezen van een boekhoudprogramma: per rechtsvorm, gratis, starters, btw, bank, KOR en uren. Prijzen gecontroleerd op ${fmtDate(CHECKED)}.`, crumb: 'Gidsen', og: 'vergelijken', updated: laatste, stamp: { updated: laatste },

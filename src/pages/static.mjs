@@ -160,8 +160,8 @@ export const offerte = {
   title: 'Gratis factuur en offerte maken als zzp\'er | BoekhoudMatch',
   ogTitle: 'Gratis offerte en factuur maken',
   description: 'Maak gratis een offerte of factuur met alle verplichte gegevens, ook voor KOR en btw verlegd. Zonder account: alles blijft in je eigen browser.',
-  crumb: 'Offerte en factuur maken', og: 'factuur', updated: '2026-11-26',
-  stamp: { updated: '2026-11-26' },
+  crumb: 'Offerte en factuur maken', og: 'factuur', updated: '2026-11-30',
+  stamp: { updated: '2026-11-30' },
   body: `
 <h1>Gratis offerte en factuur maken</h1>
 <p class="lead">Maak een nette offerte of factuur met alle verplichte gegevens; die gelden ook voor een <a href="/voorschotfactuur-maken/">voorschotfactuur</a>. Zonder account, en je gegevens blijven op je eigen apparaat.</p>
@@ -174,10 +174,10 @@ export const offerte = {
 </div>
 ${more('Waar worden mijn gegevens bewaard?', '<p>Alleen in je eigen browser, zodat je ze niet steeds opnieuw hoeft in te vullen. Wij ontvangen niets. Bewaar je facturen zelf minstens 7 jaar.</p>')}
 <p>Wil je factureren en boekhouden in één? <a href="/boekhoudprogramma-kiezen/">Doe de boekhoudmatch</a> of <a href="/boekhoudprogramma-vergelijken/">vergelijk alle pakketten</a>.</p>
-${volgendeStap([['Gratis boekhoudprogramma: wat krijg je wel en niet?', '/gratis-boekhoudprogramma/'], ['Boekhoudprogramma voor starters', '/boekhoudprogramma-starters/']])}
+${volgendeStap([['Gratis boekhoudprogramma: wat krijg je wel en niet?', '/gratis-boekhoudprogramma/'], ['Boekhoudprogramma voor starters', '/boekhoudprogramma-starters/'], ['Factuurprogramma voor zzp\'ers vergeleken', '/factuurprogramma-zzp/']])}
 ${slot('boekhoudsoftware', 'partnerlink boekhoudprogramma.')}
 {{related}}`,
-  schema: [Object.assign(webApp({ name: 'Offerte en factuur maken', url: SITE.domain + '/offerte-factuur-maken/', description: 'Gratis offertes en facturen maken in je browser, zonder account.' }), { dateModified: '2026-11-26' })],
+  schema: [Object.assign(webApp({ name: 'Offerte en factuur maken', url: SITE.domain + '/offerte-factuur-maken/', description: 'Gratis offertes en facturen maken in je browser, zonder account.' }), { dateModified: '2026-11-30' })], // 30-11: inlink naar /factuurprogramma-zzp/ in Volgende stap
 };
 
 export const bronnen = {
