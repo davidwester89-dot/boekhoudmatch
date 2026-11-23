@@ -182,7 +182,9 @@ export const bronnen = {
   title: 'Bronnen en cijfers 2026 | BoekhoudMatch',
   description: 'Alle bedragen en prijzen die onze tools gebruiken, met officiële bron en controledatum: inkomstenbelasting 2026, zelfstandigenaftrek, Zvw en btw.',
   crumb: 'Bronnen en cijfers', updated: '2026-11-24',
-  stamp: { checked: [CHECKED, ...PAKKETTEN.map((a) => a.gecontroleerd || PCHECKED)].sort()[0] },
+  stamp: { checked: [CHECKED, ...PAKKETTEN.map((a) => a.gecontroleerd || PCHECKED)].sort()[0], updated: '2026-11-24' },
+  // CollectionPage i.p.v. WebPage: layout heeft al Organization+WebSite, geen tweede WebPage. SEO-les 19-11: lastmod-lift vereist dateModified.
+  schema: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Bronnen en cijfers', url: SITE.domain + '/bronnen/', dateModified: '2026-11-24', inLanguage: 'nl-NL' }],
   body: `
 <h1>Bronnen en cijfers</h1>
 <p class="lead">Alle cijfers en prijzen die onze tools gebruiken, met de bron.</p>
