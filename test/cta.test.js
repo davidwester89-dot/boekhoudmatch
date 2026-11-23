@@ -29,11 +29,17 @@ test('ctaTekst: proefperiode of gratis pakket in de knop, anders Bekijk', () => 
   // Jortt: betaalde route, geen actietekst in de knop (SC B3 punt 6).
   assert.equal(ctaTekst('Jortt', { proef: 30, prijs: 0, id: 'jortt' }).tekst, 'Bekijk Jortt');
   assert.equal(ctaTekst('Jortt', { proef: 30, prijs: 0, id: 'jortt' }).gratis, false);
-  // SnelStart: neutrale bronlink, geen trial-CTA.
+  // SnelStart + de vier van 2-12: neutrale bronlink, geen trial-CTA (alleen als id is meegegeven).
   assert.equal(ctaTekst('SnelStart', { proef: 30, prijs: 15.50, id: 'snelstart' }).tekst, 'Bron: SnelStart');
   assert.equal(ctaTekst('SnelStart', { proef: 30, prijs: 15.50, id: 'snelstart' }).bron, true);
   assert.equal(bronLinkHtml('snelstart'), '<a href="https://www.snelstart.nl" rel="noopener">Bron: SnelStart</a>');
   assert.equal(NEUTRALE_BRONNEN.snelstart.href, 'https://www.snelstart.nl');
+  for (const id of ['tellow', 'moneymonk', 'rompslomp', 'silvasoft']) {
+    const c = ctaTekst(NEUTRALE_BRONNEN[id].naam, { proef: 30, prijs: 0, id });
+    assert.equal(c.tekst, `Bron: ${NEUTRALE_BRONNEN[id].naam}`);
+    assert.equal(c.bron, true);
+    assert.equal(c.gratis, false);
+  }
 });
 test('match en volgorde lezen partnerlinks nooit', () => {
   for (const f of ['src/lib/match.js', 'src/lib/situaties.mjs']) assert.doesNotMatch(readFileSync(f, 'utf8'), /partnerlinks|PARTNERLINKS/);

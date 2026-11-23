@@ -16,14 +16,19 @@ export const PARTNERLINKS = {
   eboekhouden: { url: EBOEKHOUDEN_AWIN, netwerk: 'Awin' },
 };
 
-// SnelStart (sinds Jortt v3), Informer en Exact: geen goedgekeurde betaalde partnerroute (besluit 10-11-2026). Geen CTA, geen sponsored/ref; gewone bronlink.
+// SnelStart (sinds Jortt v3), Informer en Exact (10-11-2026), plus Tellow, MoneyMonk, Rompslomp en Silvasoft (2-12-2026):
+// geen goedgekeurde betaalde partnerroute. Geen CTA, geen sponsored/ref; gewone bronlink. URL's = site uit pakketten.js.
 export const NEUTRALE_BRONNEN = {
   snelstart: { href: 'https://www.snelstart.nl', naam: 'SnelStart' },
   informer: { href: 'https://www.informer.nl', naam: 'Informer' },
   exact: { href: 'https://www.exact.com/nl', naam: 'Exact' },
+  tellow: { href: 'https://www.tellow.nl', naam: 'Tellow' },
+  moneymonk: { href: 'https://www.moneymonk.nl', naam: 'MoneyMonk' },
+  rompslomp: { href: 'https://rompslomp.nl', naam: 'Rompslomp' },
+  silvasoft: { href: 'https://www.silvasoft.nl', naam: 'Silvasoft' },
 };
 
-/** Uitgaande link naar een aanbieder: partnerlink als die er is, anders de eigen site. SnelStart/Informer/Exact: neutrale bronlink. */
+/** Uitgaande link naar een aanbieder: partnerlink als die er is, anders de eigen site. Merken in NEUTRALE_BRONNEN: neutrale bronlink. */
 export function uitgaand(aanbieder, partnerlinks = PARTNERLINKS) {
   const pl = partnerlinks[aanbieder.id];
   const partner = !!(pl && /^https:\/\//.test(pl.url));
@@ -34,7 +39,7 @@ export function uitgaand(aanbieder, partnerlinks = PARTNERLINKS) {
 }
 
 /** CTA-tekst voor een pakket: de proefperiode (volgens de aanbieder) staat in de knop zelf, zodat er geen regel onder hoeft.
- *  SnelStart/Informer/Exact: 'Bron: <merk>'. Jortt (betaalde route): 'Bekijk Jortt' (proefmetadata niet als promo renderen, SC B3 punt 6). */
+ *  Merken in NEUTRALE_BRONNEN: 'Bron: <merk>'. Jortt (betaalde route): 'Bekijk Jortt' (proefmetadata niet als promo renderen, SC B3 punt 6). */
 export function ctaTekst(kort, { proef, prijs, id } = {}) {
   if (id && NEUTRALE_BRONNEN[id]) return { gratis: false, tekst: `Bron: ${NEUTRALE_BRONNEN[id].naam}`, bron: true };
   if (id === 'jortt') return { gratis: false, tekst: 'Bekijk Jortt' };

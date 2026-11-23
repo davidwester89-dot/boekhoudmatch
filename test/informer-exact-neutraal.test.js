@@ -5,12 +5,13 @@ import { PARTNERLINKS, NEUTRALE_BRONNEN, uitgaand, ctaTekst, bronLinkHtml, partn
 import { aanbiederPages } from '../src/pages/aanbieder.mjs';
 import { layout } from '../src/layout.mjs';
 import { checked } from '../src/lib/weergave.mjs';
+import { revisieDatum } from './nuchter-datums-helper.mjs';
 
 const byId = Object.fromEntries(PAKKETTEN.map((a) => [a.id, a]));
-const ANDERE_ONBETAALD = ['moneymonk', 'rompslomp', 'tellow', 'silvasoft'];
+const NEUTRAAL_0212 = ['moneymonk', 'rompslomp', 'tellow', 'silvasoft'];
 
 test('Informer en Exact: neutrale bronlink, geen partner/CTA/sponsored/ref', () => {
-  assert.deepEqual(Object.keys(NEUTRALE_BRONNEN).sort(), ['exact', 'informer', 'snelstart']);
+  assert.deepEqual(Object.keys(NEUTRALE_BRONNEN).sort(), ['exact', 'informer', 'moneymonk', 'rompslomp', 'silvasoft', 'snelstart', 'tellow']);
   assert.equal(NEUTRALE_BRONNEN.informer.href, 'https://www.informer.nl');
   assert.equal(NEUTRALE_BRONNEN.exact.href, 'https://www.exact.com/nl');
   assert.equal(bronLinkHtml('informer'), '<a href="https://www.informer.nl" rel="noopener">Bron: Informer</a>');
@@ -32,17 +33,26 @@ test('Informer en Exact: neutrale bronlink, geen partner/CTA/sponsored/ref', () 
   }
 });
 
-test('andere vier onbetaalde merken houden de gewone CTA-fallback (geen bronlink; SnelStart is al bronlink sinds Jortt v3)', () => {
-  for (const id of ANDERE_ONBETAALD) {
+test('Tellow, MoneyMonk, Rompslomp, Silvasoft: neutrale bronlink (2-12), URL = site uit pakketten.js', () => {
+  for (const id of NEUTRAAL_0212) {
+    assert.equal(PARTNERLINKS[id], undefined, id);
     const u = uitgaand(byId[id]);
     assert.equal(u.partner, false, id);
-    assert.equal(u.bron, false, id);
-    assert.equal(u.rel, 'nofollow noopener', id);
+    assert.equal(u.bron, true, id);
+    assert.equal(u.rel, 'noopener', id);
     assert.equal(u.href, byId[id].site, id);
+    assert.equal(u.href, NEUTRALE_BRONNEN[id].href, id);
+    assert.doesNotMatch(u.href, /ref=|sponsored|[?&](si|li|wi|awinmid)=/);
+    assert.doesNotMatch(u.rel, /sponsored|nofollow/);
+    const c = ctaTekst(byId[id].naam, { proef: 30, prijs: 0, id });
+    assert.equal(c.tekst, `Bron: ${NEUTRALE_BRONNEN[id].naam}`);
+    assert.equal(c.gratis, false);
+    assert.equal(c.bron, true);
   }
-  assert.equal(ctaTekst('MoneyMonk', { proef: 30, prijs: 9, id: 'moneymonk' }).tekst, '30 dagen gratis proberen bij MoneyMonk');
-  assert.equal(ctaTekst('Rompslomp', { proef: null, prijs: 8.95, id: 'rompslomp' }).tekst, 'Bekijk Rompslomp');
-  assert.equal(ctaTekst('Tellow', { proef: null, prijs: 0, id: 'tellow' }).tekst, 'Gratis beginnen bij Tellow');
+  assert.equal(bronLinkHtml('tellow'), '<a href="https://www.tellow.nl" rel="noopener">Bron: Tellow</a>');
+  assert.equal(bronLinkHtml('moneymonk'), '<a href="https://www.moneymonk.nl" rel="noopener">Bron: MoneyMonk</a>');
+  assert.equal(bronLinkHtml('rompslomp'), '<a href="https://rompslomp.nl" rel="noopener">Bron: Rompslomp</a>');
+  assert.equal(bronLinkHtml('silvasoft'), '<a href="https://www.silvasoft.nl" rel="noopener">Bron: Silvasoft</a>');
 });
 
 test('aanbiederpagina Informer/Exact: bronlink zonder btn/sponsored/partnernoot; datums 18-11', () => {
@@ -71,21 +81,32 @@ test('aanbiederpagina Informer/Exact: bronlink zonder btn/sponsored/partnernoot;
   }
 });
 
-test('andere aanbiederpagina\'s: CTA-knop ongewijzigd (geen Bron:-vervanging)', async () => {
-  const kiezen = (await import('../src/pages/kiezen.mjs')).default;
-  for (const id of ANDERE_ONBETAALD) {
+test('aanbiederpagina Tellow/MoneyMonk/Rompslomp/Silvasoft: bronlink zonder btn/sponsored/partnernoot; datums 2-12', () => {
+  for (const id of NEUTRAAL_0212) {
     const p = aanbiederPages.find((x) => x.path === `/${id}/`);
-    assert.match(p.body, /<div class="card vendor-out"><a class="btn" href="https:\/\/[^"]+" target="_blank" rel="nofollow noopener"/, id);
-    assert.doesNotMatch(p.body, /Bron: (?:MoneyMonk|Rompslomp|Tellow|Silvasoft)/, id);
+    const html = partnerNoten(layout(p));
+    const link = bronLinkHtml(id);
+    const out = p.body.match(/<div class="card vendor-out">[\s\S]*?<\/div>/)[0];
+    assert.equal(out, `<div class="card vendor-out">${link}</div>`, id);
+    assert.doesNotMatch(out, /class="btn|ghost|data-cta|sponsored|nofollow|target="_blank"/);
+    assert.doesNotMatch(p.body, /dagen gratis proberen bij (?:MoneyMonk|Rompslomp|Tellow|Silvasoft)|Gratis beginnen bij (?:MoneyMonk|Rompslomp|Tellow|Silvasoft)|Bekijk (?:MoneyMonk|Rompslomp|Tellow|Silvasoft)/);
+    assert.equal(html.split(NOOT_HTML).length - 1, 0, id);
+    assert.equal(p.updated, revisieDatum(p.path, '2026-11-24'));
+    assert.equal(p.stamp.updated, revisieDatum(p.path, '2026-11-24'));
+    assert.equal(p.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, revisieDatum(p.path, '2026-11-24'));
   }
+});
+
+test('betaalde merken blijven partnerlink; standaarduitslag kiezen heeft bronlinks i.p.v. CTA voor de vier', async () => {
+  const kiezen = (await import('../src/pages/kiezen.mjs')).default;
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
   assert.match(mb.body, /rel="nofollow sponsored noopener"/);
 
-  // Standaarduitslag: Informer is nr. 3, dus een neutrale bronlink in de SSR; MoneyMonk (nr. 1) blijft CTA.
   assert.match(kiezen.body, /<a href="https:\/\/www\.informer\.nl" rel="noopener">Bron: Informer<\/a>/);
   assert.doesNotMatch(kiezen.body, /Bekijk Informer|proberen bij Informer/);
   assert.doesNotMatch(kiezen.body, /Bron: Exact|Bekijk Exact|proberen bij Exact/);
-  assert.match(kiezen.body, /30 dagen gratis proberen bij MoneyMonk/);
-  assert.match(kiezen.body, /Bekijk Rompslomp/);
-  assert.equal(kiezen.updated, '2026-11-24');
+  assert.match(kiezen.body, /<a href="https:\/\/www\.moneymonk\.nl" rel="noopener">Bron: MoneyMonk<\/a>/);
+  assert.match(kiezen.body, /Bron: Rompslomp/);
+  assert.doesNotMatch(kiezen.body, /30 dagen gratis proberen bij MoneyMonk|Bekijk Rompslomp|Gratis beginnen bij Tellow/);
+  assert.equal(kiezen.updated, revisieDatum('/boekhoudprogramma-kiezen/', '2026-11-24'));
 });
