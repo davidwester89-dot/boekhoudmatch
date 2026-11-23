@@ -4,7 +4,7 @@ seo_title: Gratis boekhoudprogramma zzp 2026 (en de grenzen)
 description: Welke boekhoudprogramma's zijn gratis, en wat zijn de grenzen? Gratis pakketten, starterskortingen en proefperiodes op een rij, met bron en datum.
 crumb: Gratis boekhoudprogramma
 published: 2026-10-10
-updated: 2026-11-24
+updated: 2026-11-30
 vendors: tellow, rompslomp, jortt, eboekhouden, moneymonk
 related:
 - Boekhoudprogramma voor starters | /boekhoudprogramma-starters/
@@ -27,7 +27,7 @@ Wat dat in de praktijk betekent:
 
 - **Tellow Gratis** heeft een boekhouding en een betaalrekening, maar een grens van 3 facturen, 20 uitgaven en 25 transacties per maand. Je btw-aangifte dien je bij Gratis zelf in bij de Belastingdienst; direct indienen kan vanaf Plus. Stuur je meer dan 3 facturen per maand, dan heb je Basis ({{p:tellow/basis}}) nodig.
 - **Rompslomp Starter** heeft geen maandprijs, maar per 1 november 2026 kost elke factuur € 1,50. Er is een grens van 5 uitgaven per maand en je krijgt alleen een btw-overzicht. Bij 6 facturen per maand betaal je dus € 9,00, meer dan Puur Factuur ({{p:rompslomp/puur}}).
-- **Jortt Starter** is bewust geen boekhouding: je kunt er facturen en offertes mee maken en uren bijhouden, maar geen btw-aangifte doen. Het is een factuurprogramma.
+- **Jortt Starter** is bewust geen boekhouding: je kunt er facturen en offertes mee maken en uren bijhouden, maar geen btw-aangifte doen. Het is een [factuurprogramma](/factuurprogramma-zzp/).
 
 Voor wie heel weinig facturen stuurt, kan een gratis pakket genoeg zijn. Voor een gewone zzp'er met elke maand een paar klanten is de grens snel bereikt.
 

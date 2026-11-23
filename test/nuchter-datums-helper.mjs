@@ -37,4 +37,6 @@ export const STIJL_PADEN = new Set([
 export const WEBSHOP_INLINK_PADEN = new Set(['/blog/wat-kost-een-boekhoudprogramma/']);
 // 26-11 (techronde 19-11): inlinks in bestaande zinnen (urenregistratie, bankkoppeling) en FAQ 'periodiek' (beste-zzp); eigen bodywijziging.
 export const TECH1911_PADEN = new Set(['/urenregistratie-zzp/', '/bankkoppeling-boekhoudprogramma/', '/beste-boekhoudprogramma-zzp/', '/', '/offerte-factuur-maken/']);
-export const revisieDatum = (pad, vorige) => TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;
+// 30-11 (factuurprogramma-zzp): inlink op /gratis-boekhoudprogramma/ en /offerte-factuur-maken/, en /gidsen/ (nieuwe gids in de lijst); eigen bodywijziging.
+export const FACTUUR3011_PADEN = new Set(['/gratis-boekhoudprogramma/', '/offerte-factuur-maken/', '/gidsen/']);
+export const revisieDatum = (pad, vorige) => FACTUUR3011_PADEN.has(pad) ? '2026-11-30' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;
