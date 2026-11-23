@@ -77,9 +77,10 @@ test('over: eigen datum (OVER_UPDATED) voor lastmod; SITE.updated ongewijzigd', 
 test('kiezen 2026-11-24 (Informer-bronlink in standaarduitslag); vergelijken 2026-11-26 (FAQ periodiek, techronde 19-11); partnerzin privacy blijft', async () => {
   const kiezen = (await import('../src/pages/kiezen.mjs')).default;
   const vergelijken = (await import('../src/pages/vergelijken.mjs')).default;
-  assert.equal(kiezen.updated, '2026-11-24');
-  assert.equal(kiezen.stamp.updated, '2026-11-24');
-  assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebApplication').dateModified, '2026-11-24');
+  // 1-12: neutrale bronlinks Tellow/MoneyMonk/Rompslomp/Silvasoft in de uitslag (laag op Golf 1) tillen kiezen naar de pushdag.
+  assert.equal(kiezen.updated, '2026-12-01');
+  assert.equal(kiezen.stamp.updated, '2026-12-01');
+  assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebApplication').dateModified, '2026-12-01');
   assert.equal(vergelijken.updated, '2026-11-26'); // FAQ-tekst 'periodiek' (techronde 19-11, push 26-11)
   const kSrc = readFileSync('src/pages/kiezen.mjs', 'utf8');
   const vSrc = readFileSync('src/pages/vergelijken.mjs', 'utf8');

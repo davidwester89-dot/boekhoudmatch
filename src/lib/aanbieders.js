@@ -38,6 +38,7 @@ export const REDACTIE = {
   },
   moneymonk: {
     slug: 'moneymonk', kort: 'MoneyMonk', logo: 'moneymonk', proef: 30,
+    bijgewerkt: '2026-12-01',
     sterk: 'Gratis PSD2-bankkoppeling voor al je bankrekeningen, in elk pakket.',
     zwak: 'Elk pakket heeft een omzetgrens; Basis is tot € 20.000 omzet per jaar.',
     knelt: 'Basis: max. 20 banktransacties per maand en tot € 20.000 omzet per jaar',
@@ -46,6 +47,7 @@ export const REDACTIE = {
   },
   rompslomp: {
     slug: 'rompslomp', kort: 'Rompslomp', logo: 'rompslomp', proef: null,
+    bijgewerkt: '2026-12-01',
     sterk: 'Btw-aangifte direct versturen vanaf Puur Factuur.',
     zwak: 'Automatische bankkoppeling pas vanaf Basic; Puur Factuur en Basic hebben lage limieten.',
     knelt: 'Puur Factuur: max. 8 facturen en 5 uitgaven per maand',
@@ -54,6 +56,7 @@ export const REDACTIE = {
   },
   tellow: {
     slug: 'tellow', kort: 'Tellow', logo: 'tellow', proef: null,
+    bijgewerkt: '2026-12-01',
     sterk: 'Gratis pakket met betaalrekening; Compleet heeft een boekhouder die je btw- en IB-aangifte opstelt.',
     zwak: 'Bij Gratis en Basis dien je de btw-aangifte zelf in.',
     knelt: 'Gratis: max. 3 facturen, 20 uitgaven en 25 transacties per maand',
@@ -90,6 +93,7 @@ export const REDACTIE = {
   },
   silvasoft: {
     slug: 'silvasoft', kort: 'Silvasoft', logo: 'silvasoft', proef: 30,
+    bijgewerkt: '2026-12-01',
     sterk: 'Je kiest losse modules; onbeperkt boeken en btw-aangifte met 1 klik naar de Belastingdienst.',
     zwak: 'Automatische bankkoppeling kost € 3 per bankrekening per maand.',
     knelt: 'Module Boekhouden: zonder factureren (Facturatie is € 8,95 extra)',

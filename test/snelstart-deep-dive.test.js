@@ -95,11 +95,12 @@ test('Trendbreuk E6: met offertes gewenst krijgt SnelStart inStap de offertebonu
   assert.ok(r[0].plus.includes('Offertes inbegrepen.'));
 });
 
-test('SnelStart is bronlink, geen trial-CTA; andere aanbieders ongewijzigd', () => {
+test('SnelStart is bronlink, geen trial-CTA; MoneyMonk (2-12) ook bronlink', () => {
   assert.match(p.body, /<a href="https:\/\/www\.snelstart\.nl" rel="noopener">Bron: SnelStart<\/a>/);
   assert.doesNotMatch(p.body, /30 dagen gratis proberen bij SnelStart|class="btn"[^>]*SnelStart|data-cta="(?:trial|visit)"/);
   const mm = aanbiederPages.find((x) => x.path === '/moneymonk/');
-  assert.match(mm.body, />30 dagen gratis proberen bij MoneyMonk</);
+  assert.match(mm.body, /<a href="https:\/\/www\.moneymonk\.nl" rel="noopener">Bron: MoneyMonk<\/a>/);
+  assert.doesNotMatch(mm.body, /30 dagen gratis proberen bij MoneyMonk/);
 });
 
 test('Feitenrij SnelStart: "Gratis proberen: 30 dagen" (live 10-11); filter ongewijzigd', async () => {

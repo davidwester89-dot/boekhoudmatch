@@ -39,4 +39,6 @@ export const WEBSHOP_INLINK_PADEN = new Set(['/blog/wat-kost-een-boekhoudprogram
 export const TECH1911_PADEN = new Set(['/urenregistratie-zzp/', '/bankkoppeling-boekhoudprogramma/', '/beste-boekhoudprogramma-zzp/', '/', '/offerte-factuur-maken/']);
 // 1-12 (AEO + CRO Golf 1): direct antwoord, feitenblok, FAQ's + directe CTA op 4 top-URL's.
 export const AEO_GOLF1_PADEN = new Set(['/blog/wat-kost-een-boekhoudprogramma/', '/voorschotfactuur-maken/', '/bankkoppeling-boekhoudprogramma/', '/blog/kia-2026-zzp/']);
-export const revisieDatum = (pad, vorige) => AEO_GOLF1_PADEN.has(pad) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;
+// 1-12 (onbetaalde CTA → neutrale bronlink, laag op Golf 1): Tellow, MoneyMonk, Rompslomp, Silvasoft en de matchpagina. Geen hub-lift.
+export const NEUTRAAL0112_PADEN = new Set(['/tellow/', '/moneymonk/', '/rompslomp/', '/silvasoft/', '/boekhoudprogramma-kiezen/']);
+export const revisieDatum = (pad, vorige) => (NEUTRAAL0112_PADEN.has(pad) || AEO_GOLF1_PADEN.has(pad)) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;

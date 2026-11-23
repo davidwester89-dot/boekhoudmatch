@@ -5,29 +5,15 @@
     "moneybird": "betaald",
     "jortt": "betaald",
     "snelstart": "bronlink",
-    "tellow": "onbetaalde-cta",
-    "rompslomp": "onbetaalde-cta",
+    "tellow": "bronlink",
+    "rompslomp": "bronlink",
     "informer": "bronlink",
     "exact": "bronlink",
-    "silvasoft": "onbetaalde-cta",
-    "moneymonk": "onbetaalde-cta"
+    "silvasoft": "bronlink",
+    "moneymonk": "bronlink"
   },
-  "profilesWithUnpaidCtaInTop3": 23036,
+  "profilesWithUnpaidCtaInTop3": 0,
   "snelstartUnpaidCtaInTop3": 0,
-  "byBrand": {
-    "tellow": 20493,
-    "moneymonk": 5022,
-    "rompslomp": 2444,
-    "silvasoft": 564
-  },
-  "byCombo": {
-    "moneymonk+tellow": 2645,
-    "moneymonk+rompslomp": 1430,
-    "moneymonk": 607,
-    "moneymonk+rompslomp+tellow": 340,
-    "tellow": 16776,
-    "rompslomp+tellow": 168,
-    "silvasoft+tellow": 564,
-    "rompslomp": 506
-  }
+  "byBrand": {},
+  "byCombo": {}
 }
