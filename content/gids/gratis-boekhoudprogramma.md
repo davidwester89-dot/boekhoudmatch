@@ -4,7 +4,7 @@ seo_title: Gratis boekhoudprogramma zzp 2026 (en de grenzen)
 description: Welke boekhoudprogramma's zijn gratis, en wat zijn de grenzen? Gratis pakketten, starterskortingen en proefperiodes op een rij, met bron en datum.
 crumb: Gratis boekhoudprogramma
 published: 2026-10-10
-updated: 2026-11-19
+updated: 2026-11-24
 vendors: tellow, rompslomp, jortt, eboekhouden, moneymonk
 related:
 - Boekhoudprogramma voor starters | /boekhoudprogramma-starters/

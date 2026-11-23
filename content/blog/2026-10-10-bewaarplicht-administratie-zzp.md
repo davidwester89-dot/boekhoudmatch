@@ -3,7 +3,7 @@ title: Bewaarplicht administratie als zzp'er: wat bewaar je en hoe lang?
 seo_title: Bewaarplicht administratie zzp: wat en hoe lang bewaren?
 description: Hoe lang moet je als zzp'er je administratie bewaren? Wat valt onder de bewaarplicht van 7 of 10 jaar, mag je bonnen scannen en wat als je stopt?
 date: 2026-10-10
-updated: 2026-11-19
+updated: 2026-11-24
 checked: 2026-10-10
 image: bewaarplicht-administratie-zzp
 image_alt: Infographic bewaarplicht administratie zzp: basisgegevens en overige stukken 7 jaar bewaren, gegevens over onroerende zaken en One Stop Shop 10 jaar

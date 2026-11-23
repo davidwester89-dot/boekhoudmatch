@@ -4,7 +4,7 @@ seo_title: Voorschotfactuur maken: zo doe je het als zzp'er
 description: Voorschotfactuur maken als zzp'er: wat erop moet, wanneer je btw over het voorschot betaalt en hoe je het voorschot verrekent op de eindfactuur.
 crumb: Voorschotfactuur maken
 published: 2026-11-03
-updated: 2026-11-19
+updated: 2026-11-24
 checked: 2026-11-03
 related:
 - Gratis factuur maken | /offerte-factuur-maken/

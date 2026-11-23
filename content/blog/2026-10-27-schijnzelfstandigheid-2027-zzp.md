@@ -3,7 +3,7 @@ title: Schijnzelfstandigheid zzp 2026: boetes, de € 38-grens en wat er in 2027
 seo_title: Schijnzelfstandigheid zzp 2026: boetes en de € 38-grens
 description: Schijnzelfstandigheid als zzp'er: welke boetes nu al kunnen, wat er op 1 januari 2027 verandert en wat het rechtsvermoeden onder € 38 per uur betekent.
 date: 2026-10-27
-updated: 2026-11-19
+updated: 2026-11-24
 checked: 2026-10-27
 image: schijnzelfstandigheid-zzp-2026
 image_alt: Tijdlijn schijnzelfstandigheid: naheffen vanaf 1 januari 2025, vergrijpboetes vanaf 2026, rechtsvermoeden op 31 december 2026, verzuimboetes vanaf 2027

@@ -8,19 +8,19 @@ import { join } from 'node:path';
 const fixture = mkdtempSync(join(tmpdir(), 'bm-nuchter-datums-'));
 after(() => rmSync(fixture, { recursive: true, force: true }));
 for (const file of ['build.mjs', 'package.json', 'src', 'content']) cpSync(file, join(fixture, file), { recursive: true });
-execSync('node build.mjs', { cwd: fixture, stdio: 'ignore', env: { ...process.env, BUILD_DATE: process.env.BUILD_DATE || '2026-11-19', PUSH_DATE: process.env.PUSH_DATE || '2026-11-19', SHOW_SLOTS: process.env.SHOW_SLOTS ?? '0' } });
+execSync('node build.mjs', { cwd: fixture, stdio: 'ignore', env: { ...process.env, BUILD_DATE: process.env.BUILD_DATE || '2026-11-24', PUSH_DATE: process.env.PUSH_DATE || '2026-11-24', SHOW_SLOTS: process.env.SHOW_SLOTS ?? '0' } });
 const dateFields = (h) => ({ visible: h.match(/(?:bijgewerkt|Updated)\s*(?:op\s*)?:?\s*<time[^>]*datetime="([^"]+)"/i)?.[1], ld: [...h.matchAll(/"dateModified"\s*:\s*"([^"]+)"/g)].map((m) => m[1]), og: [] });
 const readSitemap = (out) => new Map([...readFileSync(out+'/sitemap.xml','utf8').matchAll(/<loc>https?:\/\/[^/]+([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)].map((m)=>[m[1],m[2]]));
 import { STIJL_PADEN } from './nuchter-datums-helper.mjs';
-test('stijlrelease 19-11: exacte bijgewerkt-/lastmod-/dateModified-datums, uitsluitend op de vastgelegde pagina’s', () => {
+test('stijlrelease 24-11: exacte bijgewerkt-/lastmod-/dateModified-datums, uitsluitend op de vastgelegde pagina’s', () => {
   const out = join(fixture, 'dist');
   const sitemap = readSitemap(out);
   for (const pad of STIJL_PADEN) {
     const file = pad.endsWith('.html') ? out + pad : out + pad + 'index.html';
     const fields = dateFields(readFileSync(file, 'utf8'));
-    assert.equal(fields.visible, '2026-11-19', pad + ': zichtbaar');
-    assert.equal(sitemap.get(pad), '2026-11-19', pad + ': sitemap');
-    for (const date of [...fields.ld, ...fields.og]) assert.equal(date, '2026-11-19', pad + ': dateModified');
+    assert.equal(fields.visible, '2026-11-24', pad + ': zichtbaar');
+    assert.equal(sitemap.get(pad), '2026-11-24', pad + ': sitemap');
+    for (const date of [...fields.ld, ...fields.og]) assert.equal(date, '2026-11-24', pad + ': dateModified');
   }
 });
 

@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma vof 2026: wat past? | BoekhoudMatch
 description: Een boekhoudprogramma voor je vof? Welke aanbieders de vof noemen, wat het kost en waar je op let met twee of meer vennoten. Met prijs, bron en datum.
 crumb: Boekhoudprogramma vof
 published: 2026-10-10
-updated: 2026-11-19
+updated: 2026-11-24
 vendors: moneybird, jortt
 related:
 - Boekhoudprogramma voor een bv | /boekhoudprogramma-bv/

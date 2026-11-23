@@ -1,4 +1,4 @@
-// Onafhankelijke verwachting voor de stijlrelease van 19 november 2026.
+// Onafhankelijke verwachting voor de stijlrelease van 24 november 2026.
 export const STIJL_PADEN = new Set([
   "/bankkoppeling-boekhoudprogramma/",
   "/blog/bewaarplicht-administratie-zzp/",
@@ -33,4 +33,4 @@ export const STIJL_PADEN = new Set([
   "/urenregistratie-zzp/",
   "/voorschotfactuur-maken/"
 ]);
-export const revisieDatum = (pad, vorige) => STIJL_PADEN.has(pad) ? '2026-11-19' : vorige;
+export const revisieDatum = (pad, vorige) => STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;

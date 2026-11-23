@@ -3,7 +3,7 @@ title: Boekhouden als zzp'er: zo doe je het
 seo_title: Boekhouden als zzp'er: zo doe je het in 5 stappen
 description: Hoe moet je boekhouden als zzp'er? In 5 stappen: wat je bijhoudt, btw-aangifte, bewaarplicht, zakelijke rekening en een passend boekhoudprogramma.
 date: 2026-10-16
-updated: 2026-11-19
+updated: 2026-11-24
 checked: 2026-10-16
 tools: /boekhoudprogramma-kiezen/, /boekhoudprogramma-vergelijken/
 sources:

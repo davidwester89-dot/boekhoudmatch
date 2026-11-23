@@ -1,6 +1,6 @@
 // Stijlronde: uitsluitend gewijzigde pagina's (incl. clientdata) en hun L7-hubs.
 // Geen nieuwe broncontrole: publicatie- en controledatums blijven staan.
-const RELEASE_DATE = '2026-11-19';
+const RELEASE_DATE = '2026-11-24';
 const PADEN = new Set([
   "/bankkoppeling-boekhoudprogramma/",
   "/blog/bewaarplicht-administratie-zzp/",

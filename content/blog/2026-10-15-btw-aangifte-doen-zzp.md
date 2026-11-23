@@ -3,7 +3,7 @@ title: Btw-aangifte doen als zzp'er: stappenplan en deadline Q3
 seo_title: Btw-aangifte doen als zzp'er: stappenplan Q3 2026
 description: Zo doe je als zzp'er je btw-aangifte over Q3 2026: uiterlijk 31 oktober binnen, welke rubrieken je invult, hoe je betaalt en wat je doet bij een fout.
 date: 2026-10-15
-updated: 2026-11-19
+updated: 2026-11-24
 checked: 2026-10-15
 image: btw-aangifte-doen-zzp
 image_alt: Stappenplan btw-aangifte doen als zzp'er: omzet optellen, voorbelasting optellen, rubrieken 1a en 5b invullen, versturen en betalen vóór 31 oktober 2026

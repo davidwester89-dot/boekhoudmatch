@@ -4,7 +4,7 @@ seo_title: Jortt vs MoneyMonk 2026: prijs en limiet | BoekhoudMatch
 description: Jortt of MoneyMonk? Prijzen, limieten, btw-aangifte, bankkoppeling en hulp bij de IB-aangifte naast elkaar, met de uitkomst van de match. Met bron.
 crumb: Jortt vs MoneyMonk
 published: 2026-10-10
-updated: 2026-11-19
+updated: 2026-11-24
 vendors: jortt, moneymonk
 related:
 - Jortt: prijzen en pakketten | /jortt/

@@ -4,7 +4,7 @@ seo_title: KOR en boekhoudprogramma: wat heb je nodig? | BoekhoudMatch
 description: Gebruik je de kleineondernemersregeling? Wat je dan nog moet bijhouden, welke functies je niet nodig hebt en wat de match kiest zonder btw-aangifte.
 crumb: KOR en boekhoudsoftware
 published: 2026-10-10
-updated: 2026-11-19
+updated: 2026-11-24
 vendors: moneymonk, rompslomp, tellow, eboekhouden
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/

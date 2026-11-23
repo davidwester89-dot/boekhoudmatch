@@ -3,7 +3,7 @@ title: Zakelijke rekening zzp: verplicht of niet?
 seo_title: Zakelijke rekening zzp: verplicht of niet?
 description: Is een zakelijke rekening verplicht als zzp'er? Per rechtsvorm uitgelegd volgens KVK, plus wat je nodig hebt om er een te openen.
 date: 2026-10-16
-updated: 2026-11-19
+updated: 2026-11-24
 checked: 2026-10-16
 image: zakelijke-rekening-zzp
 image_alt: Schema zakelijke rekening per rechtsvorm: bij een eenmanszaak of vof meestal niet verplicht maar handig, bij een bv of nv in de praktijk wel nodig
