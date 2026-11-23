@@ -193,7 +193,7 @@ test('SEO-herstel: /gidsen/ lastmod, zichtbare datum en dateModified blijven de 
   const gidsen = gidsPages();
   const hub = gidsHub(gidsen);
   const nieuwsteKind = gidsen.map((p) => p.updated).filter(Boolean).sort().at(-1);
-  assert.equal(nieuwsteKind, '2026-11-23'); // techronde 19-11: urenregistratie + bankkoppeling (push 23-11); hub blijft eigen datum
+  assert.equal(nieuwsteKind, '2026-11-26'); // techronde 19-11: urenregistratie + bankkoppeling (push 26-11); hub blijft eigen datum
   assert.equal(hub.updated, '2026-11-08');
   assert.equal(hub.stamp.updated, '2026-11-08');
   assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-11-08');
