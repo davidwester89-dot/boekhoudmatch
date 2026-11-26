@@ -3,7 +3,7 @@ title: Wat kost een boekhoudprogramma in 2026?
 seo_title: Wat kost een boekhoudprogramma? Prijzen en limieten 2026
 description: Wat kost een boekhoudprogramma per maand? Prijzen per pakket, waar gratis en goedkope abonnementen stoppen en wanneer betalen loont. Vergelijk direct.
 date: 2026-10-17
-updated: 2026-11-25
+updated: 2026-12-01
 checked: 2026-10-17
 image: wat-kost-een-boekhoudprogramma
 image_alt: Prijsladder boekhoudprogramma per maand: gratis met strenge limieten, tot € 10 met limieten op facturen of transacties, € 10 tot € 25 voor de meeste zzp'ers en vanaf € 25 meer gebruikers en rekeningen
@@ -22,15 +22,9 @@ sources:
 - Belastingdienst: Zakelijke kosten | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/inkomstenbelasting/inkomstenbelasting_voor_ondernemers/zakelijke_kosten
 - Belastingdienst: Kleineondernemersregeling (KOR) | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/
 ---
-Wat kost een boekhoudprogramma? Je wilt je administratie op orde, maar niet maandelijks geld weggooien aan een pakket dat te groot is. Of juist te klein, zodat je na drie maanden toch moet overstappen. Goed nieuws: de prijzen zijn prima te overzien. Je moet alleen weten waar de limieten zitten.
+Een boekhoudprogramma kost in 2026 tussen € 0 en € 69,99 per maand (bij maandbetaling). Wil je als zzp'er een automatische bankkoppeling én btw-aangifte in één pakket, dan betaal je bij negen van de tien aanbieders minder dan € 25 per maand. Het goedkoopste passende pakket hangt vooral af van je aantal facturen, bonnen en banktransacties.
 
-> **Kort gezegd:** een boekhoudprogramma kost van € 0 tot zo'n € 70 per maand.
->
-> Gratis en heel goedkope pakketten hebben limieten op facturen, bonnen of banktransacties.
->
-> Kies op je aantallen facturen, bonnen en bankbetalingen, niet alleen op de prijs.
->
-> Alle pakketten naast elkaar: [boekhoudprogramma's vergelijken](/boekhoudprogramma-vergelijken/).
+> **Direct kiezen:** wil je weten welk pakket bij jouw aantallen het voordeligst is? [Doe de boekhoudmatch in 8 vragen](/boekhoudprogramma-kiezen/) of [vergelijk alle 40 pakketten naast elkaar](/boekhoudprogramma-vergelijken/).
 
 ## Wat kost een boekhoudprogramma per maand?
 
@@ -118,3 +112,21 @@ Kijk niet eerst naar de prijs, maar naar je aantallen. Tel wat je in een gewone 
 Zit je bij een of meer daarvan boven de limiet van een instappakket? Dan betaal je liever direct een paar euro meer dan dat je halverwege het kwartaal vastloopt.
 
 Wil je niet zelf tellen en vergelijken? Doe de [boekhoudmatch](/boekhoudprogramma-kiezen/): 8 vragen, en je ziet welke pakketten bij jouw situatie passen, met prijs. Wil je alles naast elkaar zien? [Vergelijk alle boekhoudprogramma's](/boekhoudprogramma-vergelijken/).
+
+## Veelgestelde vragen
+
+### Wat kost een boekhoudprogramma gemiddeld voor een zzp'er?
+
+De meeste zzp'ers betalen tussen € 10 en € 25 per maand voor een pakket met btw-aangifte en bankkoppeling. Gratis en instappakketten tot € 10 zijn alleen genoeg bij een klein aantal facturen, bonnen of boekingen per jaar.
+
+### Welk boekhoudprogramma is het goedkoopst met btw-aangifte en bankkoppeling?
+
+MoneyMonk Basis kost € 9,00 per maand (tot 20 banktransacties per maand en € 20.000 omzet) en e-Boekhouden.nl ZZP kost € 9,95 per maand (tot 240 boekingen per jaar). Zonder transactielimiet ben je bij SnelStart inKaart (€ 22,00) of Informer ZZP Plus (€ 23,00 plus € 1 per rekening) het voordeligst uit.
+
+### Zijn de kosten van een boekhoudprogramma aftrekbaar?
+
+Ja. Volgens de Belastingdienst zijn kosten voor zakelijke software aftrekbaar van je winst. Krijg je de btw terug via je aangifte, dan trek je het bedrag exclusief btw af; met de KOR trek je het bedrag inclusief btw af.
+
+### Wanneer is een gratis boekhoudprogramma genoeg?
+
+Alleen als je heel weinig factureert en je btw-aangifte zelf indient bij de Belastingdienst. Tellow Gratis geeft 3 facturen en 20 uitgaven, Jortt Starter bevat alleen facturen zonder boekhouding en Rompslomp Starter rekent € 1,50 per factuur.
