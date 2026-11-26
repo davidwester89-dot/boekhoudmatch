@@ -37,4 +37,6 @@ export const STIJL_PADEN = new Set([
 export const WEBSHOP_INLINK_PADEN = new Set(['/blog/wat-kost-een-boekhoudprogramma/']);
 // 26-11 (techronde 19-11): inlinks in bestaande zinnen (urenregistratie, bankkoppeling) en FAQ 'periodiek' (beste-zzp); eigen bodywijziging.
 export const TECH1911_PADEN = new Set(['/urenregistratie-zzp/', '/bankkoppeling-boekhoudprogramma/', '/beste-boekhoudprogramma-zzp/', '/', '/offerte-factuur-maken/']);
-export const revisieDatum = (pad, vorige) => TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;
+// 1-12 (AEO + CRO Golf 1): direct antwoord, feitenblok, FAQ's + directe CTA op 4 top-URL's.
+export const AEO_GOLF1_PADEN = new Set(['/blog/wat-kost-een-boekhoudprogramma/', '/voorschotfactuur-maken/', '/bankkoppeling-boekhoudprogramma/', '/blog/kia-2026-zzp/']);
+export const revisieDatum = (pad, vorige) => AEO_GOLF1_PADEN.has(pad) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;

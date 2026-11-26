@@ -4,7 +4,7 @@ seo_title: Voorschotfactuur maken: zo doe je het als zzp'er
 description: Voorschotfactuur maken als zzp'er: wat erop moet, wanneer je btw over het voorschot betaalt en hoe je het voorschot verrekent op de eindfactuur.
 crumb: Voorschotfactuur maken
 published: 2026-11-03
-updated: 2026-11-24
+updated: 2026-12-01
 checked: 2026-11-03
 related:
 - Gratis factuur maken | /offerte-factuur-maken/
@@ -18,11 +18,16 @@ sources:
 - KVK: hoe laat je je klant op tijd betalen? | https://www.kvk.nl/geldzaken/laat-je-klant-op-tijd-betalen/
 - KVK: een factuur maken in 4 stappen | https://www.kvk.nl/starten/een-factuur-maken-in-4-stappen/
 ---
-Begin je aan een grote opdracht, dan wil je niet alles voorschieten. Met een voorschotfactuur vraag je je klant om vooraf een deel te betalen. Zo weet je dat de opdracht doorgaat, en heb je geld binnen voor de kosten die je aan het begin maakt.
+Een voorschotfactuur is een gewone verkoopfactuur voor een vooruitbetaling met alle wettelijke factuureisen, een doorlopend factuurnummer en btw. Spreek je het voorschot vooraf af, dan geef je de btw aan in het tijdvak van de factuurdatum. Op de eindfactuur breng je alleen het resterende bedrag en de resterende btw in rekening.
 
-Hieronder lees je wat er op zo'n factuur moet staan, wanneer je de btw afdraagt en hoe je het voorschot op de eindfactuur verrekent.
+> **Direct regelen:** maak direct een factuur met de [gratis factuurtool](/offerte-factuur-maken/) of kies een pakket dat voorschotten en btw automatisch boekt met de [boekhoudmatch](/boekhoudprogramma-kiezen/).
 
-> **Meteen een factuur maken?** Met de gratis [factuurtool](/offerte-factuur-maken/) maak je een factuur met alle verplichte gegevens. Je hebt er geen account voor nodig.
+| Onderdeel | Regel voor zzp'ers |
+|---|---|
+| Factuureisen | Zelfde eisen als een gewone factuur, plus datum van vooruitbetaling |
+| Btw-moment | Bij afgesproken voorschot: tijdvak van de factuurdatum; bij spontane vooruitbetaling: ontvangstdatum |
+| Maximaal voorschot | Zakelijk en diensten: vrij af te spreken; producten aan consumenten: maximaal 50% verplicht (KVK) |
+| Eindfactuur | Uiterlijk op de 15e van de maand na levering; alleen restant + resterende btw |
 
 ## Wat is een voorschotfactuur?
 
@@ -115,5 +120,9 @@ Ja. Volgens de Belastingdienst breng je op een voorschotnota ook btw in rekening
 ### Hoe hoog mag een voorschot zijn?
 
 Bij zakelijke klanten en bij diensten bepaal je dat samen met je klant. Verkoop je producten aan consumenten, dan mag je volgens KVK maximaal 50 procent vooraf verplichten.
+
+### Hoe verwerk ik een voorschotfactuur op de eindfactuur?
+
+Zet op de eindfactuur het totaalbedrag van de opdracht, trek het al gefactureerde voorschot af onder vermelding van het voorschotfactuurnummer en reken alleen btw over het resterende bedrag.
 
 {{blok:cta}}

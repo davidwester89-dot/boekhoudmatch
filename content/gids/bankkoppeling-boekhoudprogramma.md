@@ -4,7 +4,7 @@ seo_title: Bankkoppeling boekhoudprogramma: per pakket | BoekhoudMatch
 description: Automatische bankkoppeling of zelf importeren? SnelStart koppelt de Rabobank in elk pakket, Moneybird vanaf Groei. Per aanbieder wat het extra kost.
 crumb: Bankkoppeling
 published: 2026-10-23
-updated: 2026-11-26
+updated: 2026-12-01
 vendors: moneybird, informer, silvasoft, moneymonk, rompslomp
 sources:
 - SnelStart Kennisplein: een bankkoppeling maken | https://kennisplein.snelstart.nl/klanten/s/article/de-nieuwe-generatie-bankkoppeling-via-psd2
@@ -17,7 +17,9 @@ related:
 - Btw-aangifte vanuit je boekhoudprogramma | /btw-aangifte-boekhoudprogramma/
 - Overstappen naar een ander boekhoudprogramma | /overstappen-boekhoudprogramma/
 ---
-Met een automatische bankkoppeling komen je zakelijke banktransacties vanzelf in je boekhoudprogramma. Zonder koppeling download je een bankbestand en importeer je het zelf. Het verschil lijkt klein, maar bij sommige aanbieders bepaalt het welk pakket je nodig hebt, en dus wat je betaalt. Op deze pagina zie je per aanbieder hoe het zit.
+Een automatische bankkoppeling haalt via PSD2 je zakelijke banktransacties vanzelf binnen in je boekhoudprogramma, zodat je geen MT940- of CAMT.053-bestanden hoeft te uploaden. Bij de meeste aanbieders zit die koppeling in het instappakket; bij Moneybird pas vanaf Groei ({{p:moneybird/groei}}), bij Rompslomp vanaf Basic ({{p:rompslomp/basic}}), en bij Informer (€ 1) en Silvasoft (€ 3) geldt een meerprijs per rekening.
+
+{{blok:cta bank=auto}}
 
 ## Bankkoppeling of importeren: wat is het verschil?
 
@@ -113,5 +115,9 @@ Ja. De standaard bankkoppeling werkt met zakelijke betaalrekeningen bij de Rabob
 ### Heeft Moneybird een automatische bankkoppeling?
 
 Ja, vanaf het pakket Groei ({{p:moneybird/groei}}), via Ponto. Bij Compact en Start lees je je transacties zelf in, of gebruik je de Moneybird Betaalrekening.
+
+### Wat kost een automatische bankkoppeling extra?
+
+Bij e-Boekhouden, Exact, Jortt, MoneyMonk, SnelStart en Tellow is de koppeling inbegrepen in het pakket. Informer rekent € 1 per rekening per maand extra en Silvasoft € 3 per rekening per maand.
 
 {{blok:cta bank=auto}}
