@@ -156,20 +156,24 @@ footer.site .fine{margin-top:22px;font-size:1rem;color:var(--muted)}
 .presets button:hover{background:var(--sand);color:var(--brand-d)}
 .slot{border:2px dashed #c9a96b;background:#fffbea;border-radius:var(--r);padding:12px 14px;margin:16px 0;font-size:.95rem}
 .notfound{text-align:center;padding:30px 0}.notfound .actions{justify-content:center}
-/* cookiemelding: vaste onderbalk (geen layoutverschuiving), twee gelijke knoppen */
-.consent{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:0 10px max(10px,env(safe-area-inset-bottom))}
-.consent[hidden]{display:none}
-.consent-in{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:20px 20px 16px 16px;box-shadow:0 -4px 28px rgba(60,40,20,.16);padding:16px 18px;display:grid;gap:12px}
-.consent p{margin:0;font-size:1rem;line-height:1.5;color:var(--ink)}
+/* Cookiemuur: vast midden in het scherm (geen padding op body, geen layoutverschuiving). Pagina erachter wazig en niet klikbaar tot er een keuze is. */
+.consent{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:24px 16px;background:rgba(23,36,46,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.consent[hidden]{display:none!important}
+html.consent-chosen .consent:not(.is-open){display:none}
+.consent.is-open{display:grid}
+html:not(.consent-chosen) #site.needs-consent,body.consent-open #site{filter:blur(6px);pointer-events:none;user-select:none}
+.consent-in{width:min(34rem,100%);background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(23,36,46,.28);padding:32px 28px 24px}
+.consent h2{margin:0 0 10px;font-size:clamp(1.5rem,3vw,1.85rem)}
+.consent p{margin:0 0 22px;font-size:1.05rem;line-height:1.5;color:var(--ink)}
 .consent a{color:var(--brand-d);font-weight:600}
-.consent-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.consent .consent-btn{width:100%;min-height:48px;padding:10px 16px;background:var(--brand);border-color:var(--brand);color:#fff}
-.consent .consent-btn:hover{background:var(--brand-d);border-color:var(--brand-d)}
-.consent .consent-btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-@media(min-width:700px){.consent{padding-bottom:16px}.consent-in{grid-template-columns:1fr auto;align-items:center;padding:16px 20px}.consent-btns{grid-template-columns:auto auto}.consent .consent-btn{min-width:140px}}
+.consent-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.consent .consent-btn{width:100%;min-width:0;min-height:52px;height:100%;padding:12px 16px}
+.consent .consent-btn-essential{background:#fff;color:var(--brand-d);border-color:var(--brand)}
+.consent .consent-btn-essential:hover,.consent .consent-btn-essential:focus-visible{background:var(--sand);color:var(--brand-d);border-color:var(--brand-d)}
+@media(min-width:700px){.consent .consent-btn{min-width:11rem}}
+@media(max-width:699px){.consent{padding:16px 12px}.consent-in{padding:24px 18px 18px}.consent-btns{grid-template-columns:1fr}.consent .consent-btn{min-height:52px;min-width:0}}
 main[tabindex="-1"]:focus{outline:none}
-/* Geen padding op body als de melding verschijnt: de melding staat vast (fixed) onderin en mag de layout niet verschuiven (CLS). */
-@media print{.consent{display:none}}
+@media print{.consent{display:none!important}#site{filter:none!important;pointer-events:auto!important}}
 @media print{header.site,footer.site,.slot,nav.main,.presets,.mobilebar{display:none}.result{position:static}body{background:#fff}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 /* methode */
@@ -186,8 +190,6 @@ ul.method{margin:0 0 10px;padding-left:1.2em}ul.method li{margin-bottom:6px}
 .logo-tile img{width:160px;height:48px;max-width:100%;object-fit:contain}
 .logo-tile:hover{border-color:#d9c3a6}
 .wordmark{font:800 1.15rem/1 var(--head);color:#3c3a36;letter-spacing:-.01em}
-/* compacte cookiemelding op mobiel */
-@media(max-width:699px){.consent-in{padding:12px 14px;gap:10px;border-radius:var(--r) 16px 12px 12px}.consent p{font-size:1rem;line-height:1.45}.consent .consent-btn{min-height:48px;padding:8px 12px}}
 /* vergelijking */
 .sits .sit h3{margin:.3em 0 .1em}.vprice{margin:0 0 8px}
 .filters .fgrid{display:grid;gap:0 16px}@media(min-width:600px){.filters .fgrid{grid-template-columns:1fr 1fr}}
@@ -253,7 +255,7 @@ table.ptest-facts td{vertical-align:top}
 /* klikvlakken min. 48px hoog zonder de regelafstand te veranderen */
 .crumbs a,.vlinks a,a.vlink,.example>a,table.data a,.vcard h3 a,.sit h3 a{display:inline-block;padding:13px 0;margin:-13px 0}
 .skip:focus{padding:14px 16px}
-body.has-consent .mobilebar{display:none}
+body.consent-open .mobilebar{display:none}
 
 /* Netwerk-footer */
 footer.site .net{border-top:1px solid rgba(0,0,0,.1);margin-top:18px;padding-top:10px}
@@ -323,7 +325,7 @@ details.pkg-more summary{min-height:44px}
 /* Vaste mobiele knop naar de match; body krijgt ruimte zodat hij nooit inhoud afdekt */
 .stickycta{display:none}
 @media(max-width:899px){.stickycta{display:flex;justify-content:center;align-items:center;gap:8px;position:fixed;left:10px;right:10px;bottom:10px;min-height:52px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:99px;font-size:1.05rem;box-shadow:0 8px 24px rgba(20,40,30,.25);z-index:5}.stickycta:hover,.stickycta:focus{color:#fff;background:var(--brand-d)}.stickycta svg{width:20px;height:20px}body.has-cta{padding-bottom:76px}}
-body.has-consent .stickycta{display:none}
+body.consent-open .stickycta{display:none}
 @media print{.stickycta,.report{display:none}}
 /* Quiz: bewaarde antwoorden */
 .resume{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;background:var(--green-soft);border-radius:var(--r-sm);padding:10px 14px;margin:0 0 14px;font-size:.94rem}
