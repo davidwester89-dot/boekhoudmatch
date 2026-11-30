@@ -156,7 +156,7 @@ ${foutGezien(url)}
 <div><p class="fh">Gidsen</p><ul><li><a href="/beste-boekhoudprogramma-zzp/">Beste boekhoudprogramma zzp</a></li><li><a href="/gratis-boekhoudprogramma/">Gratis boekhoudprogramma</a></li><li><a href="/boekhoudprogramma-starters/">Voor starters</a></li><li><a href="/boekhoudprogramma-eenmanszaak/">Voor een eenmanszaak</a></li><li><a href="/boekhoudprogramma-bv/">Voor een bv</a></li><li><a href="/btw-aangifte-boekhoudprogramma/">Btw-aangifte</a></li><li><a href="/gidsen/">Alle gidsen</a></li></ul></div>
 <div><p class="fh">Over ons</p><ul><li><a href="/blog/">Blog</a></li><li><a href="/over/">Over BoekhoudMatch</a></li><li><a href="/bronnen/">Bronnen en cijfers</a></li><li><a href="/privacy/">Privacy</a></li>${GA_ID ? '<li><a href="/privacy/#cookies" data-consent-open>Cookie-instellingen</a></li>' : ''}<li><a href="/disclaimer/">Disclaimer</a></li><li><a href="mailto:${SITE.email}">Contact</a></li></ul></div>
 </div>
-<div class="net"><p class="fh">Ook van ons</p><ul>${networkFor('boekhoudmatch.nl').map((s) => `<li><a href="${s.url}">${s.logo}</a> · ${esc(s.wat)}</li>`).join('')}</ul></div>
+<div class="net"><p class="fh">Ook van ons</p><ul>${networkFor('boekhoudmatch.nl').map((s) => `<li><a href="${s.url}">${s.logo}</a>\u00a0· ${esc(s.wat).replace(/ /g, '\u00a0').replace(/-/g, '\u2011')}</li>`).join('')}</ul></div>
 <p class="fine">© 2026 ${SITE.name}. Uitkomsten zijn een indicatie, geen persoonlijk advies. Partnerlinks hebben nooit invloed op de volgorde.</p>
 </div></footer>
 ${hasCta ? `<a class="stickycta" href="/boekhoudprogramma-kiezen/" data-cta="sticky_match">${ICONS.match}<span>Bekijk jouw match in 2 minuten</span></a>` : ''}
