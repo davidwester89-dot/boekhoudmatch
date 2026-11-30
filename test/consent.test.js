@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import {
   createConsent, readConsent, saveConsent, clearGaCookies, cleanUrl, cleanParams, CONSENT_KEY, CONSENT_VERSION,
 } from '../src/lib/consent.js';
@@ -10,11 +11,21 @@ const memStore = (init = {}) => { const m = new Map(Object.entries(init)); retur
 /** Nep-document met een simpele cookiejar: een cookie met expires in het verleden wordt verwijderd. */
 function fakeDoc(cookies = {}) {
   const jar = new Map(Object.entries(cookies));
+  const writes = [];
   return {
     referrer: 'https://boekhoudmatch.nl/zzp-netto-inkomen/?omzet=85000',
     jar,
+    writes,
     get cookie() { return [...jar].map(([k, v]) => `${k}=${v}`).join('; '); },
-    set cookie(s) { const [nv, ...attrs] = s.split(';'); const [n, v] = nv.split('='); if (attrs.some((a) => /expires=Thu, 01 Jan 1970/.test(a))) jar.delete(n.trim()); else jar.set(n.trim(), v); },
+    set cookie(s) {
+      writes.push(s);
+      const [nv, ...attrs] = s.split(';');
+      const eq = nv.indexOf('=');
+      const n = (eq < 0 ? nv : nv.slice(0, eq)).trim();
+      const v = eq < 0 ? '' : nv.slice(eq + 1);
+      if (attrs.some((a) => /expires=Thu, 01 Jan 1970/.test(a))) jar.delete(n);
+      else jar.set(n, v);
+    },
   };
 }
 function setup({ gaId = ID, store = memStore(), cookies = {}, now = new Date('2026-10-09T12:00:00Z') } = {}) {
@@ -52,7 +63,14 @@ test('accepteren: gtag.js wordt pas dan geladen, met privacy-instellingen en zon
   assert.equal(cfg[2].page_referrer, 'https://boekhoudmatch.nl/zzp-netto-inkomen/');
   assert.ok(win.dataLayer.some((a) => a[0] === 'set' && a[1] === 'ads_data_redaction' && a[2] === true));
   const def = win.dataLayer.find((a) => a[0] === 'consent' && a[1] === 'default');
+  assert.equal(def[2].analytics_storage, 'denied');
   assert.equal(def[2].ad_storage, 'denied');
+  assert.equal(def[2].ad_user_data, 'denied');
+  assert.equal(def[2].ad_personalization, 'denied');
+  const upd = win.dataLayer.find((a) => a[0] === 'consent' && a[1] === 'update');
+  assert.equal(upd[2].analytics_storage, 'granted');
+  assert.ok(win.dataLayer.indexOf(def) < win.dataLayer.indexOf(upd));
+  assert.equal(win.dataLayer.filter((a) => a[0] === 'consent' && a[1] === 'default' && a[2].analytics_storage === 'granted').length, 0);
   assert.equal(c.track('vendor_click', { vendor: 'Moneybird', page: '/x/', omzet: 85000 }), true);
   const ev = win.dataLayer.at(-1);
   assert.deepEqual([...ev], ['event', 'vendor_click', { vendor: 'Moneybird', page: '/x/' }]);
@@ -69,7 +87,9 @@ test('weigeren: niets laden, keuze bewaard, geen melding meer bij volgende pagin
   const next = setup({ store, cookies: GA_COOKIES });
   assert.equal(next.c.init(), false);
   assert.equal(next.loads.length, 0);
-  assert.deepEqual([...next.doc.jar.keys()], ['other'], 'oude _ga-cookies worden gewist');
+  assert.deepEqual([...next.doc.jar.keys()].filter((k) => k.startsWith('_g')), [], 'oude _ga-cookies worden gewist');
+  assert.equal(next.doc.jar.get('other'), 'keep');
+  assert.match(decodeURIComponent(next.doc.jar.get(CONSENT_KEY)), /"choice":"denied"/);
 });
 
 test('eerdere toestemming: volgende pagina laadt GA direct, zonder melding', () => {
@@ -86,7 +106,9 @@ test('intrekken: GA stopt, _ga-cookies weg, geen events meer', () => {
   c.accept();
   c.reject();
   assert.equal(win[`ga-disable-${ID}`], true);
-  assert.deepEqual([...doc.jar.keys()], ['other']);
+  assert.deepEqual([...doc.jar.keys()].filter((k) => k.startsWith('_g')), []);
+  assert.equal(doc.jar.get('other'), 'keep');
+  assert.match(decodeURIComponent(doc.jar.get(CONSENT_KEY)), /"choice":"denied"/);
   assert.ok(win.dataLayer.some((a) => a[0] === 'consent' && a[1] === 'update' && a[2].analytics_storage === 'denied'));
   const n = win.dataLayer.length;
   assert.equal(c.track('quiz_start', {}), false);
@@ -121,6 +143,35 @@ test('zonder GA_ID: geen melding, niets laden, ook niet na accept', () => {
     assert.equal(loads.length, 0);
     assert.equal(c.track('quiz_start'), false);
   }
+});
+
+test('keuze in localStorage én first-party cookie; de ontbrekende kopie wordt bijgevuld', () => {
+  const now = new Date('2026-10-09T12:00:00Z');
+  const granted = { v: CONSENT_VERSION, choice: 'granted', date: now.toISOString() };
+  const encoded = encodeURIComponent(JSON.stringify(granted));
+  const fromCookie = setup({ cookies: { [CONSENT_KEY]: encoded }, now });
+  assert.equal(fromCookie.c.init(), false);
+  assert.equal(fromCookie.loads.length, 1);
+  assert.deepEqual(JSON.parse(fromCookie.store.getItem(CONSENT_KEY)), granted);
+
+  const store = memStore();
+  saveConsent(store, 'denied', now);
+  const fromStore = setup({ store, now });
+  assert.equal(fromStore.c.choice(), 'denied');
+  assert.equal(fromStore.loads.length, 0);
+  const write = fromStore.doc.writes.find((w) => w.startsWith(`${CONSENT_KEY}=`));
+  assert.ok(write);
+  assert.match(write, /SameSite=Lax/);
+  assert.match(write, /Secure/);
+  assert.match(write, /Path=\//);
+  assert.match(write, /Max-Age=31536000/);
+  const raw = decodeURIComponent(write.slice(CONSENT_KEY.length + 1).split(';')[0]);
+  assert.deepEqual(JSON.parse(raw), { v: CONSENT_VERSION, choice: 'denied', date: now.toISOString() });
+
+  const stale = encodeURIComponent(JSON.stringify({ v: CONSENT_VERSION - 1, choice: 'granted', date: now.toISOString() }));
+  const old = setup({ cookies: { [CONSENT_KEY]: stale }, now });
+  assert.equal(old.c.init(), true);
+  assert.equal(old.loads.length, 0);
 });
 
 test('localStorage geblokkeerd: geen crash, niet laden zonder klik', () => {
@@ -163,11 +214,23 @@ test('build met GA_ID: consent-script en CSP, geen gtag.js in de HTML, privacypa
   const [home, privacy] = html.split('\n@@@\n');
   assert.match(home, /<script type="module" src="\/js\/consent\.js"><\/script>/);
   assert.match(home, new RegExp(`<body[^>]* data-ga="${ID}"`));
-  assert.match(home, /script-src 'self' https:\/\/www\.googletagmanager\.com;/);
+  assert.match(home, /script-src 'self' 'sha256-[A-Za-z0-9+/=]+' https:\/\/www\.googletagmanager\.com;/);
   assert.match(home, /connect-src 'self' https:\/\/\*\.google-analytics\.com/);
   assert.doesNotMatch(home, /<script[^>]+src="https:\/\/www\.googletagmanager/);
   assert.match(home, /data-consent-open>Cookie-instellingen</);
-  for (const s of ['_ga', '_ga_TEST12345', '14 maanden', 'Data Privacy Framework', 'Google Ireland', 'id="cookies"', 'Weigeren']) assert.ok(privacy.includes(s), s);
+  const stub = home.match(/<script>(\(function\(\)\{window\.dataLayer[\s\S]*?\}\)\(\);)<\/script>/);
+  assert.ok(stub, 'consent-stub in head');
+  new Function(stub[1]);
+  assert.ok(home.includes(`script-src 'self' 'sha256-${createHash('sha256').update(stub[1]).digest('base64')}'`));
+  assert.match(stub[1], /gtag\('consent','default',\{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500\}\)/);
+  assert.doesNotMatch(home, /analytics_storage:'granted'/);
+  assert.ok(home.indexOf('</main>') < home.indexOf('role="dialog"'), 'muur staat buiten main');
+  assert.match(home, /id="consent" role="dialog" aria-modal="true" aria-labelledby="consent-title"/);
+  assert.match(home, /<button type="button" class="consent-btn" data-c="yes">Accepteren<\/button>/);
+  assert.match(home, /<button type="button" class="consent-btn consent-btn-essential" data-c="no">Alleen essentieel<\/button>/);
+  assert.doesNotMatch(home, /Weigeren/);
+  for (const s of ['_ga', '_ga_TEST12345', '14 maanden', 'Data Privacy Framework', 'Google Ireland', 'id="cookies"', 'Alleen essentieel', 'bm-consent']) assert.ok(privacy.includes(s), s);
+  assert.doesNotMatch(privacy, /Weigeren|geen cookie/);
   for (const h of [home, privacy]) assert.doesNotMatch(h.replace(/<script[\s\S]*?<\/script>/g, ''), /geen cookies|zonder cookies/i);
   assert.throws(() => execFileSync(process.execPath, ['--input-type=module', '-e', "await import('./src/layout.mjs')"], { env: { ...process.env, GA_ID: 'UA-1' }, cwd: new URL('..', import.meta.url), stdio: 'pipe' }));
 });

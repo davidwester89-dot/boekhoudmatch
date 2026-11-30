@@ -59,9 +59,11 @@ test('over en privacy noemen Daisycon én Awin, geen "nu niet"', () => {
 });
 
 test('privacy: eigen datum (PRIVACY_UPDATED) voor "Bijgewerkt op" en lastmod; SITE.updated ongewijzigd', () => {
-  assert.equal(PRIVACY_UPDATED, '2026-11-05');
+  assert.equal(PRIVACY_UPDATED, '2026-11-30');
   assert.equal(privacy.updated, PRIVACY_UPDATED);
-  assert.match(privacy.body, /Bijgewerkt op 5 november 2026\./);
+  assert.equal(privacy.stamp.updated, PRIVACY_UPDATED);
+  assert.equal(privacy.schema[0].dateModified, PRIVACY_UPDATED);
+  assert.match(privacy.body, /Bijgewerkt op 30 november 2026\./);
   assert.equal(SITE.updated, '2026-10-10');
   assert.match(readFileSync('src/pages/static.mjs', 'utf8'), /fmtDate\(PRIVACY_UPDATED\)/);
 });
@@ -72,7 +74,7 @@ test('over: eigen datum (OVER_UPDATED) voor lastmod; SITE.updated ongewijzigd', 
   assert.equal(SITE.updated, '2026-10-10');
 });
 
-test('kiezen 2026-11-24 (Informer-bronlink in standaarduitslag); vergelijken 2026-11-26 (FAQ periodiek, techronde 19-11); privacy ongewijzigd', async () => {
+test('kiezen 2026-11-24 (Informer-bronlink in standaarduitslag); vergelijken 2026-11-26 (FAQ periodiek, techronde 19-11); partnerzin privacy blijft', async () => {
   const kiezen = (await import('../src/pages/kiezen.mjs')).default;
   const vergelijken = (await import('../src/pages/vergelijken.mjs')).default;
   assert.equal(kiezen.updated, '2026-11-24');

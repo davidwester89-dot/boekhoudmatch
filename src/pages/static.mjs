@@ -265,14 +265,15 @@ const GA_COOKIE = GA_ID ? `_ga_${GA_ID.slice(2)}` : '_ga_<ID>';
 const gaHtml = `
 <h2 id="cookies">Cookies en statistieken</h2>
 <p>We gebruiken Google Analytics 4 om te zien hoeveel mensen de site bezoeken, hoe ze ons vinden (bijvoorbeeld via Google) en welke pagina's en tools ze gebruiken. Zo weten we wat helpt en wat beter kan.</p>
-<p><strong>Alleen met jouw toestemming.</strong> Pas als je op “Accepteren” klikt, laden we Google Analytics en plaatst Google cookies. Klik je op “Weigeren” of kies je niets, dan wordt er niets geladen en geen cookie geplaatst. De site werkt in alle gevallen volledig.</p>
+<p><strong>Alleen met jouw toestemming.</strong> Pas als je op “Accepteren” klikt, laden we Google Analytics en plaatst Google cookies. Kies je “Alleen essentieel”, of kies je niets, dan laden we geen statistieken en plaatst Google niets. De site werkt in alle gevallen volledig.</p>
 <div class="table-wrap"><table class="data">
 <thead><tr><th scope="col">Cookie</th><th scope="col">Doel</th><th scope="col">Bewaartermijn</th></tr></thead>
 <tbody>
+<tr><td><code>bm-consent</code></td><td>Onthoudt of je statistieken accepteert of alleen essentiële cookies wilt. Dezelfde keuze staat ook in de lokale opslag van je browser.</td><td>12 maanden</td></tr>
 <tr><td><code>_ga</code></td><td>Onderscheidt bezoekers met een willekeurig nummer, zodat we unieke bezoekers kunnen tellen.</td><td>1 jaar</td></tr>
 <tr><td><code>${GA_COOKIE}</code></td><td>Houdt bij welke pagina's in één bezoek worden bekeken.</td><td>1 jaar</td></tr>
 </tbody></table></div>
-<p>Je keuze zelf bewaren we in de lokale opslag van je browser (<code>bm-consent</code>, geen cookie). Na 12 maanden vragen we het opnieuw.</p>
+<p>Je keuze bewaren we 12 maanden, in de lokale opslag van je browser (<code>bm-consent</code>) en in een eigen cookie met dezelfde naam. Ontbreekt één van de twee, dan lezen we de andere. Daarna vragen we het opnieuw.</p>
 <h3>Wat we meten, en wat niet</h3>
 <ul>
 <li>Bekeken pagina's (zonder wat je invult: invoer in de adresbalk sturen we niet mee), herkomst van het bezoek, apparaat, browser en land of regio.</li>
@@ -289,16 +290,18 @@ const gaHtml = `
 <p>Google Ireland Limited verwerkt de statistieken in onze opdracht, op basis van de verwerkersvoorwaarden van Google. Gegevens kunnen ook worden verwerkt door Google LLC in de Verenigde Staten. Google LLC is gecertificeerd onder het EU-VS Data Privacy Framework, waarvoor de Europese Commissie een adequaatheidsbesluit heeft genomen. Meer informatie: <a href="https://policies.google.com/privacy?hl=nl" rel="noopener">privacybeleid van Google</a> en <a href="https://business.safety.google/adsprocessorterms/" rel="noopener">verwerkersvoorwaarden van Google</a>.</p>
 <p>De grondslag is jouw toestemming (artikel 11.7a Telecommunicatiewet en artikel 6 lid 1 onder a AVG).</p>
 <h3>Toestemming wijzigen of intrekken</h3>
-<p>Dat kan altijd, net zo makkelijk als geven: klik op <a href="#cookies" data-consent-open>Cookie-instellingen</a> (ook onderaan elke pagina) en kies “Weigeren”. We stoppen dan direct met meten en wissen de Google Analytics-cookies. Je kunt cookies ook wissen via de instellingen van je browser.</p>
+<p>Dat kan altijd, net zo makkelijk als geven: klik op <a href="#cookies" data-consent-open>Cookie-instellingen</a> (ook onderaan elke pagina) en kies “Alleen essentieel”. We stoppen dan direct met meten en wissen de Google Analytics-cookies. Je kunt cookies ook wissen via de instellingen van je browser.</p>
 <h2>Jouw rechten</h2>
 <p>Je mag ons vragen welke gegevens we over je hebben, of die laten aanpassen of verwijderen. Mail ons daarvoor. Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>`;
 
-// Datum van de laatste inhoudelijke wijziging van /privacy/ (los van SITE.updated): "Bijgewerkt op" en lastmod in de sitemap.
-export const PRIVACY_UPDATED = '2026-11-05';
+// Datum van de laatste inhoudelijke wijziging van /privacy/ (los van SITE.updated): stempel, "Bijgewerkt op", dateModified en lastmod.
+export const PRIVACY_UPDATED = '2026-11-30';
 
 export const privacy = {
   path: '/privacy/',
   updated: PRIVACY_UPDATED,
+  stamp: { updated: PRIVACY_UPDATED },
+  schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Privacy en cookies', url: SITE.domain + '/privacy/', dateModified: PRIVACY_UPDATED, inLanguage: 'nl-NL' }],
   title: 'Privacy en cookies | BoekhoudMatch',
   description: GA_ID
     ? 'Hoe BoekhoudMatch met je gegevens omgaat: tools werken in je browser en Google Analytics gebruiken we alleen met jouw toestemming.'
