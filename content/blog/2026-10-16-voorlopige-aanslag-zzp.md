@@ -3,7 +3,7 @@ title: Voorlopige aanslag als zzp'er: zo voorkom je een naheffing
 seo_title: Voorlopige aanslag zzp: aanvragen, wijzigen en rente
 description: Hoe werkt de voorlopige aanslag voor zzp'ers? Wanneer je hem aanvraagt of wijzigt, hoe je belastingrente voorkomt en wat je nu al kunt doen.
 date: 2026-10-16
-updated: 2026-11-24
+updated: 2026-12-03
 checked: 2026-10-16
 image: voorlopige-aanslag-zzp
 image_alt: Tijdlijn voorlopige aanslag voor zzp'ers: formulier vanaf december, aangifte vóór 1 mei, belastingrente vanaf 1 juli
@@ -15,7 +15,7 @@ sources:
 - Belastingdienst: Belastingrente betalen bij inkomstenbelasting | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/standaard_functies/prive/contact/rechten_en_plichten_bij_de_belastingdienst/belastingrente/belastingrente_betalen_bij_inkomstenbelasting
 - Belastingdienst: Overzicht percentages belastingrente | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/standaard_functies/prive/contact/rechten_en_plichten_bij_de_belastingdienst/belastingrente/overzicht_percentages_belastingrente
 ---
-Als zzp'er houdt niemand loonheffing voor je in. Je betaalt inkomstenbelasting, premies volksverzekeringen en de bijdrage Zvw dus zelf. Met een voorlopige aanslag doe je dat al tijdens het jaar, in maandelijkse termijnen. Zo krijg je na je aangifte geen grote rekening in één keer.
+Als zzp'er houdt niemand loonheffing voor je in. Je betaalt inkomstenbelasting, premies volksverzekeringen en de bijdrage Zvw dus zelf. Met een voorlopige aanslag doe je dat al tijdens het jaar, in maandelijkse termijnen. Zo krijg je na je [aangifte](/blog/aangifte-inkomstenbelasting-boekhoudprogramma/) geen grote rekening in één keer.
 
 > **Kort gezegd:** vraag een voorlopige aanslag aan op basis van je verwachte winst en pas hem aan zodra je winst flink afwijkt.
 >

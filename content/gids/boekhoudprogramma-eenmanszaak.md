@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma eenmanszaak 2026 | BoekhoudMatch
 description: Welk boekhoudprogramma past bij je eenmanszaak? Alle pakketten voor een eenmanszaak met prijs, limiet en bron, en waar je op let bij btw, bank en IB.
 crumb: Boekhoudprogramma eenmanszaak
 published: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-03
 vendors: eboekhouden, moneybird, jortt, moneymonk
 related:
 - Beste boekhoudprogramma voor zzp'ers | /beste-boekhoudprogramma-zzp/
@@ -61,7 +61,7 @@ Bij e-Boekhouden en Jortt zit de btw-aangifte erin, maar de prijspagina zegt nie
 
 ### Wil je hulp bij je aangifte inkomstenbelasting?
 
-Als eenmanszaak doe je zelf aangifte inkomstenbelasting. Jortt ZZP, MKB en Plus noemen een gecontroleerde IB-aangifte. Tellow Compleet ({{p:tellow/compleet}}) heeft een boekhouder die je aangiftes opstelt. MoneyMonk zet de balans en winst-en-verliesrekening klaar die je overneemt. Doe je je IB-aangifte zelf zonder hulp, dan hoeft dit niet mee te wegen.
+Als eenmanszaak doe je zelf [aangifte inkomstenbelasting](/blog/aangifte-inkomstenbelasting-boekhoudprogramma/). Jortt ZZP, MKB en Plus noemen een gecontroleerde IB-aangifte. Tellow Compleet ({{p:tellow/compleet}}) heeft een boekhouder die je aangiftes opstelt. MoneyMonk zet de balans en winst-en-verliesrekening klaar die je overneemt. Doe je je IB-aangifte zelf zonder hulp, dan hoeft dit niet mee te wegen.
 
 ## Voorbeelden uit de match
 
