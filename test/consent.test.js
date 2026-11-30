@@ -225,7 +225,14 @@ test('build met GA_ID: consent-script en CSP, geen gtag.js in de HTML, privacypa
   assert.match(stub[1], /gtag\('consent','default',\{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500\}\)/);
   assert.doesNotMatch(home, /analytics_storage:'granted'/);
   assert.ok(home.indexOf('</main>') < home.indexOf('role="dialog"'), 'muur staat buiten main');
-  assert.match(home, /id="consent" role="dialog" aria-modal="true" aria-labelledby="consent-title"/);
+  assert.match(home, /id="consent" role="dialog" aria-modal="true" aria-labelledby="consent-brand consent-title"/);
+  const dialog = home.slice(home.indexOf('<div class="consent" id="consent"'), home.indexOf('class="consent-status"'));
+  const headerLogo = home.match(/<a class="logo" href="\/"[^>]*>[\s\S]*?<\/a>/);
+  assert.ok(headerLogo, 'headerlogo');
+  const mark = headerLogo[0].match(/<svg[\s\S]*?<\/svg>/)[0];
+  assert.ok(dialog.includes(mark), 'dialoog gebruikt het headerlogo');
+  assert.match(dialog, /<span id="consent-brand">Boekhoud<b>Match<\/b><\/span>/);
+  assert.ok(headerLogo[0].includes('Boekhoud<b>Match</b>'), 'sitenaam gelijk aan de header');
   assert.match(home, /<button type="button" class="consent-btn" data-c="yes">Accepteren<\/button>/);
   assert.match(home, /<button type="button" class="consent-btn consent-btn-essential" data-c="no">Alleen essentieel<\/button>/);
   assert.doesNotMatch(home, /Weigeren/);

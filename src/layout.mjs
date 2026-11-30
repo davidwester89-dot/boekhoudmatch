@@ -17,8 +17,9 @@ const CONSENT_BOOT = GA_ID ? consentBoot() : '';
 const CONSENT_BOOT_HASH = CONSENT_BOOT ? createHash('sha256').update(CONSENT_BOOT).digest('base64') : '';
 
 function consentDialog() {
-  return `<div class="consent" id="consent" role="dialog" aria-modal="true" aria-labelledby="consent-title" aria-describedby="consent-text">
+  return `<div class="consent" id="consent" role="dialog" aria-modal="true" aria-labelledby="consent-brand consent-title" aria-describedby="consent-text">
 <div class="consent-in">
+<div class="logo">${LOGO}<span id="consent-brand">Boekhoud<b>Match</b></span></div>
 <h2 id="consent-title">Cookies</h2>
 <p id="consent-text">We gebruiken cookies om bezoeken te meten en de site te verbeteren. <a href="/privacy/#cookies">Meer info</a></p>
 <div class="consent-btns">

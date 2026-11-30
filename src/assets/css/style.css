@@ -162,8 +162,9 @@ footer.site .fine{margin-top:22px;font-size:1rem;color:var(--muted)}
 html.consent-chosen .consent:not(.is-open){display:none}
 .consent.is-open{display:grid}
 html:not(.consent-chosen) #site.needs-consent,body.consent-open #site{filter:blur(6px);pointer-events:none;user-select:none}
-.consent-in{width:min(34rem,100%);background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(23,36,46,.28);padding:32px 28px 24px}
-.consent h2{margin:0 0 10px;font-size:clamp(1.5rem,3vw,1.85rem)}
+.consent-in{width:min(34rem,100%);background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(23,36,46,.28);padding:28px 28px 24px}
+.consent .logo{margin:0 0 12px;max-width:100%;min-width:0;white-space:nowrap}
+.consent h2{margin:0 0 8px;font-size:1.05rem;font-weight:700}
 .consent p{margin:0 0 22px;font-size:1.05rem;line-height:1.5;color:var(--ink)}
 .consent a{color:var(--brand-d);font-weight:600}
 .consent-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
