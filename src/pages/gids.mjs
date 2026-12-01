@@ -10,6 +10,7 @@ import { match } from '../lib/match.js';
 import { situaties } from '../lib/situaties.mjs';
 import { e2, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, N_AANB, N_PAK, ALFA, byId, btwNoot } from '../lib/weergave.mjs';
 import { VOORBEELDEN, matchUrl } from './static.mjs';
+import { POST_IMG, postImg } from './blog.mjs';
 
 const plan = (ref) => { const [v, p] = ref.split('/'); const a = byId[v]; const pl = a && a.plannen.find((x) => x.id === p); if (!pl) throw new Error(`Onbekend pakket ${ref}`); return { a, p: pl }; };
 const prijsTxt = (ref) => { const { p } = plan(ref); return p.prijs === 0 ? 'gratis' : e2(p.prijs); };
@@ -70,6 +71,9 @@ ${rij('Actie', esc(A.actie || '–'), esc(B.actie || '–'))}
   }).join('');
   return `${tabelHtml}<h2>Wat de match kiest in drie situaties</h2><div class="table-wrap"><table class="data"><thead><tr><th>Situatie</th><th>${esc(A.naam)}</th><th>${esc(B.naam)}</th><th>Hoger in de match</th></tr></thead><tbody>${uit}</tbody></table></div><p>Uitkomst van de match met alleen deze twee aanbieders, voor de drie <a href="/">voorbeelden</a>.</p>`;
 }
+// Optionele foto (frontmatter image + image_alt), zelfde maten als blogfiguren: src/assets/img/blog/<image>-1200/-900/-600.webp. Onder het directe antwoord, zonder bijschrift.
+const gidsFig = (name, alt) => `<figure class="post-img"><img src="${postImg(name)}" srcset="${postImg(name, POST_IMG.small)} ${POST_IMG.small}w, ${existsSync(`src/assets${postImg(name, 900)}`) ? `${postImg(name, 900)} 900w, ` : ''}${postImg(name)} ${POST_IMG.w}w" sizes="(min-width: 760px) 720px, calc(100vw - 40px)" width="${POST_IMG.w}" height="${POST_IMG.h}" alt="${esc(alt)}" decoding="async"></figure>`;
+const metFoto = (html, meta) => (meta.image ? html.replace('</p>', `</p>\n${gidsFig(meta.image, meta.image_alt || '')}`) : html);
 const cta = (q) => `<div class="actions"><a class="btn" href="/boekhoudprogramma-kiezen/${q ? `?${q}` : ''}"${q ? ' rel="nofollow"' : ''}>Doe de match</a><a class="btn ghost" href="/boekhoudprogramma-vergelijken/">Vergelijk alle ${N_PAK} pakketten</a></div>`;
 
 function blok(line) {
@@ -108,7 +112,7 @@ export function gidsPages() {
 <h1>${esc(meta.title)}</h1>
 <p class="post-meta">Door <a href="/over/">Redactie BoekhoudMatch</a></p>
 ${meta.update ? `<p class="alert ok"><strong>Update ${fmtDate(meta.updated)}:</strong> ${esc(meta.update)}</p>` : ''}
-${html}
+${metFoto(html, meta)}
 <aside class="cta"><h2>Verder kiezen</h2><ul><li><a href="/boekhoudprogramma-kiezen/">Doe de match (8 vragen) →</a></li><li><a href="/boekhoudprogramma-vergelijken/">Vergelijk alle ${N_PAK} pakketten →</a></li>${(meta.related || []).map((r) => { const [t, u] = r.split(/\s+\|\s+/); return `<li><a href="${u}">${esc(t)} →</a></li>`; }).join('')}</ul></aside>
 <h2>Bronnen</h2>
 <ul class="sources">${[...sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a></li>`), ...vendors.flatMap((a) => a.bronnen.slice(0, 1).map((b) => `<li><a href="${b.url}" rel="noopener" data-vendor="${esc(a.naam)}">${esc(b.titel)}</a></li>`))].join('')}<li><a href="/bronnen/">Alle prijsbronnen</a></li></ul>
@@ -124,12 +128,13 @@ ${html}
 }
 
 // Overzichtspagina /gidsen/ met alle gidsen, in drie groepen.
-const GROEP = (slug) => (/-vs-/.test(slug) ? 'Twee aanbieders naast elkaar' : /^(beste-|gratis-|boekhoudprogramma-(eenmanszaak|vof|bv|starters))/.test(slug) ? 'Kiezen voor jouw situatie' : 'Uitleg bij het kiezen');
+const GROEP = (slug) => (/-vs-/.test(slug) ? 'Twee aanbieders naast elkaar' : /^(beste-|gratis-|boekhoudprogramma-(eenmanszaak|vof|bv|starters|vereniging))/.test(slug) ? 'Kiezen voor jouw situatie' : 'Uitleg bij het kiezen');
 export function gidsHub(gidsen) {
   const groepen = ['Kiezen voor jouw situatie', 'Twee aanbieders naast elkaar', 'Uitleg bij het kiezen'];
   const lijst = (g) => gidsen.filter((p) => GROEP(p.path.slice(1, -1)) === g).map((p) => `<li><a href="${p.path}"><strong>${esc(p.ogTitle)}</strong></a></li>`).join('');
   // Hubdatum is de eigen laatste bodywijziging, niet de nieuwste kind-updated (Jortt v2: niet optillen met 12-11-gidsen).
-  const GIDSEN_HUB_UPDATED = '2026-11-08';
+  // 2-12: nieuwe gids /boekhoudprogramma-vereniging/ in de lijst = eigen bodywijziging.
+  const GIDSEN_HUB_UPDATED = '2026-12-02';
   const laatste = GIDSEN_HUB_UPDATED;
   return {
     path: '/gidsen/', title: 'Gidsen over boekhoudprogramma\'s voor zzp | BoekhoudMatch', description: `Gidsen bij het kiezen van een boekhoudprogramma: per rechtsvorm, gratis, starters, btw, bank, KOR en uren. Prijzen gecontroleerd op ${fmtDate(CHECKED)}.`, crumb: 'Gidsen', og: 'vergelijken', updated: laatste, stamp: { updated: laatste },

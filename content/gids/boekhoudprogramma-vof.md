@@ -4,12 +4,13 @@ seo_title: Boekhoudprogramma vof 2026: wat past? | BoekhoudMatch
 description: Een boekhoudprogramma voor je vof? Welke aanbieders de vof noemen, wat het kost en waar je op let met twee of meer vennoten. Met prijs, bron en datum.
 crumb: Boekhoudprogramma vof
 published: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-02
 vendors: moneybird, jortt
 related:
 - Boekhoudprogramma voor een bv | /boekhoudprogramma-bv/
 - Boekhoudprogramma voor een eenmanszaak | /boekhoudprogramma-eenmanszaak/
 - Overstappen naar een ander boekhoudprogramma | /overstappen-boekhoudprogramma/
+- Boekhoudprogramma voor een vereniging of stichting | /boekhoudprogramma-vereniging/
 sources:
 - KVK: jaarrekening wel of niet deponeren? | https://www.kvk.nl/deponeren/jaarrekening-wel-of-niet-deponeren/
 - Belastingdienst: kleineondernemersregeling (KOR) | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/

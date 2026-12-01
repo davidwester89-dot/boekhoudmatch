@@ -4,13 +4,14 @@ seo_title: Gratis boekhoudprogramma zzp 2026 (en de grenzen)
 description: Welke boekhoudprogramma's zijn gratis, en wat zijn de grenzen? Gratis pakketten, starterskortingen en proefperiodes op een rij, met bron en datum.
 crumb: Gratis boekhoudprogramma
 published: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-02
 vendors: tellow, rompslomp, jortt, eboekhouden, moneymonk
 related:
 - Boekhoudprogramma voor starters | /boekhoudprogramma-starters/
 - Rompslomp vs Tellow | /rompslomp-vs-tellow/
 - KOR en boekhoudsoftware | /kor-boekhoudprogramma/
 - Goedkoopste boekhoudprogramma | /goedkoopste-boekhoudprogramma/
+- Boekhoudprogramma voor een vereniging of stichting | /boekhoudprogramma-vereniging/
 sources:
 - Belastingdienst: kleineondernemersregeling (KOR) | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/
 - Belastingdienst: hoelang moet u gegevens bewaren? | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/ondernemen/administratie/hoelang-moet-u-gegevens-bewaren

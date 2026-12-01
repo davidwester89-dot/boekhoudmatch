@@ -43,4 +43,6 @@ export const AEO_GOLF1_PADEN = new Set(['/blog/wat-kost-een-boekhoudprogramma/',
 export const NEUTRAAL0112_PADEN = new Set(['/tellow/', '/moneymonk/', '/rompslomp/', '/silvasoft/', '/boekhoudprogramma-kiezen/']);
 // 1-12 (blog wk49 aangifte inkomstenbelasting): inlinks in bestaande zinnen; eigen bodywijziging.
 export const WK49_IB_INLINK_PADEN = new Set(['/boekhoudprogramma-eenmanszaak/', '/blog/voorlopige-aanslag-zzp/', '/urenregistratie-zzp/']);
-export const revisieDatum = (pad, vorige) => WK49_IB_INLINK_PADEN.has(pad) ? '2026-12-01' : (NEUTRAAL0112_PADEN.has(pad) || AEO_GOLF1_PADEN.has(pad)) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;
+// 2-12 (gids /boekhoudprogramma-vereniging/): inlink via 'Verder kiezen' op gratis en vof; eigen bodywijziging.
+export const VERENIGING_INLINK_PADEN = new Set(['/gratis-boekhoudprogramma/', '/boekhoudprogramma-vof/']);
+export const revisieDatum = (pad, vorige) => VERENIGING_INLINK_PADEN.has(pad) ? '2026-12-02' : WK49_IB_INLINK_PADEN.has(pad) ? '2026-12-01' : (NEUTRAAL0112_PADEN.has(pad) || AEO_GOLF1_PADEN.has(pad)) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;

@@ -193,10 +193,10 @@ test('SEO-herstel: /gidsen/ lastmod, zichtbare datum en dateModified blijven de 
   const gidsen = gidsPages();
   const hub = gidsHub(gidsen);
   const nieuwsteKind = gidsen.map((p) => p.updated).filter(Boolean).sort().at(-1);
-  assert.equal(nieuwsteKind, '2026-12-01'); // blog wk49 (push 1-12): inlinks eenmanszaak + urenregistratie; hub blijft eigen datum
-  assert.equal(hub.updated, '2026-11-08');
-  assert.equal(hub.stamp.updated, '2026-11-08');
-  assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-11-08');
+  assert.equal(nieuwsteKind, '2026-12-02'); // gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
+  assert.equal(hub.updated, '2026-12-02');
+  assert.equal(hub.stamp.updated, '2026-12-02');
+  assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-12-02');
 });
 
 test('Geen layoutverschuiving: cookiemelding fixed zonder body-padding; skiplink 48px; match-intro max. 1 regel', () => {
