@@ -3,7 +3,7 @@ title: Voorlopige aanslag als zzp'er: zo voorkom je een naheffing
 seo_title: Voorlopige aanslag zzp: aanvragen, wijzigen en rente
 description: Hoe werkt de voorlopige aanslag voor zzp'ers? Wanneer je hem aanvraagt of wijzigt, hoe je belastingrente voorkomt en wat je nu al kunt doen.
 date: 2026-10-16
-updated: 2026-12-03
+updated: 2026-12-01
 checked: 2026-10-16
 image: voorlopige-aanslag-zzp
 image_alt: Tijdlijn voorlopige aanslag voor zzp'ers: formulier vanaf december, aangifte vóór 1 mei, belastingrente vanaf 1 juli

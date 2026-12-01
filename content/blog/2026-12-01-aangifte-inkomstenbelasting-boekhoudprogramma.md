@@ -2,8 +2,8 @@
 title: Aangifte inkomstenbelasting 2026: wat je boekhoudprogramma doet
 seo_title: Aangifte inkomstenbelasting zzp: welk boekhoudprogramma?
 description: Welk boekhoudprogramma helpt bij je aangifte inkomstenbelasting over 2026? Rapport, controle of indienen per pakket, plus de cijfers en je eindejaarscheck.
-date: 2026-12-03
-updated: 2026-12-03
+date: 2026-12-01
+updated: 2026-12-01
 checked: 2026-11-30
 image: aangifte-inkomstenbelasting-boekhoudprogramma
 image_alt: Aangifte inkomstenbelasting 2026 voor zzp'ers: zelfstandigenaftrek € 1.200, urencriterium 1.225 uur per jaar, aangifte meestal vóór 1 mei 2027

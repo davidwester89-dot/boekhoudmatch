@@ -41,6 +41,6 @@ export const TECH1911_PADEN = new Set(['/urenregistratie-zzp/', '/bankkoppeling-
 export const AEO_GOLF1_PADEN = new Set(['/blog/wat-kost-een-boekhoudprogramma/', '/voorschotfactuur-maken/', '/bankkoppeling-boekhoudprogramma/', '/blog/kia-2026-zzp/']);
 // 1-12 (onbetaalde CTA → neutrale bronlink, laag op Golf 1): Tellow, MoneyMonk, Rompslomp, Silvasoft en de matchpagina. Geen hub-lift.
 export const NEUTRAAL0112_PADEN = new Set(['/tellow/', '/moneymonk/', '/rompslomp/', '/silvasoft/', '/boekhoudprogramma-kiezen/']);
-// 3-12 (blog wk49 aangifte inkomstenbelasting): inlinks in bestaande zinnen; eigen bodywijziging.
+// 1-12 (blog wk49 aangifte inkomstenbelasting): inlinks in bestaande zinnen; eigen bodywijziging.
 export const WK49_IB_INLINK_PADEN = new Set(['/boekhoudprogramma-eenmanszaak/', '/blog/voorlopige-aanslag-zzp/', '/urenregistratie-zzp/']);
-export const revisieDatum = (pad, vorige) => WK49_IB_INLINK_PADEN.has(pad) ? '2026-12-03' : (NEUTRAAL0112_PADEN.has(pad) || AEO_GOLF1_PADEN.has(pad)) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;
+export const revisieDatum = (pad, vorige) => WK49_IB_INLINK_PADEN.has(pad) ? '2026-12-01' : (NEUTRAAL0112_PADEN.has(pad) || AEO_GOLF1_PADEN.has(pad)) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;
