@@ -6,8 +6,6 @@ crumb: Boekhoudprogramma vereniging
 published: 2026-12-02
 updated: 2026-12-02
 checked: 2026-12-01
-image: boekhoudprogramma-vereniging
-image_alt: Dashboard van e-Boekhouden.nl op een tablet, met winst en verlies, openstaande posten en het saldo van de bankrekening
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
 - Boekhoudprogramma voor een vof | /boekhoudprogramma-vof/
@@ -33,7 +31,7 @@ Een vereniging werkt anders dan een zzp'er. Je stuurt niet een paar facturen aan
 
 ## De opties op een rij
 
-Prijzen per maand, zoals de aanbieder ze op 1 december 2026 op de eigen site zet.
+Prijzen per maand, zoals de aanbieder ze op 1 december 2026 op de eigen site zet. Informer en Jortt noemen ze exclusief btw; e-Boekhouden.nl vermeldt dit bij deze prijzen niet.
 
 | Aanbieder | Pakket | Prijs p/m | Wat de aanbieder noemt |
 | --- | --- | --- | --- |
@@ -48,11 +46,11 @@ Prijzen per maand, zoals de aanbieder ze op 1 december 2026 op de eigen site zet
 
 Bij Informer kost de automatische bankkoppeling € 1 per maand extra per rekening. De andere aanbieders in onze vergelijking hebben geen apart pakket voor verenigingen op hun site staan. Dat wil niet zeggen dat het niet kan; vraag het in dat geval na bij de aanbieder.
 
-## e-Boekhouden.nl: gemaakt voor de penningmeester
+## e-Boekhouden.nl: pakket voor verenigingen en stichtingen
 
 e-Boekhouden.nl heeft een aparte pagina en eigen prijzen voor verenigingen en stichtingen. Contributie stel je één keer in als terugkerende factuur. Daarna gaan de nota's volgens een vast schema de deur uit, en met een incassocontract bij je bank maakt het pakket de incassobestanden voor je. Je voegt gratis en onbeperkt gebruikers toe en bepaalt per persoon wat die mag zien. Zo kan de secretaris wel facturen sturen, maar niet in de financiën kijken.
 
-Voor het bestuur, de kascontrole en de ALV staan de overzichten klaar, zoals de balans en de resultatenrekening. Je zet ze ook om naar Excel. Een nieuw opgerichte vereniging of stichting boekhoudt gratis tot 15 maanden na de inschrijving bij de KVK. Al langer actief? Dan noemt de prijspagina 12 maanden 50% korting voor nieuwe klanten.
+Voor het bestuur, de kascontrole en de ALV staan de overzichten klaar, zoals de balans en de resultatenrekening. Je zet ze ook om naar Excel. Een nieuw opgerichte vereniging of stichting boekhoudt gratis tot 15 maanden na de inschrijving bij de KVK. Al langer actief? Dan geldt het gewone tarief uit de tabel.
 
 ## Informer: gratis voor ANBI-stichtingen
 
@@ -66,7 +64,7 @@ Jortt zegt gemaakt te zijn voor ondernemers van zzp'er tot bv, stichting en vere
 
 ## Welke past bij jouw vereniging?
 
-- **Veel leden en contributie per incasso:** kijk eerst naar e-Boekhouden.nl, het enige pakket in onze vergelijking met een ledenadministratie.
+- **Veel leden en contributie per incasso:** kijk eerst naar e-Boekhouden.nl: dat heeft een ledenadministratie met contributie-incasso. Informer en Jortt noemen die niet op hun pagina.
 - **Stichting met ANBI-status:** Informer is dan gratis.
 - **Je doet het met meerdere bestuursleden:** let op het aantal gebruikers. Bij e-Boekhouden.nl zijn extra gebruikers gratis; bij Informer hangt het af van het pakket.
 - **Weinig geld en weinig boekingen:** zie ook onze gids over een [gratis boekhoudprogramma](/gratis-boekhoudprogramma/), met de grenzen van gratis.
