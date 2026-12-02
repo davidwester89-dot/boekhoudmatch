@@ -169,7 +169,7 @@ html.consent-chosen .consent:not(.is-open){display:none}
 .consent .consent-btn:hover{background:var(--brand);border-color:var(--brand);color:#fff}
 .consent .consent-btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 body.consent-open{padding-bottom:var(--consent-h,0px)}
-@media(max-width:599px){.consent-btns{flex:1 1 100%}.consent .consent-btn{min-width:0}}
+@media(max-width:599px){.consent-btns{flex:1 1 100%}.consent .consent-btn{min-width:0;padding:10px 8px;font-size:.95rem}}
 @media print{.consent{display:none!important}}
 main[tabindex="-1"]:focus{outline:none}
 @media print{header.site,footer.site,.slot,nav.main,.presets,.mobilebar{display:none}.result{position:static}body{background:#fff}}
