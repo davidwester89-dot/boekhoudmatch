@@ -1,7 +1,8 @@
-// Cookiemuur en Google Analytics 4. Doet niets als er geen Metings-ID is (data-ga op <body> ontbreekt).
-// De muur staat in de HTML (layout.mjs); dit script koppelt de knoppen. gtag.js laadt pas na "Accepteren".
+// Cookiebanner en Google Analytics 4. Doet niets als er geen Metings-ID is (data-ga op <body> ontbreekt).
+// De banner staat in de HTML (layout.mjs); dit script koppelt de knoppen. gtag.js laadt pas na "Accepteren".
 // Logica: ./lib/consent.js (getest).
 import { createConsent } from './lib/consent.js';
+import { countClick } from './lib/klikteller.js';
 
 const body = document.body;
 const gaId = body.dataset.ga || '';
@@ -21,39 +22,33 @@ const TOOLS = {
 };
 
 const dialog = document.getElementById('consent');
-let returnFocus = null;
 
-function siteRoot() { return document.getElementById('site'); }
-
-function focusables() {
-  if (!dialog) return [];
-  return [...dialog.querySelectorAll('a[href], button:not([disabled])')];
+// Cookiebanner zonder muur: geen inert, geen focusval, geen overlay. De pagina blijft bruikbaar terwijl de banner staat.
+function setBannerHeight() {
+  if (!dialog || dialog.hidden) return;
+  document.documentElement.style.setProperty('--consent-h', `${dialog.offsetHeight}px`);
 }
 
 function close() {
   if (!dialog || dialog.hidden) return;
+  const wasInside = dialog.contains(document.activeElement);
   dialog.classList.remove('is-open');
   dialog.hidden = true;
   body.classList.remove('consent-open');
   document.documentElement.classList.add('consent-chosen');
-  const site = siteRoot();
-  if (site) site.removeAttribute('inert');
-  const wasInside = dialog.contains(document.activeElement);
-  if (returnFocus && document.contains(returnFocus) && !dialog.contains(returnFocus)) returnFocus.focus();
-  else if (wasInside) {
+  if (wasInside) {
     const m = document.getElementById('inhoud');
     if (m) {
       if (!m.hasAttribute('tabindex')) m.setAttribute('tabindex', '-1');
       m.focus({ preventScroll: true });
     }
   }
-  returnFocus = null;
 }
 
 function choose(ok) {
   if (ok) consent.accept(); else consent.reject();
   const msg = document.querySelector('.consent-status');
-  if (msg) msg.textContent = ok ? 'Bedankt, statistieken staan aan.' : 'Alleen essentiële cookies. Statistieken staan uit.';
+  if (msg) msg.textContent = ok ? 'Bedankt, statistieken staan aan.' : 'Geweigerd. Statistieken staan uit.';
   close();
 }
 
@@ -62,34 +57,15 @@ function open(focus) {
   dialog.hidden = false;
   dialog.classList.add('is-open');
   body.classList.add('consent-open');
-  const site = siteRoot();
-  if (site) site.setAttribute('inert', '');
+  setBannerHeight();
   const c = consent.choice();
   dialog.querySelectorAll('button[data-c]').forEach((b) => {
     b.setAttribute('aria-pressed', String((b.dataset.c === 'yes' && c === 'granted') || (b.dataset.c === 'no' && c === 'denied')));
   });
   if (focus) {
-    returnFocus = document.activeElement;
     const btn = dialog.querySelector('button');
     if (btn) btn.focus();
   }
-}
-
-function onKey(e) {
-  if (!dialog || dialog.hidden) return;
-  if (e.key === 'Escape') {
-    // Eerste bezoek: niet sluiten zonder keuze. Na een keuze (footer) mag Escape wel.
-    if (consent.choice() !== null) { e.preventDefault(); close(); }
-    return;
-  }
-  if (e.key !== 'Tab') return;
-  const items = focusables();
-  if (!items.length) return;
-  const first = items[0];
-  const last = items[items.length - 1];
-  const active = document.activeElement;
-  if (e.shiftKey && (active === first || !dialog.contains(active))) { e.preventDefault(); last.focus(); }
-  else if (!e.shiftKey && (active === last || !dialog.contains(active))) { e.preventDefault(); first.focus(); }
 }
 
 if (dialog) {
@@ -97,8 +73,14 @@ if (dialog) {
     const b = e.target.closest('button[data-c]');
     if (b) choose(b.dataset.c === 'yes');
   });
-  document.addEventListener('keydown', onKey);
+  window.addEventListener('resize', setBannerHeight);
 }
+
+// Anonieme klikteller voor partnerlinks: werkt ook zonder toestemming. Geen cookies, geen opslag, geen ID's (zie lib/klikteller.js).
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-vendor], a[rel~="sponsored"]');
+  if (a) countClick({ site: 'bm', page: location.pathname, link: a.dataset.vendor || a.hostname });
+});
 
 if (consent.enabled) {
   if (consent.init()) open(false);
@@ -107,8 +89,6 @@ if (consent.enabled) {
     dialog.hidden = true;
     body.classList.remove('consent-open');
     document.documentElement.classList.add('consent-chosen');
-    const site = siteRoot();
-    if (site) site.removeAttribute('inert');
   }
   document.addEventListener('click', (e) => {
     // Knoppen naar de match buiten de uitslag (aanbieder- en blogpagina's, sticky knop): match_cta met cta_type. De uitslag op de matchpagina telt kiezen.js zelf.

@@ -8,26 +8,25 @@ import { networkFor } from './network.mjs';
 export const GA_ID = (process.env.GA_ID ?? GA_CONFIG).trim();
 if (GA_ID && !GA_ID_RE.test(GA_ID)) throw new Error(`Ongeldige GA_ID "${GA_ID}" (verwacht G-XXXXXXXXXX)`);
 
-// Consent Mode v2 vóór paint: default denied, en geen flits van de muur als de keuze al vastligt (localStorage of cookie).
+// Consent Mode v2 vóór paint: default denied, en geen flits van de banner als de keuze al vastligt (localStorage of cookie).
 function consentBoot() {
   const key = JSON.stringify(CONSENT_KEY);
-  return `(function(){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',false);try{var k=${key};var raw=null;try{raw=localStorage.getItem(k);}catch(e){}if(!raw){var parts=(document.cookie||'').split(';');for(var i=0;i<parts.length;i++){var s=parts[i].trim();var eq=s.indexOf('=');if(eq>0&&s.slice(0,eq)===k){try{raw=decodeURIComponent(s.slice(eq+1));}catch(e2){}break;}}}if(raw){var c=JSON.parse(raw);var t=c&&Date.parse(c.date);if(c&&c.v===${CONSENT_VERSION}&&(c.choice==='granted'||c.choice==='denied')&&t===t&&Date.now()-t<=${MAX_AGE_DAYS}*864e5&&t-Date.now()<=864e5)document.documentElement.classList.add('consent-chosen');}}catch(e){}document.addEventListener('DOMContentLoaded',function(){if(!document.documentElement.classList.contains('consent-chosen')){var n=document.getElementById('site');if(n)n.setAttribute('inert','');}});})();`;
+  return `(function(){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',false);try{var k=${key};var raw=null;try{raw=localStorage.getItem(k);}catch(e){}if(!raw){var parts=(document.cookie||'').split(';');for(var i=0;i<parts.length;i++){var s=parts[i].trim();var eq=s.indexOf('=');if(eq>0&&s.slice(0,eq)===k){try{raw=decodeURIComponent(s.slice(eq+1));}catch(e2){}break;}}}if(raw){var c=JSON.parse(raw);var t=c&&Date.parse(c.date);if(c&&c.v===${CONSENT_VERSION}&&(c.choice==='granted'||c.choice==='denied')&&t===t&&Date.now()-t<=${MAX_AGE_DAYS}*864e5&&t-Date.now()<=864e5)document.documentElement.classList.add('consent-chosen');}}catch(e){}})();`;
 }
 const CONSENT_BOOT = GA_ID ? consentBoot() : '';
 const CONSENT_BOOT_HASH = CONSENT_BOOT ? createHash('sha256').update(CONSENT_BOOT).digest('base64') : '';
 
 function consentDialog() {
-  return `<div class="consent" id="consent" role="dialog" aria-modal="true" aria-labelledby="consent-brand consent-title" aria-describedby="consent-text">
+  // Cookiebanner (geen muur): de pagina blijft leesbaar en bruikbaar. Weigeren en Accepteren zijn even groot en even zichtbaar.
+  return `<section class="consent" id="consent" aria-labelledby="consent-title" aria-describedby="consent-text">
 <div class="consent-in">
-<div class="logo">${LOGO}<span id="consent-brand">Boekhoud<b>Match</b></span></div>
-<h2 id="consent-title">Cookies</h2>
-<p id="consent-text">We gebruiken cookies om bezoeken te meten en de site te verbeteren. <a href="/privacy/#cookies">Meer info</a></p>
+<p id="consent-text"><strong id="consent-title">Cookies</strong> Mogen we bezoeken meten met Google Analytics? Zonder toestemming plaatsen we geen statistiekcookies. <a href="/privacy/#cookies">Meer info</a></p>
 <div class="consent-btns">
+<button type="button" class="consent-btn" data-c="no">Weigeren</button>
 <button type="button" class="consent-btn" data-c="yes">Accepteren</button>
-<button type="button" class="consent-btn consent-btn-essential" data-c="no">Alleen essentieel</button>
 </div>
 </div>
-</div>
+</section>
 <p class="consent-status sr" role="status"></p>`;
 }
 // Content-Security-Policy: Google-domeinen alleen als Analytics aanstaat (gtag.js laadt pas na toestemming).
@@ -119,7 +118,7 @@ export function layout(p) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${p.path === '/' ? '<meta name="e08923fead07e26" content="c805cc3c2262098e1a99fce841da04b0" />' : ''}
 ${p.path === '/' ? "<meta name='impact-site-verification' value='e1c6b8c2-72b5-42c6-aadd-6a6805972669'>" : ''}
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'${CONSENT_BOOT_HASH ? ` 'sha256-${CONSENT_BOOT_HASH}'` : ''}${G.script}; style-src 'self' 'unsafe-inline'; img-src 'self' data:${G.img}; media-src 'self'; connect-src 'self'${G.connect}; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'${CONSENT_BOOT_HASH ? ` 'sha256-${CONSENT_BOOT_HASH}'` : ''}${G.script}; style-src 'self' 'unsafe-inline'; img-src 'self' data:${G.img}; media-src 'self'; connect-src 'self' https://www.goodfellassimracing.nl${G.connect}; base-uri 'self'; form-action 'self'; object-src 'none'">
 ${CONSENT_BOOT ? `<script>${CONSENT_BOOT}</script>` : ''}
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>${esc(p.title)}</title>
@@ -138,7 +137,7 @@ ${p.article ? `<meta property="article:published_time" content="${p.article.date
 ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>
 <body${bodyCls ? ` class="${bodyCls}"` : ''}${GA_ID ? ` data-ga="${GA_ID}"` : ''}>
-<div id="site"${GA_ID ? ' class="needs-consent"' : ''}>
+<div id="site">
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <header class="site"><div class="wrap">
 <a class="logo" href="/" aria-label="${SITE.name}, naar de homepage">${LOGO}<span>Boekhoud<b>Match</b></span></a>

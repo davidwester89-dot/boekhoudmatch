@@ -265,11 +265,11 @@ const GA_COOKIE = GA_ID ? `_ga_${GA_ID.slice(2)}` : '_ga_<ID>';
 const gaHtml = `
 <h2 id="cookies">Cookies en statistieken</h2>
 <p>We gebruiken Google Analytics 4 om te zien hoeveel mensen de site bezoeken, hoe ze ons vinden (bijvoorbeeld via Google) en welke pagina's en tools ze gebruiken. Zo weten we wat helpt en wat beter kan.</p>
-<p><strong>Alleen met jouw toestemming.</strong> Pas als je op “Accepteren” klikt, laden we Google Analytics en plaatst Google cookies. Kies je “Alleen essentieel”, of kies je niets, dan laden we geen statistieken en plaatst Google niets. De site werkt in alle gevallen volledig.</p>
+<p><strong>Alleen met jouw toestemming.</strong> Pas als je op “Accepteren” klikt, laden we Google Analytics en plaatst Google cookies. Kies je “Weigeren”, of kies je niets, dan laden we geen statistieken en plaatst Google niets. De site werkt in alle gevallen volledig.</p>
 <div class="table-wrap"><table class="data">
 <thead><tr><th scope="col">Cookie</th><th scope="col">Doel</th><th scope="col">Bewaartermijn</th></tr></thead>
 <tbody>
-<tr><td><code>bm-consent</code></td><td>Onthoudt of je statistieken accepteert of alleen essentiële cookies wilt. Dezelfde keuze staat ook in de lokale opslag van je browser.</td><td>12 maanden</td></tr>
+<tr><td><code>bm-consent</code></td><td>Onthoudt of je statistieken accepteert of weigert. Dezelfde keuze staat ook in de lokale opslag van je browser.</td><td>12 maanden</td></tr>
 <tr><td><code>_ga</code></td><td>Onderscheidt bezoekers met een willekeurig nummer, zodat we unieke bezoekers kunnen tellen.</td><td>1 jaar</td></tr>
 <tr><td><code>${GA_COOKIE}</code></td><td>Houdt bij welke pagina's in één bezoek worden bekeken.</td><td>1 jaar</td></tr>
 </tbody></table></div>
@@ -280,6 +280,8 @@ const gaHtml = `
 <li>Of de boekhoudmatch wordt gestart en afgerond, met de naam van het best passende pakket, welke rekentool wordt gebruikt en op welke aanbieder wordt geklikt.</li>
 <li>Nooit wat je in de tools invult, zoals omzet, inkomen of je antwoorden. We koppelen de gegevens niet aan je naam of andere gegevens.</li>
 </ul>
+<h3>Anonieme kliktelling, zonder toestemming</h3>
+<p>Klik je op een link naar een aanbieder, dan tellen we die klik, ook als je statistieken weigert. We sturen alleen de naam van de site, de pagina (zonder wat er achter het vraagteken staat) en de naam van de link naar onze eigen teller, die draait bij onze hostingpartij Strato in Duitsland. We plaatsen of lezen daarvoor niets op je apparaat en gebruiken geen ID's. De teller bewaart geen IP-adressen, alleen het aantal kliks per dag, pagina en link. Zo zien we welke vergelijkingen helpen. De grondslag is ons gerechtvaardigd belang (artikel 6 lid 1 onder f AVG).</p>
 <h3>Privacyvriendelijk ingesteld</h3>
 <ul>
 <li>Google Analytics 4 slaat geen IP-adressen op.</li>
@@ -290,7 +292,7 @@ const gaHtml = `
 <p>Google Ireland Limited verwerkt de statistieken in onze opdracht, op basis van de verwerkersvoorwaarden van Google. Gegevens kunnen ook worden verwerkt door Google LLC in de Verenigde Staten. Google LLC is gecertificeerd onder het EU-VS Data Privacy Framework, waarvoor de Europese Commissie een adequaatheidsbesluit heeft genomen. Meer informatie: <a href="https://policies.google.com/privacy?hl=nl" rel="noopener">privacybeleid van Google</a> en <a href="https://business.safety.google/adsprocessorterms/" rel="noopener">verwerkersvoorwaarden van Google</a>.</p>
 <p>De grondslag is jouw toestemming (artikel 11.7a Telecommunicatiewet en artikel 6 lid 1 onder a AVG).</p>
 <h3>Toestemming wijzigen of intrekken</h3>
-<p>Dat kan altijd, net zo makkelijk als geven: klik op <a href="#cookies" data-consent-open>Cookie-instellingen</a> (ook onderaan elke pagina) en kies “Alleen essentieel”. We stoppen dan direct met meten en wissen de Google Analytics-cookies. Je kunt cookies ook wissen via de instellingen van je browser.</p>
+<p>Dat kan altijd, net zo makkelijk als geven: klik op <a href="#cookies" data-consent-open>Cookie-instellingen</a> (ook onderaan elke pagina) en kies “Weigeren”. We stoppen dan direct met meten en wissen de Google Analytics-cookies. Je kunt cookies ook wissen via de instellingen van je browser.</p>
 <h2>Jouw rechten</h2>
 <p>Je mag ons vragen welke gegevens we over je hebben, of die laten aanpassen of verwijderen. Mail ons daarvoor. Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>`;
 
