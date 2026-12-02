@@ -7,6 +7,15 @@ import { situaties } from '../lib/situaties.mjs';
 import { btwVanExcl } from '../lib/btw.js';
 import { euro2 } from '../lib/format.js';
 import { HERO_ART } from '../hero-art.mjs';
+import { uitgaand, NOOT_HTML } from '../lib/partnerlinks.js';
+
+// Knop per situatie (design-review 2-12-2026). Partnerlink: knop naar de aanbieder. Geen partnerlink: zelfde knop naar onze eigen
+// aanbiederpagina (merken in NEUTRALE_BRONNEN krijgen geen uitgaande CTA). Zelfde stijl voor iedereen; de keuze zelf leest dit nooit.
+function sitActie(a) {
+  const u = uitgaand(a), rev = vendorHref(a.id);
+  if (!u.partner) return `<span class="sit-act"><a class="btn" href="${rev}" data-pos="home_situatie">Bekijk ${esc(a.naam)}</a></span>`;
+  return `<span class="sit-act"><a class="btn" href="${esc(u.href)}" target="_blank" rel="${u.rel}" data-vendor="${esc(a.naam)}" data-pos="home_situatie" data-cta="visit">Bekijk ${esc(a.naam)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a><a class="sit-why" href="${rev}">Waarom deze?<span class="sr-only"> ${esc(a.naam)}</span></a></span>`;
+}
 // Uitkomst bij de standaardinvoer (€ 100 excl., 21%) al in de HTML, zodat er bij laden niets verspringt (zelfde opbouw als js/btw.js).
 const BTW0 = btwVanExcl(100, 0.21);
 const BTW0_ROWS = [['Exclusief btw', euro2(BTW0.excl)], ['Btw 21%', euro2(BTW0.btw)], ['Inclusief btw', euro2(BTW0.incl), 'total']].map(([l, v, c]) => `<tr${c ? ` class="${c}"` : ''}><td>${l}</td><td>${v}</td></tr>`).join('');
@@ -84,8 +93,8 @@ ${HERO_ART}
 <h2>Beste keuze per situatie</h2>
 <p class="sub">Een vaste regel op prijs en functies, uit de prijspagina's van de aanbieders. Partnerschappen tellen niet mee.</p>
 <ol class="sitlist">
-${situaties().filter((x) => x.top).map((x) => `<li><span class="sit-logo">${logoImg(x.top.a)}</span><span class="sit-txt"><strong>${esc(x.titel)}</strong><span>${esc(x.regel)}</span></span><span class="sit-pick">${esc(x.top.a.naam)} ${esc(x.top.p.naam)}<b>${e2(x.top.prijs)} p/m</b></span><a class="sit-why" href="${vendorHref(x.top.a.id)}">Waarom?<span class="sr-only"> ${esc(x.top.a.naam)}</span></a></li>`).join('\n')}
-</ol>
+${situaties().filter((x) => x.top).map((x) => `<li><span class="sit-logo">${logoImg(x.top.a)}</span><span class="sit-txt"><strong>${esc(x.titel)}</strong><span>${esc(x.regel)}</span></span><span class="sit-pick">${esc(x.top.a.naam)} ${esc(x.top.p.naam)}<b>${e2(x.top.prijs)} p/m</b></span>${sitActie(x.top.a)}</li>`).join('\n')}
+</ol>${situaties().some((x) => x.top && uitgaand(x.top.a).partner) ? NOOT_HTML : ''}
 <p><a href="/boekhoudprogramma-kiezen/">Jouw situatie is anders? Doe de match →</a></p>
 <p>Wil je weten wat een pakket per maand kost? Bekijk bijvoorbeeld de <a href="/jortt/">Jortt kosten</a> per pakket. Heb je een bv? Lees dan welk <a href="/boekhoudprogramma-bv/">boekhoudpakket voor een bv</a> je nodig hebt.</p>
 

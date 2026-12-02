@@ -275,8 +275,8 @@ footer.site .net li{max-width:100%;flex:0 0 auto}
 .trustbar svg{width:22px;height:22px;flex:none;color:var(--green)}
 .logobar .logos{gap:var(--s2)}
 .logobar .logo-tile{border-color:transparent;background:transparent;height:64px}
-.logobar .logo-tile img{filter:grayscale(1);opacity:.75;transition:filter .15s,opacity .15s}
-.logobar .logo-tile:hover img,.logobar .logo-tile:focus-visible img{filter:none;opacity:1}
+.logobar .logo-tile img{transition:transform .15s}
+.logobar .logo-tile:hover img,.logobar .logo-tile:focus-visible img{transform:scale(1.04)}
 .logobar .logo-tile .wordmark{color:#4a5660}
 .sitlist{list-style:none;padding:0;margin:0 0 var(--s4);border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
 .sitlist li{display:grid;grid-template-columns:96px 1fr;gap:var(--s2) var(--s4);align-items:center;padding:var(--s4);border-top:1px solid var(--line)}
@@ -284,8 +284,10 @@ footer.site .net li{max-width:100%;flex:0 0 auto}
 .sit-logo img,.sit-logo .wordmark{width:96px;height:29px;object-fit:contain;object-position:left center;display:flex;align-items:center;font-size:.95rem}
 .sit-txt{display:flex;flex-direction:column}.sit-txt span{font-size:.95rem;color:var(--muted);line-height:1.4}
 .sit-pick{font-weight:600;display:flex;flex-direction:column}.sit-pick b{color:var(--ink);font-weight:800}
-.sit-why{display:inline-flex;align-items:center;min-height:48px;font-weight:600}
-@media(max-width:699px){.sit-pick,.sit-why{grid-column:2}.sit-why{min-height:44px}}
+.sit-act{display:flex;flex-direction:column;align-items:center;gap:2px}
+.sit-act .btn{white-space:nowrap;min-height:48px}
+.sit-why{display:inline-flex;align-items:center;min-height:40px;font-size:.9rem;font-weight:600}
+@media(max-width:699px){.sit-pick{grid-column:2}.sit-act{grid-column:1/-1;align-items:stretch}.sit-act .btn{width:100%}.sit-why{justify-content:center}}
 @media(min-width:700px){.sitlist li{grid-template-columns:110px 1.6fr 1fr auto}}
 .band.method-band{border-radius:var(--r);padding:var(--s6) var(--s5);margin-top:var(--s7)}
 .method-band h2{margin-top:0}
@@ -478,3 +480,6 @@ main:has(.band-sec) .report{margin-top:24px}
 .sources li,.article ul li,.gidslijst li{margin:0}.sources li>a,.article ul li>a:only-child,.gidslijst li>a{display:block;padding:10px 0}
 footer.site li a,.crumbs a,table a,.vhead h3 a{display:inline-block;min-width:44px}
 }
+
+/* Mobiel: keuzehulp direct in beeld; illustratie pas vanaf 700px (design-review 2-12-2026) */
+@media(max-width:699px){.hero-art{display:none}.hero-side .hero-q{margin:8px 0 0}}
