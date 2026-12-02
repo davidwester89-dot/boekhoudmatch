@@ -34,13 +34,15 @@ test('partnerlinks: Jortt/Moneybird via Daisycon, e-Boekhouden via Awin (homepag
   assert.equal(uitgaand(byId.exact).partner, false);
 });
 
-test('aanbiederpagina Jortt/Moneybird/e-Boekhouden: knop sponsored + precies één partnerzin; andere aanbieders geen zin', () => {
+test('aanbiederpagina Jortt/Moneybird/e-Boekhouden: knop sponsored boven en onder, elk met één partnerzin; andere aanbieders geen zin', () => {
   for (const p of aanbiederPages) {
     const html = partnerNoten(layout(p));
     const n = html.split(NOOT_HTML).length - 1;
     if (p.path === '/jortt/' || p.path === '/moneybird/' || p.path === '/e-boekhouden/') {
-      assert.equal(n, 1, p.path);
-      assert.match(html, /<div class="card vendor-out"><a class="btn" href="https:\/\/[^"]+" target="_blank" rel="nofollow sponsored noopener"/);
+      // 2-12-2026: knop ook boven de pakkettabel (data-pos aanbiederpagina_top); elk blok zijn eigen partnerzin.
+      assert.equal(n, 2, p.path);
+      assert.equal([...html.matchAll(/<div class="card vendor-out"><a class="btn" href="https:\/\/[^"]+" target="_blank" rel="nofollow sponsored noopener"/g)].length, 2, p.path);
+      assert.ok(html.indexOf('data-pos="aanbiederpagina_top"') < html.indexOf('<h2>Pakketten en prijzen</h2>'), p.path);
     } else assert.equal(n, 0, p.path);
   }
 });
