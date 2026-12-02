@@ -297,7 +297,7 @@ const gaHtml = `
 <p>Je mag ons vragen welke gegevens we over je hebben, of die laten aanpassen of verwijderen. Mail ons daarvoor. Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>`;
 
 // Datum van de laatste inhoudelijke wijziging van /privacy/ (los van SITE.updated): stempel, "Bijgewerkt op", dateModified en lastmod.
-export const PRIVACY_UPDATED = '2026-11-30';
+export const PRIVACY_UPDATED = '2026-12-02';
 
 export const privacy = {
   path: '/privacy/',
