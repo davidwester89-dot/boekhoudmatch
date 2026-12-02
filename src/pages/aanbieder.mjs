@@ -10,11 +10,11 @@ import { e2, checked, vanaf, bronLinks, pakketTabel, logo, softwareSchema, btwNo
 import { vsVoor } from '../lib/vsgidsen.mjs';
 
 // Uitgaande knop naar de aanbieder: partnerlink alleen als die is goedgekeurd, anders gewone link.
-function uitCta(a, r) {
+function uitCta(a, r, pos = 'aanbiederpagina') {
   const u = uitgaand(a);
   if (u.bron) return `<div class="card vendor-out">${bronLinkHtml(a.id)}</div>`;
   const c = ctaTekst(r.kort, { proef: r.proef, prijs: Math.min(...a.plannen.map((p) => p.prijs)), id: a.id });
-  return `<div class="card vendor-out"><a class="btn" href="${esc(u.href)}" target="_blank" rel="${u.rel}" data-vendor="${esc(a.naam)}" data-pos="aanbiederpagina" data-cta="${c.gratis ? 'trial' : 'visit'}">${esc(c.tekst)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a></div>`;
+  return `<div class="card vendor-out"><a class="btn" href="${esc(u.href)}" target="_blank" rel="${u.rel}" data-vendor="${esc(a.naam)}" data-pos="${pos}" data-cta="${c.gratis ? 'trial' : 'visit'}">${esc(c.tekst)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a></div>`;
 }
 // Praktijktest-sectie (alleen als er een test is). Feiten uit praktijktests.js, geen scores.
 function praktijkSectie(a, r, t) {
@@ -80,6 +80,7 @@ ${a.id === 'moneybird' ? `${faqHtml}\n${naGratis}\n` : ''}
 <div class="vhead big">${logo(a, false)}</div>
 <dl class="vfacts wide"><dt>Vanaf</dt><dd>${v.prijs === 0 ? 'gratis' : `${e2(v.prijs)} p/m`} (${esc(v.naam)}${v.perFactuur ? `, ${e2(v.perFactuur)} per factuur` : ''})</dd><dt>Limiet die vaak knelt</dt><dd>${esc(r.knelt)}</dd><dt>Sterk</dt><dd>${esc(r.sterk)}</dd><dt>Zwak</dt><dd>${esc(r.zwak)}</dd><dt>Gratis proberen</dt><dd>${r.proef ? `${r.proef} dagen` : UNK}</dd>${a.actie ? `<dt>Actie</dt><dd>${esc(a.actie)}</dd>` : ''}</dl>
 
+${uitgaand(a).partner ? uitCta(a, r, 'aanbiederpagina_top') : ''}
 <h2>Pakketten en prijzen</h2>
 ${pakketTabel(a)}${naTabel}
 <details><summary>Goed om te weten</summary><p>${esc(a.noot)}${r.nootLink ? ` ${r.nootLink}` : ''}</p></details>
