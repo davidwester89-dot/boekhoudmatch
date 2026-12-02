@@ -17,12 +17,12 @@ const CONSENT_BOOT = GA_ID ? consentBoot() : '';
 const CONSENT_BOOT_HASH = CONSENT_BOOT ? createHash('sha256').update(CONSENT_BOOT).digest('base64') : '';
 
 function consentDialog() {
-  // Cookiebanner (geen muur): de pagina blijft leesbaar en bruikbaar. Weigeren en Accepteren zijn even groot en even zichtbaar.
+  // Cookiebanner (geen muur): de pagina blijft leesbaar en bruikbaar. "Alleen essentieel" (weigeren) en "Accepteren" zijn even groot en even zichtbaar.
   return `<section class="consent" id="consent" aria-labelledby="consent-title" aria-describedby="consent-text">
 <div class="consent-in">
 <p id="consent-text"><strong id="consent-title">Cookies</strong> Mogen we bezoeken meten met Google Analytics? Zonder toestemming plaatsen we geen statistiekcookies. <a href="/privacy/#cookies">Meer info</a></p>
 <div class="consent-btns">
-<button type="button" class="consent-btn" data-c="no">Weigeren</button>
+<button type="button" class="consent-btn" data-c="no">Alleen essentieel</button>
 <button type="button" class="consent-btn" data-c="yes">Accepteren</button>
 </div>
 </div>
@@ -118,7 +118,7 @@ export function layout(p) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${p.path === '/' ? '<meta name="e08923fead07e26" content="c805cc3c2262098e1a99fce841da04b0" />' : ''}
 ${p.path === '/' ? "<meta name='impact-site-verification' value='e1c6b8c2-72b5-42c6-aadd-6a6805972669'>" : ''}
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'${CONSENT_BOOT_HASH ? ` 'sha256-${CONSENT_BOOT_HASH}'` : ''}${G.script}; style-src 'self' 'unsafe-inline'; img-src 'self' data:${G.img}; media-src 'self'; connect-src 'self' https://www.goodfellassimracing.nl${G.connect}; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'${CONSENT_BOOT_HASH ? ` 'sha256-${CONSENT_BOOT_HASH}'` : ''}${G.script}; style-src 'self' 'unsafe-inline'; img-src 'self' data:${G.img}; media-src 'self'; connect-src 'self'${G.connect}; base-uri 'self'; form-action 'self'; object-src 'none'">
 ${CONSENT_BOOT ? `<script>${CONSENT_BOOT}</script>` : ''}
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>${esc(p.title)}</title>

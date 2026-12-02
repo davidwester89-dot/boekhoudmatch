@@ -2,7 +2,6 @@
 // De banner staat in de HTML (layout.mjs); dit script koppelt de knoppen. gtag.js laadt pas na "Accepteren".
 // Logica: ./lib/consent.js (getest).
 import { createConsent } from './lib/consent.js';
-import { countClick } from './lib/klikteller.js';
 
 const body = document.body;
 const gaId = body.dataset.ga || '';
@@ -48,7 +47,7 @@ function close() {
 function choose(ok) {
   if (ok) consent.accept(); else consent.reject();
   const msg = document.querySelector('.consent-status');
-  if (msg) msg.textContent = ok ? 'Bedankt, statistieken staan aan.' : 'Geweigerd. Statistieken staan uit.';
+  if (msg) msg.textContent = ok ? 'Bedankt, statistieken staan aan.' : 'Alleen essentiële cookies. Statistieken staan uit.';
   close();
 }
 
@@ -75,12 +74,6 @@ if (dialog) {
   });
   window.addEventListener('resize', setBannerHeight);
 }
-
-// Anonieme klikteller voor partnerlinks: werkt ook zonder toestemming. Geen cookies, geen opslag, geen ID's (zie lib/klikteller.js).
-document.addEventListener('click', (e) => {
-  const a = e.target.closest('a[data-vendor], a[rel~="sponsored"]');
-  if (a) countClick({ site: 'bm', page: location.pathname, link: a.dataset.vendor || a.hostname });
-});
 
 if (consent.enabled) {
   if (consent.init()) open(false);

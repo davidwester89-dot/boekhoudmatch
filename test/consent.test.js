@@ -216,7 +216,7 @@ test('build met GA_ID: consent-script en CSP, geen gtag.js in de HTML, privacypa
   assert.match(home, /<script type="module" src="\/js\/consent\.js"><\/script>/);
   assert.match(home, new RegExp(`<body[^>]* data-ga="${ID}"`));
   assert.match(home, /script-src 'self' 'sha256-[A-Za-z0-9+/=]+' https:\/\/www\.googletagmanager\.com;/);
-  assert.match(home, /connect-src 'self' https:\/\/www\.goodfellassimracing\.nl https:\/\/\*\.google-analytics\.com/);
+  assert.match(home, /connect-src 'self' https:\/\/\*\.google-analytics\.com/);
   assert.doesNotMatch(home, /<script[^>]+src="https:\/\/www\.googletagmanager/);
   assert.match(home, /data-consent-open>Cookie-instellingen</);
   const stub = home.match(/<script>(\(function\(\)\{window\.dataLayer[\s\S]*?\}\)\(\);)<\/script>/);
@@ -229,10 +229,9 @@ test('build met GA_ID: consent-script en CSP, geen gtag.js in de HTML, privacypa
   // Banner, geen muur: geen dialoog, geen aria-modal, geen inert; Weigeren en Accepteren gelijkwaardig (zelfde class).
   assert.match(home, /<section class="consent" id="consent" aria-labelledby="consent-title"/);
   assert.doesNotMatch(home, /aria-modal|role="dialog"|inert|needs-consent/);
-  assert.match(home, /<button type="button" class="consent-btn" data-c="no">Weigeren<\/button>\n<button type="button" class="consent-btn" data-c="yes">Accepteren<\/button>/);
-  assert.match(home, /connect-src 'self' https:\/\/www\.goodfellassimracing\.nl/);
-  for (const s of ['_ga', '_ga_TEST12345', '14 maanden', 'Data Privacy Framework', 'Google Ireland', 'id="cookies"', 'Weigeren', 'Anonieme kliktelling', 'bm-consent']) assert.ok(privacy.includes(s), s);
-  assert.doesNotMatch(privacy, /Alleen essentieel|geen cookie/);
+  assert.match(home, /<button type="button" class="consent-btn" data-c="no">Alleen essentieel<\/button>\n<button type="button" class="consent-btn" data-c="yes">Accepteren<\/button>/);
+  for (const s of ['_ga', '_ga_TEST12345', '14 maanden', 'Data Privacy Framework', 'Google Ireland', 'id="cookies"', 'Alleen essentieel', 'bm-consent']) assert.ok(privacy.includes(s), s);
+  assert.doesNotMatch(privacy, /Weigeren|geen cookie/);
   for (const h of [home, privacy]) assert.doesNotMatch(h.replace(/<script[\s\S]*?<\/script>/g, ''), /geen cookies|zonder cookies/i);
   assert.throws(() => execFileSync(process.execPath, ['--input-type=module', '-e', "await import('./src/layout.mjs')"], { env: { ...process.env, GA_ID: 'UA-1' }, cwd: new URL('..', import.meta.url), stdio: 'pipe' }));
 });
@@ -254,21 +253,7 @@ test('form.js zet invoer in de URL via de originele History.prototype.replaceSta
   assert.doesNotMatch(src.replace(/history\.replaceState\(history\.state/, ''), /history\.replaceState\(/);
 });
 
-test('klikteller: alleen site, schoon pad en linknaam; geen query, geen ID', async () => {
-  const { clickPayload, countClick } = await import('../src/lib/klikteller.js');
-  assert.deepEqual(JSON.parse(clickPayload({ site: 'bm', page: '/jortt/?omzet=85000#x', link: 'e-Boekhouden.nl' })), { s: 'bm', p: '/jortt/', l: 'e-Boekhouden.nl' });
-  assert.deepEqual(JSON.parse(clickPayload({ site: 'bm', page: '/a b/<x>', link: 'Exact Online' })), { s: 'bm', p: '/ab/x', l: 'ExactOnline' });
-  const calls = [];
-  const orig = globalThis.fetch;
-  globalThis.fetch = (url, o) => { calls.push([url, o]); return Promise.resolve(); };
-  try { assert.equal(countClick({ site: 'bm', page: '/', link: 'Jortt' }), true); } finally { globalThis.fetch = orig; }
-  assert.equal(calls[0][1].credentials, 'omit');
-  assert.equal(calls[0][1].keepalive, true);
-  assert.equal(countClick({ site: 'bm', page: '/', link: 'x' }, ''), false);
-});
-
-test('consent.js: geen muur meer (geen inert of focusval), anonieme teller los van toestemming', () => {
+test('consent.js: geen muur meer (geen inert of focusval)', () => {
   const js = readFileSync(new URL('../src/assets/js/consent.js', import.meta.url), 'utf8');
   assert.doesNotMatch(js, /setAttribute\('inert'|'Tab'/);
-  assert.match(js, /countClick\(/);
 });
