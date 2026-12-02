@@ -475,3 +475,9 @@ main:has(.band-sec) .report{margin-top:24px}
 
 /* Partnerzin per blok met partnerlinks (vervangt het label per knop) */
 .pnoot{font-size:.875rem;color:var(--muted);margin:6px 0 0}
+/* Tapdoelen op touchschermen minimaal 44x44 px (mobiel-optimalisatie 2-12-2026). Alleen layout. */
+@media (pointer:coarse){
+.report a,.post-meta a,.mini-cta a:not(.btn),.match-cta a:not(.btn),.card>a:not(.btn),.wrap>p>a:only-child,.sec>p>a:only-child{display:inline-block;padding:12px 0;margin:-12px 0}
+.sources li,.article ul li,.gidslijst li{margin:0}.sources li>a,.article ul li>a:only-child,.gidslijst li>a{display:block;padding:10px 0}
+footer.site li a,.crumbs a,table a,.vhead h3 a{display:inline-block;min-width:44px}
+}
