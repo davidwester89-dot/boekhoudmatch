@@ -529,3 +529,6 @@ footer.site li a,.crumbs a,table a,.vhead h3 a{display:inline-block;min-width:44
 .ptag svg{width:13px;height:13px;color:var(--ok)}
 .ov th .ptag{margin:6px 0 0;display:flex;width:max-content}
 .pick .ptag{position:absolute;top:var(--s4);right:var(--s4);margin:0}
+
+/* Partnertag: label "Official Partner" (3-12) */
+.ptag::before{content:"Official";margin-right:.25em}
