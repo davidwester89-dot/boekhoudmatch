@@ -483,3 +483,44 @@ footer.site li a,.crumbs a,table a,.vhead h3 a{display:inline-block;min-width:44
 
 /* Mobiel: keuzehulp direct in beeld; illustratie pas vanaf 700px (design-review 2-12-2026) */
 @media(max-width:699px){.hero-art{display:none}.hero-side .hero-q{margin:8px 0 0}}
+
+/* Conversie-voorbeeld 2-12-2026: kaarten per situatie + overzichtstabel */
+.picks-sec{padding-top:var(--s7)}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:var(--s4);margin:var(--s5) 0 var(--s3)}
+.pick{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:var(--s6) var(--s5) var(--s5);box-shadow:0 18px 40px -30px rgba(20,24,40,.35);transition:transform .15s,box-shadow .15s}
+.pick:hover{transform:translateY(-2px);box-shadow:0 24px 48px -28px rgba(20,24,40,.45)}
+.pick-badge{position:absolute;top:-13px;left:var(--s5);margin:0;background:var(--green);color:#fff;font-size:.8rem;font-weight:700;padding:4px 12px;border-radius:99px;letter-spacing:.01em}
+.pick-logo{height:44px;display:flex;align-items:center}.pick-logo img{max-height:40px;width:auto}
+.pick-name{font-size:1.05rem;margin:var(--s3) 0 0}
+.pick-price{margin:var(--s1) 0 var(--s3);color:var(--muted)}.pick-price b{font-size:1.9rem;color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pick-pts{list-style:none;padding:0;margin:0 0 var(--s4);display:grid;gap:6px;font-size:.95rem}
+.pick-pts li{display:flex;gap:8px;align-items:flex-start}
+.pick-pts li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%231f5f4f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.pick-act{margin-top:auto;display:grid;gap:2px;text-align:center}.pick-act .btn{width:100%;min-height:52px;font-size:1rem;padding:10px 16px}
+.pick-why{display:inline-flex;justify-content:center;align-items:center;min-height:40px;font-size:.9rem;font-weight:600}
+.pick-rule{margin:var(--s3) 0 0;padding-top:var(--s3);border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);line-height:1.45}
+.picks-more{font-weight:700}
+.ov{width:100%;font-variant-numeric:tabular-nums}
+.ov th,.ov td{vertical-align:middle}
+.ov-logo img{max-height:30px;width:auto;display:block}
+.ov .ok{color:var(--ok);font-weight:700}.ov .no{color:var(--muted)}
+.ov-act{text-align:right}.ov-act .btn{min-height:44px;padding:8px 16px;font-size:.92rem;white-space:nowrap}
+@media(max-width:699px){
+ .picks{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 2px 12px;margin-inline:-2px}
+ .pick{scroll-snap-align:start}
+ .ov-wrap{overflow:visible}.ov thead{display:none}
+ .ov,.ov tbody,.ov tr,.ov th,.ov td{display:block;width:auto}
+ .ov tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+ .ov th[scope=row]{grid-column:1/-1;border:0;padding:0 0 6px}
+ .ov td{border:0;padding:2px 0;font-size:.92rem}.ov td::before{content:attr(data-l);display:block;font-size:.75rem;color:var(--muted)}
+ .ov-act{grid-column:1/-1;text-align:left;padding-top:8px!important}.ov-act .btn{width:100%}
+}
+.picks-sec{padding-bottom:var(--s5)}.picks-sec+.sec{padding-top:var(--s4)}
+.ov-plan{display:block;font-size:.8rem;color:var(--muted);font-weight:400}
+.pick-rule{margin-top:auto!important;margin-bottom:var(--s4)!important;border-top:1px dashed var(--line);border-bottom:0}.pick-act{margin-top:0}
+.picks-sec{padding-bottom:0!important}.picks-sec+.sec{padding-top:var(--s5)!important;margin-top:0!important}
+@media(max-width:699px){
+ .ov.data td,.ov.data th{border:0!important;background:none!important;box-shadow:none!important;min-height:0}
+ .ov.data tr{grid-template-columns:1.3fr 1fr 1fr}
+ .ov.data td.ov-act{grid-column:1/-1}
+}

@@ -48,6 +48,41 @@ export function logoTile(a, href) {
   return `<a class="logo-tile" href="${href}" title="${esc(a.naam)}">${inner}</a>`;
 }
 
+// Conversie-voorbeeld (design-review 2-12-2026). Kaarten per situatie en een overzichtstabel. Volgorde = vaste regel of prijs,
+// nooit partnerstatus. Partnerlink alleen waar goedgekeurd; anders dezelfde knop naar onze eigen aanbiederpagina.
+const btwJa = (p) => p.btwAangifte === 'direct' || p.btwAangifte === 'ja';
+const bankJa = (p) => p.bank === 'auto' || p.bank === 'auto-extra';
+function punten(p) {
+  const l = [];
+  if (p.ib === 'inclusief') l.push('Boekhouder doet je btw- en IB-aangifte');
+  if (btwJa(p) && p.ib !== 'inclusief') l.push('Btw-aangifte vanuit het pakket');
+  if (bankJa(p)) l.push('Automatische bankkoppeling');
+  if (p.uren === true) l.push('Urenregistratie');
+  l.push(p.facturen == null || p.facturen === Infinity ? 'Onbeperkt facturen' : `Tot ${p.facturen} facturen per maand`);
+  return l.slice(0, 3);
+}
+function knopVoor(a, pos) {
+  const u = uitgaand(a), rev = vendorHref(a.id), kort = REDACTIE[a.id].kort || a.naam;
+  if (!u.partner) return `<a class="btn" href="${rev}" data-pos="${pos}">Bekijk ${esc(kort)}</a>`;
+  return `<a class="btn" href="${esc(u.href)}" target="_blank" rel="${u.rel}" data-vendor="${esc(a.naam)}" data-pos="${pos}" data-cta="visit">Bekijk ${esc(kort)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a>`;
+}
+function pickCard(x) {
+  const { a, p, prijs } = x.top;
+  return `<article class="pick"><p class="pick-badge">${esc(x.titel)}</p><div class="pick-logo">${logoImg(a)}</div><h3 class="pick-name">${esc(a.naam)} ${esc(p.naam)}</h3><p class="pick-price"><b>${e2(prijs)}</b> p/m</p><ul class="pick-pts">${punten(p).map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p class="pick-rule">${esc(x.regel)}</p><div class="pick-act">${knopVoor(a, 'home_pick')}<a class="pick-why" href="${vendorHref(a.id)}">Waarom deze?<span class="sr-only"> ${esc(a.naam)}</span></a></div></article>`;
+}
+function overzichtTabel() {
+  // Per aanbieder het goedkoopste pakket waarmee je zelf boekhoudt én btw-aangifte doet; kolommen gaan over dát pakket.
+  const rijen = PAKKETTEN.map((a) => {
+    const kand = a.plannen.filter((p) => p.boekhouding !== false && !p.viaBoekhouder && btwJa(p)).sort((x, y) => x.prijs - y.prijs);
+    const p = kand[0] || [...a.plannen].sort((x, y) => x.prijs - y.prijs)[0];
+    return { a, p, vanaf: p.prijs, btw: btwJa(p), bank: bankJa(p), proef: REDACTIE[a.id].proef };
+  }).sort((x, y) => x.vanaf - y.vanaf || x.a.naam.localeCompare(y.a.naam, 'nl'));
+  const ja = '<span class="ok">Ja</span>', nee = '<span class="no">Nee</span>';
+  return `<div class="table-wrap ov-wrap"><table class="data ov"><thead><tr><th scope="col">Aanbieder</th><th scope="col">Instappakket met btw-aangifte</th><th scope="col">Bankkoppeling</th><th scope="col">Gratis proberen</th><th scope="col"><span class="sr-only">Naar aanbieder</span></th></tr></thead><tbody>
+${rijen.map((r) => `<tr><th scope="row"><a class="ov-logo" href="${vendorHref(r.a.id)}">${logoImg(r.a)}</a></th><td data-l="Vanaf (met btw-aangifte)"><b>${r.vanaf === 0 ? 'Gratis' : e2(r.vanaf) + ' p/m'}</b><span class="ov-plan">${esc(r.p.naam)}</span></td><td data-l="Bankkoppeling">${r.bank ? ja : nee}</td><td data-l="Gratis proberen">${Number(r.proef) > 0 ? `${r.proef} dagen` : '–'}</td><td class="ov-act">${knopVoor(r.a, 'home_tabel')}</td></tr>`).join('\n')}
+</tbody></table></div>${rijen.some((r) => uitgaand(r.a).partner) ? NOOT_HTML : ''}`;
+}
+
 export const home = {
   path: '/',
   title: 'Boekhoudprogramma zzp: welk pakket past? | BoekhoudMatch',
@@ -82,6 +117,16 @@ ${HERO_ART}
 </ul>
 </section>
 
+<section class="sec picks-sec" aria-labelledby="h-picks">
+<h2 id="h-picks">Beste keuze per situatie</h2>
+<p class="sub">Een vaste regel op prijs en functies, uit de prijspagina's van de aanbieders. Partnerschappen tellen niet mee.</p>
+<div class="picks">
+${situaties().filter((x) => x.top).map((x) => pickCard(x)).join('\n')}
+</div>${situaties().some((x) => x.top && uitgaand(x.top.a).partner) ? NOOT_HTML : ''}
+<p class="picks-more"><a href="/boekhoudprogramma-kiezen/">Jouw situatie is anders? Doe de match in 2 minuten →</a></p>
+<p>Wil je weten wat een pakket per maand kost? Bekijk bijvoorbeeld de <a href="/jortt/">Jortt kosten</a> per pakket. Heb je een bv? Lees dan welk <a href="/boekhoudprogramma-bv/">boekhoudpakket voor een bv</a> je nodig hebt.</p>
+</section>
+
 <div class="sec">
 <section class="logobar" aria-labelledby="h-aanb">
 <h2 id="h-aanb">Deze ${N_AANB} aanbieders vergelijken we</h2>
@@ -89,18 +134,15 @@ ${HERO_ART}
 </section>
 </div>
 
-<section class="sec tint">
-<h2>Beste keuze per situatie</h2>
-<p class="sub">Een vaste regel op prijs en functies, uit de prijspagina's van de aanbieders. Partnerschappen tellen niet mee.</p>
-<ol class="sitlist">
-${situaties().filter((x) => x.top).map((x) => `<li><span class="sit-logo">${logoImg(x.top.a)}</span><span class="sit-txt"><strong>${esc(x.titel)}</strong><span>${esc(x.regel)}</span></span><span class="sit-pick">${esc(x.top.a.naam)} ${esc(x.top.p.naam)}<b>${e2(x.top.prijs)} p/m</b></span>${sitActie(x.top.a)}</li>`).join('\n')}
-</ol>${situaties().some((x) => x.top && uitgaand(x.top.a).partner) ? NOOT_HTML : ''}
-<p><a href="/boekhoudprogramma-kiezen/">Jouw situatie is anders? Doe de match →</a></p>
-<p>Wil je weten wat een pakket per maand kost? Bekijk bijvoorbeeld de <a href="/jortt/">Jortt kosten</a> per pakket. Heb je een bv? Lees dan welk <a href="/boekhoudprogramma-bv/">boekhoudpakket voor een bv</a> je nodig hebt.</p>
-
+<section class="sec tint" aria-labelledby="h-overzicht">
+<h2 id="h-overzicht">Alle ${N_AANB} aanbieders in één oogopslag</h2>
+<p class="sub">Per aanbieder het goedkoopste pakket waarmee je zelf boekhoudt en btw-aangifte doet, gesorteerd op prijs. Prijzen van de aanbieder zelf, gecontroleerd op <time datetime="${LAATSTE_CONTROLE}">${fmtDate(LAATSTE_CONTROLE)}</time>.</p>
+${overzichtTabel()}
+<p><a href="/boekhoudprogramma-vergelijken/">Vergelijk alle ${N_PAK} pakketten met limieten en functies →</a></p>
 <a class="vid-teaser" href="/boekhoudprogramma-kiezen/"><img src="/video/boekhoudprogramma-kiezen-480-v2.webp" width="480" height="270" loading="lazy" decoding="async" alt="Stilstaand beeld uit de video: vraag 1 van de match, met een afspeelknop"><span><strong>Video: zo werkt de match in 1 minuut</strong><span>Bekijk hoe je met een paar vragen je boekhoudprogramma kiest →</span></span></a>
-
 </section>
+
+
 
 <section class="band method-band sec">
 <h2>Zo vergelijken we</h2>

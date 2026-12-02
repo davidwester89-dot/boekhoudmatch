@@ -23,8 +23,9 @@ test('quiz: budget "maakt niet uit" is budget=geen, nooit Infinity in een URL', 
   assert.doesNotMatch(home.body, /Infinity/);
 });
 
-test('homepage: volgorde hero (vraag 1), trustbar, logobalk, situaties, methode, tools', () => {
-  const idx = ['class="hero-q"', 'class="trustbar"', 'class="logobar"', 'Beste keuze per situatie', 'Zo vergelijken we', 'class="toolrow"', '{{latest}}'].map((x) => home.body.indexOf(x));
+test('homepage: volgorde hero (vraag 1), trustbar, situaties, logobalk, overzicht, methode, tools', () => {
+  // Conversie-design 2-12-2026: keuzes per situatie direct na de hero, daarna logobalk en overzichtstabel.
+  const idx = ['class="hero-q"', 'class="trustbar"', 'Beste keuze per situatie', 'class="logobar"', 'class="data ov"', 'Zo vergelijken we', 'class="toolrow"', '{{latest}}'].map((x) => home.body.indexOf(x));
   idx.forEach((i) => assert.ok(i > 0));
   assert.deepEqual([...idx].sort((a, b) => a - b), idx);
   assert.equal((home.body.match(/<li>/g) || []).length >= 4, true);
