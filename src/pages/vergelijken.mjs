@@ -3,7 +3,7 @@ import { PAKKETTEN } from '../lib/pakketten.js';
 import { REDACTIE, vendorHref } from '../lib/aanbieders.js';
 import { situaties } from '../lib/situaties.mjs';
 import { VS_GIDSEN } from '../lib/vsgidsen.mjs';
-import { e2, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, bronLinks, N_AANB, N_PAK, ALFA, logo, softwareSchema, btwNoot } from '../lib/weergave.mjs';
+import { e2, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, bronLinks, N_AANB, N_PAK, ALFA, VOLGORDE, isPartner, PTAG, logo, softwareSchema, btwNoot } from '../lib/weergave.mjs';
 
 const path = '/boekhoudprogramma-vergelijken/';
 const matchMet = (a) => `/boekhoudprogramma-kiezen/?aanbieder=${a.id}`;
@@ -15,8 +15,8 @@ const attrs = (a, p) => {
   return `data-v="${a.id}" data-prijs="${p.prijs}" data-prijsbank="${p.prijs + (p.bank === 'auto-extra' ? p.bankExtra : 0)}" data-rv="${r ? r.join(' ') : 'onbekend'}" data-bank="${p.bank === 'auto' || p.bank === 'auto-extra' ? 1 : 0}" data-btw="${p.btwAangifte === 'direct' ? 1 : 0}" data-uren="${p.uren === true ? 1 : 0}" data-ib="${['controle', 'inclusief', 'rapportage'].includes(p.ib) ? 1 : 0}" data-proef="${REDACTIE[a.id].proef ? 1 : 0}" data-boekhouding="${p.boekhouding === false ? 0 : 1}"`;
 };
 
-const rows = ALFA.flatMap((a) => a.plannen.map((p, i) => `<tr${i === 0 ? ' class="first"' : ''} ${attrs(a, p)}>
-<th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a></th>
+const rows = VOLGORDE.flatMap((a) => a.plannen.map((p, i) => `<tr${i === 0 ? ' class="first"' : ''} ${attrs(a, p)}>
+<th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a>${isPartner(a) ? ' ' + PTAG : ''}</th>
 <td>${esc(p.naam)}${p.noot ? `<br><span class="sub">${esc(p.noot)}</span>` : ''}</td>
 <td class="n">${e2(p.prijs)}${a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td>
 <td class="n">${p.prijsJaar != null ? e2(p.prijsJaar) : UNK}</td>
@@ -32,7 +32,7 @@ const rows = ALFA.flatMap((a) => a.plannen.map((p, i) => `<tr${i === 0 ? ' class
 const kaart = (a) => {
   const r = REDACTIE[a.id], v = vanaf(a);
   return `<article class="card vcard" id="${r.slug}" data-v="${a.id}">
-<div class="vhead">${logo(a)}<div><h3><a href="${vendorHref(a.id)}">${esc(a.naam)}</a></h3><p class="vprice">vanaf <strong data-vanaf>${e2(v.prijs)}</strong> p/m${a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'} <span class="sub">(${esc(v.naam)}${v.perFactuur ? `, ${e2(v.perFactuur)} per factuur` : ''})</span></p></div></div>
+<div class="vhead">${logo(a)}<div><h3><a href="${vendorHref(a.id)}">${esc(a.naam)}</a>${isPartner(a) ? ' ' + PTAG : ''}</h3><p class="vprice">vanaf <strong data-vanaf>${e2(v.prijs)}</strong> p/m${a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'} <span class="sub">(${esc(v.naam)}${v.perFactuur ? `, ${e2(v.perFactuur)} per factuur` : ''})</span></p></div></div>
 <dl class="vfacts"><dt>Limiet die vaak knelt</dt><dd>${esc(r.knelt)}</dd><dt>Sterk</dt><dd>${esc(r.sterk)}</dd><dt>Zwak</dt><dd>${esc(r.zwak)}</dd><dt>Gratis proberen</dt><dd>${r.proef ? `${r.proef} dagen` : UNK}</dd></dl>
 <p class="vlinks"><a href="${vendorHref(a.id)}">Alles over ${esc(r.kort)} →</a> <a href="${matchMet(a)}" rel="nofollow">Match met ${esc(r.kort)} →</a></p>
 </article>`;
@@ -52,14 +52,14 @@ const goedkoopst = sit.find((s) => s.id === 'instap');
 const CDATA = PAKKETTEN.map((a) => [checked(a), a.naam]).sort((x, y) => x[0].localeCompare(y[0]));
 const C_OUD = CDATA[0][0], C_NIEUW = CDATA.at(-1)[0];
 // Laatste tekstwijziging van deze pagina (FAQ 'periodiek' i.p.v. 'Elke maand', techronde 19-11, push 23-11). Sitemapdatum = de nieuwste van tekst en prijscontrole.
-export const TEKST_UPDATED = '2026-11-26';
+export const TEKST_UPDATED = '2026-12-02'; // partners eerst + tag (Dave 2-12-2026)
 const C_LATER = CDATA.filter(([d]) => d === C_NIEUW).map(([, n]) => n);
 const controleTekst = C_OUD === C_NIEUW ? `De laatste controle was op ${fmtDate(C_NIEUW)}.` : `Alle prijzen zijn gecontroleerd op ${fmtDate(C_OUD)}; die van ${C_LATER.join(' en ')} opnieuw op ${fmtDate(C_NIEUW)}.`;
 const faq = [
   ['Wat is het goedkoopste boekhoudprogramma voor zzp\'ers?', `Gratis en heel goedkope pakketten, zoals Tellow Gratis, Rompslomp Starter en Moneybird Compact, hebben strenge limieten. Voor btw-aangifte en 5 facturen en 5 uitgaven per maand is ${goedkoopst.top.a.naam} ${goedkoopst.top.p.naam} (${e2(goedkoopst.top.prijs)} p/m) het goedkoopst. Stuur je maar af en toe een factuur? Dan is onze gratis <a href="/offerte-factuur-maken/">factuurtool</a> misschien genoeg.`],
   ['Waarom staat er soms “niet vermeld”?', 'De aanbieder noemt het niet op zijn site. We vullen niets zelf in. Vraag het na of probeer het in de proefperiode.'],
   ['Hoe vaak worden de prijzen gecontroleerd?', `We controleren de prijzen periodiek op de prijspagina's van de aanbieders. ${controleTekst} Is een prijswijziging al aangekondigd (zoals bij Rompslomp per 1 november 2026), dan rekenen we met de nieuwe prijs.`],
-  ['Telt commissie mee in de volgorde?', 'Nee. De tabel staat op alfabet en de situaties volgen een vaste regel op prijs en functies. Sommige knoppen naar aanbieders zijn partnerlinks (via Daisycon of Awin); die worden bij de knoppen vermeld met één zin per blok en veranderen de volgorde nooit.'],
+  ['Telt commissie mee in de volgorde?', 'In de overzichten wel: aanbieders met partnerlinks (via Daisycon of Awin) staan bovenaan, met de tag Partner. Daarna volgt de rest op alfabet. De situaties volgen een vaste regel op prijs en functies, en in de match telt commissie nooit mee.'],
 ];
 
 const sel = (name, label, opts) => `<div class="field"><label for="f-${name}">${label}</label><select id="f-${name}" name="${name}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join('')}</select></div>`;
@@ -92,7 +92,7 @@ ${chk('bank', 'Automatische bankkoppeling')}${chk('btw', 'Btw-aangifte direct in
 <h2 id="per-aanbieder">Per aanbieder</h2>
 <p class="alert ok" id="f-sel" hidden></p>
 <div class="grid cards two vcards" id="vcards">
-${ALFA.map(kaart).join('\n')}
+${VOLGORDE.map(kaart).join('\n')}
 </div>
 <p id="f-none" hidden>Geen aanbieder voldoet aan alle filters. Zet een filter uit.</p>
 
@@ -119,7 +119,7 @@ export default {
   description: `Vergelijk ${N_PAK} pakketten van ${N_AANB} boekhoudprogramma's op prijs, limieten, btw-aangifte en bankkoppeling. Filter op je situatie. Met bron en datum.`,
   crumb: 'Boekhoudprogramma vergelijken', body, scripts: ['/js/vergelijken.js'], updated: [C_NIEUW, TEKST_UPDATED].sort().at(-1), stamp: { checked: PAKKETTEN.map(checked).sort()[0], updated: [C_NIEUW, TEKST_UPDATED].sort().at(-1) },
   schema: [faqSchema(faq), {
-    '@context': 'https://schema.org', '@type': 'ItemList', name: 'Boekhoudprogramma\'s voor zzp\'ers (op alfabet)', dateModified: [C_NIEUW, TEKST_UPDATED].sort().at(-1),
-    itemListElement: ALFA.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.naam, url: SITE.domain + vendorHref(a.id).replace(/#.*/, '') })),
+    '@context': 'https://schema.org', '@type': 'ItemList', name: 'Boekhoudprogramma\'s voor zzp\'ers (partners eerst, daarna op alfabet)', dateModified: [C_NIEUW, TEKST_UPDATED].sort().at(-1),
+    itemListElement: VOLGORDE.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.naam, url: SITE.domain + vendorHref(a.id).replace(/#.*/, '') })),
   }],
 };

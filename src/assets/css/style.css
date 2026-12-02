@@ -524,3 +524,8 @@ footer.site li a,.crumbs a,table a,.vhead h3 a{display:inline-block;min-width:44
  .ov.data tr{grid-template-columns:1.3fr 1fr 1fr}
  .ov.data td.ov-act{grid-column:1/-1}
 }
+/* Partner-tag (Dave 2-12-2026): klein label met groen vinkje erachter */
+.ptag{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin-left:6px;font-size:.72rem;font-weight:700;letter-spacing:.02em;padding:2px 7px 2px 9px;border-radius:99px;background:var(--card);color:var(--ink);border:1px solid var(--line);white-space:nowrap;line-height:1.4}
+.ptag svg{width:13px;height:13px;color:var(--ok)}
+.ov th .ptag{margin:6px 0 0;display:flex;width:max-content}
+.pick .ptag{position:absolute;top:var(--s4);right:var(--s4);margin:0}

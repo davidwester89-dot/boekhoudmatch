@@ -1,3 +1,4 @@
+import { uitgaand } from './partnerlinks.js';
 // Gedeelde weergave van pakketdata (vergelijking, aanbiederpagina's, money-pagina's). Alleen opmaak, geen nieuwe feiten.
 import { esc, fmtDate, SITE } from '../layout.mjs';
 import { PAKKETTEN, CHECKED } from './pakketten.js';
@@ -26,6 +27,11 @@ export const bronLinks = (a, sep = ' · ') => a.bronnen.map((b) => `<a href="${b
 export const N_AANB = PAKKETTEN.length;
 export const N_PAK = PAKKETTEN.reduce((n, a) => n + a.plannen.length, 0);
 export const ALFA = [...PAKKETTEN].sort((x, y) => x.naam.localeCompare(y.naam, 'nl'));
+// Standaardvolgorde in overzichten (Dave 2-12-2026): partners (goedgekeurde partnerlink) eerst met tag Partner + groen vinkje,
+// daarna de rest op alfabet. De match en de situatieregels lezen dit nooit.
+export const isPartner = (a) => uitgaand(a).partner;
+export const VOLGORDE = [...ALFA.filter(isPartner), ...ALFA.filter((a) => !isPartner(a))];
+export const PTAG = '<span class="ptag">Partner<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 10.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>';
 export const byId = Object.fromEntries(PAKKETTEN.map((a) => [a.id, a]));
 
 /** priceValidUntil = controledatum + 3 maanden (we controleren maandelijks). */

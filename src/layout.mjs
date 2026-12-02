@@ -157,7 +157,7 @@ ${foutGezien(url)}
 <div><p class="fh">Over ons</p><ul><li><a href="/blog/">Blog</a></li><li><a href="/over/">Over BoekhoudMatch</a></li><li><a href="/bronnen/">Bronnen en cijfers</a></li><li><a href="/privacy/">Privacy</a></li>${GA_ID ? '<li><a href="/privacy/#cookies" data-consent-open>Cookie-instellingen</a></li>' : ''}<li><a href="/disclaimer/">Disclaimer</a></li><li><a href="mailto:${SITE.email}">Contact</a></li></ul></div>
 </div>
 <div class="net"><p class="fh">Ook van ons</p><ul>${networkFor('boekhoudmatch.nl').map((s) => `<li><a href="${s.url}">${s.logo}</a>\u00a0· ${esc(s.wat).replace(/ /g, '\u00a0').replace(/-/g, '\u2011')}</li>`).join('')}</ul></div>
-<p class="fine">© 2026 ${SITE.name}. Uitkomsten zijn een indicatie, geen persoonlijk advies. Partnerlinks hebben nooit invloed op de volgorde.</p>
+<p class="fine">© 2026 ${SITE.name}. Uitkomsten zijn een indicatie, geen persoonlijk advies. Partners staan bovenaan in overzichten; in de match telt commissie nooit mee.</p>
 </div></footer>
 ${hasCta ? `<a class="stickycta" href="/boekhoudprogramma-kiezen/" data-cta="sticky_match">${ICONS.match}<span>Bekijk jouw match in 2 minuten</span></a>` : ''}
 </div>
@@ -196,8 +196,8 @@ export const FOUNDER = {
 export const METHODE_LIJST = `<ul class="method">
 <li><strong>Prijzen van de aanbieder zelf</strong>, met bronlink en controledatum.</li>
 <li><strong>Niets zelf ingevuld.</strong> Noemt de aanbieder iets niet, dan staat er “niet vermeld”.</li>
-<li><strong>Vaste volgorde:</strong> eerst wat past, dan je budget, dan de prijs.</li>
-<li><strong>Commissie telt nooit mee.</strong></li>
+<li><strong>Partners eerst in overzichten</strong>, met de tag Partner.</li>
+<li><strong>De match is eerlijk:</strong> eerst wat past, dan je budget, dan de prijs. Commissie telt daar nooit mee.</li>
 </ul>`;
 
 export const ORG = {

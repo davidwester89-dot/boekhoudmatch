@@ -8,7 +8,7 @@ const B = A.replace('/a"', '/b"');
 const G = '<a class="btn" href="https://example.com/g" rel="noopener" data-vendor="g">Naar G</a>';
 
 test('partnerzin: één zin per blok met partnerlink(s), geen zin zonder partnerlink, geen label', () => {
-  assert.equal(PARTNER_NOOT, 'Sommige links zijn partnerlinks; dat verandert de volgorde nooit.');
+  assert.equal(PARTNER_NOOT, 'Sommige links zijn partnerlinks.');
   const blok = (x) => `<div class="vendor-out">${x}</div>`;
   const out = partnerNoten(`<main>${blok(A + B)}<p>tekst</p>${blok(G)}</main>`);
   assert.equal(out.split(NOOT_HTML).length - 1, 1);

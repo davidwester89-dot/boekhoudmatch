@@ -47,4 +47,6 @@ export const WK49_IB_INLINK_PADEN = new Set(['/boekhoudprogramma-eenmanszaak/', 
 export const VERENIGING_INLINK_PADEN = new Set(['/gratis-boekhoudprogramma/', '/boekhoudprogramma-vof/']);
 // 2-12 (gids /moneybird-alternatief/, actie 11 affiliate-analyse): inlink via 'related' op de Moneybird-vs-e-Boekhouden-gids.
 export const MB_ALT_INLINK_PADEN = new Set(['/moneybird-vs-e-boekhouden/']);
-export const revisieDatum = (pad, vorige) => (VERENIGING_INLINK_PADEN.has(pad) || MB_ALT_INLINK_PADEN.has(pad)) ? '2026-12-02' : WK49_IB_INLINK_PADEN.has(pad) ? '2026-12-01' : (NEUTRAAL0112_PADEN.has(pad) || AEO_GOLF1_PADEN.has(pad)) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;
+// 2-12 (Dave: partners eerst met tag Partner): FAQ kiezen en volgorde/FAQ vergelijken; eigen bodywijziging.
+export const PARTNERS_EERST_PADEN = new Set(['/boekhoudprogramma-kiezen/', '/boekhoudprogramma-vergelijken/']);
+export const revisieDatum = (pad, vorige) => (PARTNERS_EERST_PADEN.has(pad) || VERENIGING_INLINK_PADEN.has(pad) || MB_ALT_INLINK_PADEN.has(pad)) ? '2026-12-02' : WK49_IB_INLINK_PADEN.has(pad) ? '2026-12-01' : (NEUTRAAL0112_PADEN.has(pad) || AEO_GOLF1_PADEN.has(pad)) ? '2026-12-01' : TECH1911_PADEN.has(pad) ? '2026-11-26' : WEBSHOP_INLINK_PADEN.has(pad) ? '2026-11-25' : STIJL_PADEN.has(pad) ? '2026-11-24' : vorige;

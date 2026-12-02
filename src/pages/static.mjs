@@ -8,6 +8,7 @@ import { btwVanExcl } from '../lib/btw.js';
 import { euro2 } from '../lib/format.js';
 import { HERO_ART } from '../hero-art.mjs';
 import { uitgaand, NOOT_HTML } from '../lib/partnerlinks.js';
+import { PTAG } from '../lib/weergave.mjs';
 
 // Knop per situatie (design-review 2-12-2026). Partnerlink: knop naar de aanbieder. Geen partnerlink: zelfde knop naar onze eigen
 // aanbiederpagina (merken in NEUTRALE_BRONNEN krijgen geen uitgaande CTA). Zelfde stijl voor iedereen; de keuze zelf leest dit nooit.
@@ -68,7 +69,7 @@ function knopVoor(a, pos) {
 }
 function pickCard(x) {
   const { a, p, prijs } = x.top;
-  return `<article class="pick"><p class="pick-badge">${esc(x.titel)}</p><div class="pick-logo">${logoImg(a)}</div><h3 class="pick-name">${esc(a.naam)} ${esc(p.naam)}</h3><p class="pick-price"><b>${e2(prijs)}</b> p/m</p><ul class="pick-pts">${punten(p).map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p class="pick-rule">${esc(x.regel)}</p><div class="pick-act">${knopVoor(a, 'home_pick')}<a class="pick-why" href="${vendorHref(a.id)}">Waarom deze?<span class="sr-only"> ${esc(a.naam)}</span></a></div></article>`;
+  return `<article class="pick"><p class="pick-badge">${esc(x.titel)}</p>${uitgaand(a).partner ? PTAG : ''}<div class="pick-logo">${logoImg(a)}</div><h3 class="pick-name">${esc(a.naam)} ${esc(p.naam)}</h3><p class="pick-price"><b>${e2(prijs)}</b> p/m</p><ul class="pick-pts">${punten(p).map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p class="pick-rule">${esc(x.regel)}</p><div class="pick-act">${knopVoor(a, 'home_pick')}<a class="pick-why" href="${vendorHref(a.id)}">Waarom deze?<span class="sr-only"> ${esc(a.naam)}</span></a></div></article>`;
 }
 function overzichtTabel() {
   // Per aanbieder het goedkoopste pakket waarmee je zelf boekhoudt én btw-aangifte doet; kolommen gaan over dát pakket.
@@ -76,10 +77,10 @@ function overzichtTabel() {
     const kand = a.plannen.filter((p) => p.boekhouding !== false && !p.viaBoekhouder && btwJa(p)).sort((x, y) => x.prijs - y.prijs);
     const p = kand[0] || [...a.plannen].sort((x, y) => x.prijs - y.prijs)[0];
     return { a, p, vanaf: p.prijs, btw: btwJa(p), bank: bankJa(p), proef: REDACTIE[a.id].proef };
-  }).sort((x, y) => x.vanaf - y.vanaf || x.a.naam.localeCompare(y.a.naam, 'nl'));
+  }).sort((x, y) => uitgaand(y.a).partner - uitgaand(x.a).partner || x.vanaf - y.vanaf || x.a.naam.localeCompare(y.a.naam, 'nl'));
   const ja = '<span class="ok">Ja</span>', nee = '<span class="no">Nee</span>';
   return `<div class="table-wrap ov-wrap"><table class="data ov"><thead><tr><th scope="col">Aanbieder</th><th scope="col">Instappakket met btw-aangifte</th><th scope="col">Bankkoppeling</th><th scope="col">Gratis proberen</th><th scope="col"><span class="sr-only">Naar aanbieder</span></th></tr></thead><tbody>
-${rijen.map((r) => `<tr><th scope="row"><a class="ov-logo" href="${vendorHref(r.a.id)}">${logoImg(r.a)}</a></th><td data-l="Vanaf (met btw-aangifte)"><b>${r.vanaf === 0 ? 'Gratis' : e2(r.vanaf) + ' p/m'}</b><span class="ov-plan">${esc(r.p.naam)}</span></td><td data-l="Bankkoppeling">${r.bank ? ja : nee}</td><td data-l="Gratis proberen">${Number(r.proef) > 0 ? `${r.proef} dagen` : '–'}</td><td class="ov-act">${knopVoor(r.a, 'home_tabel')}</td></tr>`).join('\n')}
+${rijen.map((r) => `<tr><th scope="row"><a class="ov-logo" href="${vendorHref(r.a.id)}">${logoImg(r.a)}</a>${uitgaand(r.a).partner ? PTAG : ''}</th><td data-l="Vanaf (met btw-aangifte)"><b>${r.vanaf === 0 ? 'Gratis' : e2(r.vanaf) + ' p/m'}</b><span class="ov-plan">${esc(r.p.naam)}</span></td><td data-l="Bankkoppeling">${r.bank ? ja : nee}</td><td data-l="Gratis proberen">${Number(r.proef) > 0 ? `${r.proef} dagen` : '–'}</td><td class="ov-act">${knopVoor(r.a, 'home_tabel')}</td></tr>`).join('\n')}
 </tbody></table></div>${rijen.some((r) => uitgaand(r.a).partner) ? NOOT_HTML : ''}`;
 }
 
@@ -112,16 +113,16 @@ ${HERO_ART}
 <ul class="trustbar">
 <li>${ICONS.kalender}<span>Prijzen gecontroleerd op <time datetime="${LAATSTE_CONTROLE}">${fmtDate(LAATSTE_CONTROLE)}</time></span></li>
 <li>${ICONS.bron}<span>Bron bij elke prijs</span></li>
-<li>${ICONS.schild}<span>Volgorde nooit betaald</span></li>
+<li>${ICONS.schild}<span>Match altijd onafhankelijk</span></li>
 <li>${ICONS.gratis}<span>Gratis, zonder account</span></li>
 </ul>
 </section>
 
 <section class="sec picks-sec" aria-labelledby="h-picks">
 <h2 id="h-picks">Beste keuze per situatie</h2>
-<p class="sub">Een vaste regel op prijs en functies, uit de prijspagina's van de aanbieders. Partnerschappen tellen niet mee.</p>
+<p class="sub">Per situatie bepaalt een vaste regel op prijs en functies de keuze, uit de prijspagina's van de aanbieders.</p>
 <div class="picks">
-${situaties().filter((x) => x.top).map((x) => pickCard(x)).join('\n')}
+${[...situaties().filter((x) => x.top && uitgaand(x.top.a).partner), ...situaties().filter((x) => x.top && !uitgaand(x.top.a).partner)].map((x) => pickCard(x)).join('\n')}
 </div>${situaties().some((x) => x.top && uitgaand(x.top.a).partner) ? NOOT_HTML : ''}
 <p class="picks-more"><a href="/boekhoudprogramma-kiezen/">Jouw situatie is anders? Doe de match in 2 minuten →</a></p>
 <p>Wil je weten wat een pakket per maand kost? Bekijk bijvoorbeeld de <a href="/jortt/">Jortt kosten</a> per pakket. Heb je een bv? Lees dan welk <a href="/boekhoudprogramma-bv/">boekhoudpakket voor een bv</a> je nodig hebt.</p>
@@ -136,7 +137,7 @@ ${situaties().filter((x) => x.top).map((x) => pickCard(x)).join('\n')}
 
 <section class="sec tint" aria-labelledby="h-overzicht">
 <h2 id="h-overzicht">Alle ${N_AANB} aanbieders in één oogopslag</h2>
-<p class="sub">Per aanbieder het goedkoopste pakket waarmee je zelf boekhoudt en btw-aangifte doet, gesorteerd op prijs. Prijzen van de aanbieder zelf, gecontroleerd op <time datetime="${LAATSTE_CONTROLE}">${fmtDate(LAATSTE_CONTROLE)}</time>.</p>
+<p class="sub">Per aanbieder het goedkoopste pakket waarmee je zelf boekhoudt en btw-aangifte doet. Partners eerst, daarna op prijs. Prijzen van de aanbieder zelf, gecontroleerd op <time datetime="${LAATSTE_CONTROLE}">${fmtDate(LAATSTE_CONTROLE)}</time>.</p>
 ${overzichtTabel()}
 <p><a href="/boekhoudprogramma-vergelijken/">Vergelijk alle ${N_PAK} pakketten met limieten en functies →</a></p>
 <a class="vid-teaser" href="/boekhoudprogramma-kiezen/"><img src="/video/boekhoudprogramma-kiezen-480-v2.webp" width="480" height="270" loading="lazy" decoding="async" alt="Stilstaand beeld uit de video: vraag 1 van de match, met een afspeelknop"><span><strong>Video: zo werkt de match in 1 minuut</strong><span>Bekijk hoe je met een paar vragen je boekhoudprogramma kiest →</span></span></a>
@@ -149,7 +150,7 @@ ${overzichtTabel()}
 <ol class="steps">
 <li><strong>Prijs van de aanbieder zelf.</strong> We halen elke prijs van de prijspagina van de aanbieder en linken naar die bron.</li>
 <li><strong>Periodiek gecontroleerd.</strong> Bij elk pakket staat de datum van de laatste controle.</li>
-<li><strong>Partnerlinks veranderen niets.</strong> Eerst wat past, dan je budget, dan de prijs. Commissie telt nooit mee.</li>
+<li><strong>De match is eerlijk.</strong> Eerst wat past, dan je budget, dan de prijs. In overzichten staan partners bovenaan, met de tag Partner.</li>
 </ol>
 <p class="author">Door <a href="/over/">Redactie BoekhoudMatch</a> · <a href="/boekhoudprogramma-kiezen/#methode">Hoe de match werkt</a></p>
 </section>
@@ -305,7 +306,7 @@ ${METHODE_LIJST}
 <p>We verzinnen geen sterren, reviews of “meest gekozen”-labels. Je hebt geen account nodig en wat je invult, blijft in je eigen browser.</p>
 <p>De volledige rekenregels van de match staan <a href="/boekhoudprogramma-kiezen/#methode">bij de match</a>. Alle bronnen en controledatums staan op de <a href="/bronnen/">bronnenpagina</a>.</p>
 <h2>Hoe we geld verdienen</h2>
-<p>Bij sommige aanbieders staat een partnerlink (via het affiliatenetwerk Daisycon of Awin). Sluit je via zo'n link een abonnement af, dan krijgen wij een vergoeding. Jouw prijs blijft gelijk. Partnerlinks worden bij de knoppen vermeld met één zin per blok. Commissie telt nooit mee in de match of de volgorde.</p>
+<p>Bij sommige aanbieders staat een partnerlink (via het affiliatenetwerk Daisycon of Awin). Sluit je via zo'n link een abonnement af, dan krijgen wij een vergoeding. Jouw prijs blijft gelijk. Partnerlinks worden bij de knoppen vermeld met één zin per blok. In overzichten staan partners bovenaan, met de tag Partner. In de match telt commissie nooit mee.</p>
 <h2>Fout gezien?</h2>
 <p>Een verouderde prijs of een fout in een berekening? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>. We passen het snel aan.</p>
 </div>`,

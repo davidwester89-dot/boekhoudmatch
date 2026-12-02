@@ -80,10 +80,10 @@ test('kiezen 2026-11-24 (Informer-bronlink in standaarduitslag); vergelijken 202
   const kiezen = (await import('../src/pages/kiezen.mjs')).default;
   const vergelijken = (await import('../src/pages/vergelijken.mjs')).default;
   // 1-12: neutrale bronlinks Tellow/MoneyMonk/Rompslomp/Silvasoft in de uitslag (laag op Golf 1) tillen kiezen naar de pushdag.
-  assert.equal(kiezen.updated, '2026-12-01');
-  assert.equal(kiezen.stamp.updated, '2026-12-01');
-  assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebApplication').dateModified, '2026-12-01');
-  assert.equal(vergelijken.updated, '2026-11-26'); // FAQ-tekst 'periodiek' (techronde 19-11, push 26-11)
+  assert.equal(kiezen.updated, '2026-12-02'); // partners eerst (2-12)
+  assert.equal(kiezen.stamp.updated, '2026-12-02');
+  assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebApplication').dateModified, '2026-12-02');
+  assert.equal(vergelijken.updated, '2026-12-02'); // partners eerst + tag (Dave 2-12-2026)
   const kSrc = readFileSync('src/pages/kiezen.mjs', 'utf8');
   const vSrc = readFileSync('src/pages/vergelijken.mjs', 'utf8');
   assert.match(kSrc, /affiliatenetwerk Daisycon of Awin/);
