@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 env:
   CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  CLOUDFLARE_ACCOUNT_ID: 926e299e882dbefcf61d6fadcab85ebe   # geen geheim
 jobs:
   klikteller:
     runs-on: ubuntu-latest
