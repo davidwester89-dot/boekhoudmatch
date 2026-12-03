@@ -4,7 +4,7 @@ seo_title: Btw-aangifte vanuit je boekhoudprogramma | BoekhoudMatch
 description: Welke boekhoudprogramma's dienen je btw-aangifte direct in, en bij welke typ je zelf over? De deadlines van 2026 en per aanbieder wat de prijspagina zegt.
 crumb: Btw-aangifte
 published: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-03
 vendors: moneybird, rompslomp, tellow, silvasoft, moneymonk
 related:
 - Btw berekenen | /btw-berekenen/

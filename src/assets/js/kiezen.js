@@ -11,7 +11,7 @@ if (store && !location.search) { const q = laad(store, OPSLAG, VELDEN); if (q) {
 // Oude links met budget=Infinity: omzetten naar budget=geen (zelfde betekenis, nette URL).
 if (/[?&]budget=Infinity\b/.test(location.search)) setUrl(location.pathname + location.search.replace(/budget=Infinity\b/, 'budget=geen') + location.hash);
 import { PAKKETTEN } from './lib/pakketten.js';
-import { match } from './lib/match.js';
+import { match, prijsLabel } from './lib/match.js';
 import { top3Verschil } from './lib/top3.js';
 import { track } from './consent.js';
 import { REDACTIE, vendorHref } from './lib/aanbieders.js';
@@ -66,7 +66,7 @@ bindForm(form, (v) => {
   const passend = res.filter((r) => r.past);
   top.replaceChildren(...(passend.length ? passend.slice(0, 3) : []).map((r) => {
     const li = el('li');
-    li.append(el('strong', '', `${r.naam} ${r.planNaam}`), el('span', 'price', ` ${euro(r.prijs)} p/m${r.binnenBudget ? '' : ' (boven budget)'}`));
+    li.append(el('strong', '', `${r.naam} ${r.planNaam}`), el('span', 'price', ` ${prijsLabel(r)}${r.binnenBudget || r.opAanvraag ? '' : ' (boven budget)'}`));
     const pos = passend.indexOf(r) + 1;
     if (pos > 1) {
       const a = byId[r.aanbieder], { l, red } = knop(a, r, pos, 'btn ghost sm');
@@ -101,7 +101,7 @@ bindForm(form, (v) => {
   if (pi >= 0) {
     const r = res[pi];
     pick.hidden = false;
-    pick.replaceChildren(el('p', 'lbl', `Jouw keuze: ${r.naam}`), el('p', '', r.past ? `Plek ${pi + 1} van ${res.length}: ${r.planNaam}, ${euro(r.prijs)} p/m${r.binnenBudget ? '' : ' (boven budget)'}.` : `Past niet bij je antwoorden: ${r.nee[0] || ''}`));
+    pick.replaceChildren(el('p', 'lbl', `Jouw keuze: ${r.naam}`), el('p', '', r.past ? `Plek ${pi + 1} van ${res.length}: ${r.planNaam}, ${prijsLabel(r)}${r.binnenBudget || r.opAanvraag ? '' : ' (boven budget)'}.` : `Past niet bij je antwoorden: ${r.nee[0] || ''}`));
   } else pick.hidden = true;
 
   const list = document.getElementById('out-list');
@@ -112,7 +112,7 @@ bindForm(form, (v) => {
     h.append(el('span', 'pos', r.past ? `${i + 1}.` : '–'), document.createTextNode(` ${r.naam} `), el('span', 'plan', r.planNaam));
     card.append(h);
     const p = el('p', 'price');
-    p.textContent = `${euro(r.prijs)} per maand${r.prijsJaar !== null ? ` · ${euro(r.prijsJaar)} p/m bij jaarbetaling` : ''}${a.btwPrijzen === 'excl' ? ' · excl. btw' : ' · btw niet vermeld'}`;
+    p.textContent = `${r.opAanvraag ? 'Prijs op aanvraag' : `${euro(r.prijs)} per maand`}${r.prijsJaar !== null ? ` · ${euro(r.prijsJaar)} p/m bij jaarbetaling` : ''}${a.btwPrijzen === 'excl' ? ' · excl. btw' : ' · btw niet vermeld'}`;
     card.append(p);
     if (r.nee.length) { card.append(el('p', 'lbl bad', 'Past niet omdat:'), lijst('nee', r.nee)); }
     if (r.plus.length) { card.append(el('p', 'lbl ok', 'Waarom het past:'), lijst('plus', r.plus)); }

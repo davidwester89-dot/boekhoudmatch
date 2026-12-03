@@ -193,7 +193,7 @@ test('SEO-herstel: /gidsen/ lastmod, zichtbare datum en dateModified blijven de 
   const gidsen = gidsPages();
   const hub = gidsHub(gidsen);
   const nieuwsteKind = gidsen.map((p) => p.updated).filter(Boolean).sort().at(-1);
-  assert.equal(nieuwsteKind, '2026-12-02'); // gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
+  assert.equal(nieuwsteKind, '2026-12-03'); // 3-12: Tellow Compleet op aanvraag in 4 gidsen (hub blijft 2-12). Eerder: gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
   assert.equal(hub.updated, '2026-12-02');
   assert.equal(hub.stamp.updated, '2026-12-02');
   assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-12-02');

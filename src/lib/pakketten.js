@@ -88,7 +88,7 @@ export const PAKKETTEN = [
       { id: 'gratis', naam: 'Gratis', prijs: 0, facturen: 3, uitgaven: 20, transacties: 25, btwAangifte: 'handmatig', bank: 'auto', offertes: false, uren: null, ib: null },
       { id: 'basis', naam: 'Basis', prijs: 12.99, facturen: INF, uitgaven: INF, transacties: INF, btwAangifte: 'handmatig', bank: 'auto', offertes: false, uren: null, ib: null },
       { id: 'plus', naam: 'Plus', prijs: 22.99, facturen: INF, uitgaven: INF, transacties: INF, btwAangifte: 'direct', bank: 'auto', offertes: true, uren: null, ib: null },
-      { id: 'compleet', naam: 'Compleet', prijs: 69.99, facturen: INF, uitgaven: INF, transacties: INF, btwAangifte: 'direct', bank: 'auto', offertes: true, uren: null, ib: 'inclusief', noot: 'Boekhouder inbegrepen: stelt btw- en IB-aangifte op en controleert.' },
+      { id: 'compleet', naam: 'Compleet', prijs: 69.99, opAanvraag: true /* 3-12-2026: tellow.nl toont geen prijs meer (alleen 'plan gesprek'); 69.99 = laatst bekende prijs, alleen intern voor sortering en budget, nooit getoond */, facturen: INF, uitgaven: INF, transacties: INF, btwAangifte: 'direct', bank: 'auto', offertes: true, uren: null, ib: 'inclusief', noot: 'Boekhouder inbegrepen: stelt btw- en IB-aangifte op en controleert.' },
     ],
   },
   {
