@@ -3,7 +3,7 @@ title: Wat kost een boekhoudprogramma in 2026?
 seo_title: Wat kost een boekhoudprogramma? Prijzen en limieten 2026
 description: Wat kost een boekhoudprogramma per maand? Prijzen per pakket, waar gratis en goedkope abonnementen stoppen en wanneer betalen loont. Vergelijk direct.
 date: 2026-10-17
-updated: 2026-12-01
+updated: 2026-12-03
 checked: 2026-10-17
 image: wat-kost-een-boekhoudprogramma
 image_alt: Prijsladder boekhoudprogramma per maand: gratis met strenge limieten, tot € 10 met limieten op facturen of transacties, € 10 tot € 25 voor de meeste zzp'ers en vanaf € 25 meer gebruikers en rekeningen
@@ -22,13 +22,13 @@ sources:
 - Belastingdienst: Zakelijke kosten | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/inkomstenbelasting/inkomstenbelasting_voor_ondernemers/zakelijke_kosten
 - Belastingdienst: Kleineondernemersregeling (KOR) | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/
 ---
-Een boekhoudprogramma kost in 2026 tussen € 0 en € 69,99 per maand (bij maandbetaling). Wil je als zzp'er een automatische bankkoppeling én btw-aangifte in één pakket, dan betaal je bij negen van de tien aanbieders minder dan € 25 per maand. Het goedkoopste passende pakket hangt vooral af van je aantal facturen, bonnen en banktransacties.
+Een boekhoudprogramma kost in 2026 tussen € 0 en € 54 per maand (bij maandbetaling). Wil je als zzp'er een automatische bankkoppeling én btw-aangifte in één pakket, dan betaal je bij negen van de tien aanbieders minder dan € 25 per maand. Het goedkoopste passende pakket hangt vooral af van je aantal facturen, bonnen en banktransacties.
 
 > **Direct kiezen:** wil je weten welk pakket bij jouw aantallen het voordeligst is? [Doe de boekhoudmatch in 8 vragen](/boekhoudprogramma-kiezen/) of [vergelijk alle 40 pakketten naast elkaar](/boekhoudprogramma-vergelijken/).
 
 ## Wat kost een boekhoudprogramma per maand?
 
-Bij de tien aanbieders die we volgen, begint het bij € 0 en loopt het op tot € 69,99 per maand. Dat duurste pakket (Tellow Compleet) is eigenlijk software plus boekhouder: die stelt je btw- en IB-aangifte voor je op.
+Bij de tien aanbieders die we volgen, begint het bij € 0 en loopt het op tot € 54 per maand (SnelStart inZicht, excl. btw). Tellow Compleet is eigenlijk software plus boekhouder: die stelt je btw- en IB-aangifte voor je op. Tellow noemt daarvoor geen vaste prijs meer op de site; die krijg je op aanvraag.
 
 Voor alleen de software betaal je minder. Wil je een automatische bankkoppeling én btw-aangifte in het pakket? Dan zit je bij negen van de tien aanbieders onder € 25 per maand. Alleen bij Moneybird betaal je daarvoor meer (Groei, € 35).
 

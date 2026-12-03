@@ -8,12 +8,12 @@ import { PAKKETTEN, CHECKED } from '../lib/pakketten.js';
 import { REDACTIE, vendorHref } from '../lib/aanbieders.js';
 import { match } from '../lib/match.js';
 import { situaties } from '../lib/situaties.mjs';
-import { e2, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, N_AANB, N_PAK, ALFA, byId, btwNoot } from '../lib/weergave.mjs';
+import { e2, pp, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, N_AANB, N_PAK, ALFA, byId, btwNoot } from '../lib/weergave.mjs';
 import { VOORBEELDEN, matchUrl } from './static.mjs';
 import { POST_IMG, postImg } from './blog.mjs';
 
 const plan = (ref) => { const [v, p] = ref.split('/'); const a = byId[v]; const pl = a && a.plannen.find((x) => x.id === p); if (!pl) throw new Error(`Onbekend pakket ${ref}`); return { a, p: pl }; };
-const prijsTxt = (ref) => { const { p } = plan(ref); return p.prijs === 0 ? 'gratis' : e2(p.prijs); };
+const prijsTxt = (ref) => pp(plan(ref).p);
 
 // --- blokken ---
 const rv = (a, p) => p.rechtsvormen ?? a.rechtsvormen;
@@ -31,12 +31,12 @@ function tabel(filter, { perAanbieder = false } = {}) {
   let l = ALFA.flatMap((a) => a.plannen.filter((p) => f(a, p)).map((p) => ({ a, p })));
   if (perAanbieder) { const seen = new Set(); l = l.sort((x, y) => x.p.prijs - y.p.prijs).filter(({ a }) => !seen.has(a.id) && seen.add(a.id)).sort((x, y) => x.a.naam.localeCompare(y.a.naam, 'nl')); }
   return `<div class="table-wrap" tabindex="0" role="region" aria-label="Pakketten"><table class="data"><thead><tr><th>Aanbieder</th><th>Pakket</th><th>Prijs p/m</th><th>Limieten</th><th>Btw-aangifte</th><th>Bankkoppeling</th><th>Uren</th><th>Rechtsvorm</th></tr></thead><tbody>
-${l.map(({ a, p }) => `<tr><th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a></th><td>${esc(p.naam)}</td><td class="n">${p.prijs === 0 ? 'gratis' : e2(p.prijs)}${a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td><td>${limieten(p)}</td><td>${BTW_L[String(p.btwAangifte)]}</td><td>${bankL(p, a)}</td><td>${yn(p.uren)}</td><td>${rvL(p, a)}</td></tr>`).join('')}
+${l.map(({ a, p }) => `<tr><th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a></th><td>${esc(p.naam)}</td><td class="n">${pp(p)}${p.opAanvraag || a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td><td>${limieten(p)}</td><td>${BTW_L[String(p.btwAangifte)]}</td><td>${bankL(p, a)}</td><td>${yn(p.uren)}</td><td>${rvL(p, a)}</td></tr>`).join('')}
 </tbody></table></div><p>Maandprijzen bij maandbetaling, exclusief btw. <sup>*</sup> Btw niet vermeld door de aanbieder.</p>`;
 }
 function sitBlokken(ids) {
   const s = situaties().filter((x) => !ids || ids.includes(x.id));
-  return `<div class="grid cards two">${s.map((x) => `<div class="card sit"><span class="tag">${esc(x.titel)}</span><h3><a href="${vendorHref(x.top.a.id)}">${esc(x.top.a.naam)} ${esc(x.top.p.naam)}</a></h3><p class="vprice"><strong>${e2(x.top.prijs)}</strong> p/m</p><p>${esc(x.regel)}${x.alt ? ` Met je eigen boekhouder: ${esc(x.alt.a.naam)} ${esc(x.alt.p.naam)} (${e2(x.alt.prijs)} p/m plus je boekhouder).` : ''}</p></div>`).join('')}</div>`;
+  return `<div class="grid cards two">${s.map((x) => `<div class="card sit"><span class="tag">${esc(x.titel)}</span><h3><a href="${vendorHref(x.top.a.id)}">${esc(x.top.a.naam)} ${esc(x.top.p.naam)}</a></h3><p class="vprice">${x.top.p.opAanvraag ? '<strong>Prijs op aanvraag</strong>' : `<strong>${e2(x.top.prijs)}</strong> p/m`}</p><p>${esc(x.regel)}${x.alt ? ` Met je eigen boekhouder: ${esc(x.alt.a.naam)} ${esc(x.alt.p.naam)} (${e2(x.alt.prijs)} p/m plus je boekhouder).` : ''}</p></div>`).join('')}</div>`;
 }
 function voorbeelden(ids) {
   return `<div class="grid cards">${VOORBEELDEN.filter((v) => !ids || ids.includes(v.id)).map((v) => { const top = match(PAKKETTEN, v.a).filter((r) => r.past).slice(0, 3); return `<article class="card example"><h3>${esc(v.titel)}</h3><p class="sub">${esc(v.wie)}</p><ol class="top">${top.map((r) => `<li><strong>${esc(r.naam)} ${esc(r.planNaam)}</strong> <span class="price">${e2(r.prijs)} p/m${r.toeslagen?.length ? ` <small>(incl. ${esc(r.toeslagen.join(', '))})</small>` : ''}</span></li>`).join('')}</ol><a href="${esc(matchUrl(v.a))}" rel="nofollow">Bekijk deze match →</a></article>`; }).join('')}</div>`;
@@ -52,7 +52,7 @@ function vs(x, y) {
   const A = byId[x], B = byId[y];
   const rij = (label, fa, fb) => `<tr><th scope="row">${label}</th><td>${fa}</td><td>${fb}</td></tr>`;
   const r = (a) => REDACTIE[a.id];
-  const pl = (a) => a.plannen.map((p) => `${esc(p.naam)}: ${p.prijs === 0 ? 'gratis' : e2(p.prijs)}`).join('<br>');
+  const pl = (a) => a.plannen.map((p) => `${esc(p.naam)}: ${pp(p)}`).join('<br>');
   const tabelHtml = `<div class="table-wrap"><table class="data vs"><thead><tr><th></th><th><a href="${vendorHref(A.id)}">${esc(A.naam)}</a></th><th><a href="${vendorHref(B.id)}">${esc(B.naam)}</a></th></tr></thead><tbody>
 ${rij('Pakketten (p/m)', pl(A), pl(B))}
 ${rij('Prijzen', btwNoot(A), btwNoot(B))}
@@ -65,7 +65,7 @@ ${rij('Actie', esc(A.actie || '–'), esc(B.actie || '–'))}
 </tbody></table></div>`;
   const uit = VOORBEELDEN.map((v) => {
     const res = match([A, B], v.a);
-    const cel = (a) => { const q = res.find((z) => z.aanbieder === a.id); return q.past ? `${esc(q.planNaam)}, ${e2(q.prijs)}${q.binnenBudget ? '' : ' (boven budget)'}` : `past niet: ${esc((q.nee[0] || '').replace(/\.$/, ''))}`; };
+    const cel = (a) => { const q = res.find((z) => z.aanbieder === a.id); return q.past ? `${esc(q.planNaam)}, ${q.opAanvraag ? 'prijs op aanvraag' : e2(q.prijs)}${q.binnenBudget || q.opAanvraag ? '' : ' (boven budget)'}` : `past niet: ${esc((q.nee[0] || '').replace(/\.$/, ''))}`; };
     const eerste = res[0].past ? res[0].naam : 'geen van beide';
     return `<tr><th scope="row">${esc(v.titel)}</th><td>${cel(A)}</td><td>${cel(B)}</td><td>${esc(eerste)}</td></tr>`;
   }).join('');

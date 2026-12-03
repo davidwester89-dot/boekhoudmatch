@@ -12,7 +12,9 @@ import { aanbiederPages } from '../src/pages/aanbieder.mjs';
 
 const jortt = PAKKETTEN.find((a) => a.id === 'jortt');
 const zzp = jortt.plannen.find((p) => p.id === 'zzp');
-const zonderReden = (r) => ({ ...r, nee: r.nee.length });
+// 3-12-2026: Tellow Compleet 'op aanvraag' (vlag opAanvraag + budgetzin) is alleen weergave; rangorde, scores en interne prijzen blijven gelijk aan de vastgelegde hash.
+const OP_AANVRAAG_ZIN = 'Prijs op aanvraag; vraag na of dit binnen je budget past.';
+const zonderReden = ({ opAanvraag, ...r }) => ({ ...r, let_op: r.let_op.map((t) => (opAanvraag && t === OP_AANVRAAG_ZIN ? `Boven je budget (€ ${r.prijs.toFixed(2).replace('.', ',')} p/m).` : t)), nee: r.nee.length, ...(r.alternatieven ? { alternatieven: r.alternatieven.map((t) => t.replace('Compleet (prijs op aanvraag)', 'Compleet (€ 69,99)')) } : {}) });
 function alleCombinaties(pakketten) {
   const uit = [];
   for (const [rechtsvorm] of VRAGEN.rechtsvorm) for (const [facturen] of VRAGEN.facturen) for (const [uitgaven] of VRAGEN.uitgaven)

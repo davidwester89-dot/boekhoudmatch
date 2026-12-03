@@ -26,6 +26,8 @@ export function volumes({ facturen, uitgaven }) {
 
 const fmt = (x) => (x === Infinity ? 'onbeperkt' : String(x));
 const euro = (x) => '€ ' + x.toFixed(2).replace('.', ',');
+/** Prijs zoals getoond: plannen met opAanvraag tonen geen bedrag. */
+export const prijsLabel = (r) => (r.opAanvraag ? 'prijs op aanvraag' : `${euro(r.prijs)} p/m`);
 
 /** Beoordeel één pakket voor één gebruiker. */
 export function beoordeel(aanbieder, plan, a) {
@@ -92,9 +94,9 @@ export function beoordeel(aanbieder, plan, a) {
   }
 
   const binnenBudget = prijs <= a.budget + 1e-9;
-  if (!binnenBudget) let_op.push(`Boven je budget (${euro(prijs)} p/m).`);
+  if (!binnenBudget) let_op.push(plan.opAanvraag ? 'Prijs op aanvraag; vraag na of dit binnen je budget past.' : `Boven je budget (${euro(prijs)} p/m).`);
   score += 100 - prijs; // goedkoper = hoger; elke euro p/m telt even zwaar
-  return { aanbieder: aanbieder.id, naam: aanbieder.naam, plan: plan.id, planNaam: plan.naam, prijs, basisPrijs: plan.prijs, toeslagen, prijsJaar: plan.prijsJaar ?? null, score: Math.round(score * 100) / 100, subgroep, past: nee.length === 0, binnenBudget, plus, let_op, nee, volumes: v };
+  return { aanbieder: aanbieder.id, naam: aanbieder.naam, plan: plan.id, planNaam: plan.naam, prijs, basisPrijs: plan.prijs, toeslagen, prijsJaar: plan.prijsJaar ?? null, opAanvraag: !!plan.opAanvraag, score: Math.round(score * 100) / 100, subgroep, past: nee.length === 0, binnenBudget, plus, let_op, nee, volumes: v };
 }
 
 const groep = (r) => (r.past ? (r.binnenBudget ? 0 : 1) : 2);
@@ -107,7 +109,7 @@ export function match(pakketten, antwoorden) {
   const a = normaliseer(antwoorden);
   const perAanbieder = pakketten.map((aanb) => {
     const r = aanb.plannen.map((p) => beoordeel(aanb, p, a)).sort(vergelijk);
-    return { ...r[0], alternatieven: r.slice(1).filter((x) => x.past).map((x) => `${x.planNaam} (${euro(x.prijs)})`) };
+    return { ...r[0], alternatieven: r.slice(1).filter((x) => x.past).map((x) => `${x.planNaam} (${x.opAanvraag ? 'prijs op aanvraag' : euro(x.prijs)})`) };
   });
   return perAanbieder.sort(vergelijk);
 }

@@ -3,7 +3,7 @@ import { PAKKETTEN } from '../lib/pakketten.js';
 import { REDACTIE, vendorHref } from '../lib/aanbieders.js';
 import { situaties } from '../lib/situaties.mjs';
 import { VS_GIDSEN } from '../lib/vsgidsen.mjs';
-import { e2, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, bronLinks, N_AANB, N_PAK, ALFA, VOLGORDE, isPartner, PTAG, logo, softwareSchema, btwNoot } from '../lib/weergave.mjs';
+import { e2, pp, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, bronLinks, N_AANB, N_PAK, ALFA, VOLGORDE, isPartner, PTAG, logo, softwareSchema, btwNoot } from '../lib/weergave.mjs';
 
 const path = '/boekhoudprogramma-vergelijken/';
 const matchMet = (a) => `/boekhoudprogramma-kiezen/?aanbieder=${a.id}`;
@@ -18,7 +18,7 @@ const attrs = (a, p) => {
 const rows = VOLGORDE.flatMap((a) => a.plannen.map((p, i) => `<tr${i === 0 ? ' class="first"' : ''} ${attrs(a, p)}>
 <th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a>${isPartner(a) ? ' ' + PTAG : ''}</th>
 <td>${esc(p.naam)}${p.noot ? `<br><span class="sub">${esc(p.noot)}</span>` : ''}</td>
-<td class="n">${e2(p.prijs)}${a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td>
+<td class="n">${pp(p)}${p.opAanvraag || a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td>
 <td class="n">${p.prijsJaar != null ? e2(p.prijsJaar) : UNK}</td>
 <td>${limieten(p)}</td>
 <td>${BTW_L[String(p.btwAangifte)]}</td>
@@ -43,7 +43,7 @@ const sitBlok = (s) => {
   if (!s.top) return '';
   const t = s.top;
   return `<div class="card sit"><span class="tag">${esc(s.titel)}</span><h3><a href="${vendorHref(t.a.id)}">${esc(t.a.naam)} ${esc(t.p.naam)}</a></h3>
-<p class="vprice"><strong>${e2(t.prijs)}</strong> p/m${t.prijs !== t.p.prijs ? ' (incl. bankkoppeling)' : ''}</p>
+<p class="vprice">${t.p.opAanvraag ? '<strong>Prijs op aanvraag</strong>' : `<strong>${e2(t.prijs)}</strong> p/m${t.prijs !== t.p.prijs ? ' (incl. bankkoppeling)' : ''}`}</p>
 <p>${esc(s.regel)}${s.alt ? ` Met je eigen boekhouder: ${esc(s.alt.a.naam)} ${esc(s.alt.p.naam)} (${e2(s.alt.prijs)} p/m plus je boekhouder).` : ''}</p></div>`;
 };
 
@@ -52,7 +52,7 @@ const goedkoopst = sit.find((s) => s.id === 'instap');
 const CDATA = PAKKETTEN.map((a) => [checked(a), a.naam]).sort((x, y) => x[0].localeCompare(y[0]));
 const C_OUD = CDATA[0][0], C_NIEUW = CDATA.at(-1)[0];
 // Laatste tekstwijziging van deze pagina (FAQ 'periodiek' i.p.v. 'Elke maand', techronde 19-11, push 23-11). Sitemapdatum = de nieuwste van tekst en prijscontrole.
-export const TEKST_UPDATED = '2026-12-02'; // partners eerst + tag (Dave 2-12-2026)
+export const TEKST_UPDATED = '2026-12-03'; // partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag (3-12)
 const C_LATER = CDATA.filter(([d]) => d === C_NIEUW).map(([, n]) => n);
 const controleTekst = C_OUD === C_NIEUW ? `De laatste controle was op ${fmtDate(C_NIEUW)}.` : `Alle prijzen zijn gecontroleerd op ${fmtDate(C_OUD)}; die van ${C_LATER.join(' en ')} opnieuw op ${fmtDate(C_NIEUW)}.`;
 const faq = [

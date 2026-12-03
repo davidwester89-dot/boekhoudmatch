@@ -56,7 +56,7 @@ export const REDACTIE = {
   },
   tellow: {
     slug: 'tellow', kort: 'Tellow', logo: 'tellow', proef: null,
-    bijgewerkt: '2026-12-01',
+    bijgewerkt: '2026-12-03', // Compleet: prijs op aanvraag (3-12)
     sterk: 'Gratis pakket met betaalrekening; Compleet heeft een boekhouder die je btw- en IB-aangifte opstelt.',
     zwak: 'Bij Gratis en Basis dien je de btw-aangifte zelf in.',
     knelt: 'Gratis: max. 3 facturen, 20 uitgaven en 25 transacties per maand',

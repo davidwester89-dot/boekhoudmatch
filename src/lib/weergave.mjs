@@ -5,6 +5,8 @@ import { PAKKETTEN, CHECKED } from './pakketten.js';
 import { REDACTIE } from './aanbieders.js';
 
 export const e2 = (x) => '€ ' + x.toFixed(2).replace('.', ',');
+/** Maandprijs van een plan; opAanvraag-plannen tonen geen bedrag. */
+export const pp = (p) => (p.opAanvraag ? 'op aanvraag' : p.prijs === 0 ? 'gratis' : e2(p.prijs));
 export const UNK = '<span class="unk">niet vermeld</span>';
 const lim = (x, unit) => (x === undefined ? '' : x === Infinity ? `onbeperkt ${unit}` : x === 0 ? `geen ${unit}` : `max. ${x} ${unit}`);
 export const BTW_L = { direct: 'Ja, direct indienen', ja: 'Ja (manier van indienen niet vermeld)', handmatig: 'Berekenen, zelf indienen', overzicht: 'Alleen overzicht', boekhouder: 'Via boekhouder', false: 'Nee' };
@@ -43,7 +45,7 @@ export function softwareSchema(a, url) {
   return {
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.naam, url: a.site, applicationCategory: 'BusinessApplication', applicationSubCategory: 'Boekhoudsoftware', operatingSystem: 'Web',
     dateModified: c, ...(url ? { mainEntityOfPage: url } : {}),
-    offers: a.plannen.map((p) => ({ '@type': 'Offer', name: `${a.naam} ${p.naam}`, price: p.prijs.toFixed(2), priceCurrency: 'EUR', priceValidUntil: geldigTot(c), url: a.bronnen[0].url,
+    offers: a.plannen.filter((p) => !p.opAanvraag).map((p) => ({ '@type': 'Offer', name: `${a.naam} ${p.naam}`, price: p.prijs.toFixed(2), priceCurrency: 'EUR', priceValidUntil: geldigTot(c), url: a.bronnen[0].url,
       priceSpecification: { '@type': 'UnitPriceSpecification', price: p.prijs.toFixed(2), priceCurrency: 'EUR', unitText: 'maand', ...(a.btwPrijzen === 'excl' ? { valueAddedTaxIncluded: false } : {}) } })),
   };
 }
@@ -54,7 +56,7 @@ export function pakketTabel(a) {
   const rij = (k, v) => `<dt>${k}</dt><dd>${v}</dd>`;
   const kaart = (p) => `<article class="pkg-card">
 <h3>${esc(p.naam)}</h3>
-<p class="pkg-price"><strong>${e2(p.prijs)}</strong> <span>p/m, ${btwNoot(a)}</span></p>
+<p class="pkg-price"><strong>${p.opAanvraag ? 'Prijs op aanvraag' : e2(p.prijs)}</strong>${p.opAanvraag ? '' : ` <span>p/m, ${btwNoot(a)}</span>`}</p>
 <p class="pkg-year">Bij jaarbetaling: ${p.prijsJaar != null ? `${e2(p.prijsJaar)} p/m` : UNK}</p>
 <dl class="pkg-facts">${rij('Limiet', limieten(p))}${rij('Btw-aangifte', BTW_L[String(p.btwAangifte)])}${rij('Bankkoppeling', bankL(p, a))}</dl>
 <details class="pkg-more"><summary>Alle details</summary><dl class="pkg-facts">${rij('Offertes', yn(p.offertes))}${rij('Uren', yn(p.uren))}${rij('Aangifte IB', ibL(p))}${rij('Rechtsvorm', rvL(p, a))}${p.noot ? rij('Noot', esc(p.noot)) : ''}</dl></details>

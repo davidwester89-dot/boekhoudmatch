@@ -49,12 +49,12 @@ const ul = (l) => `<ul>${l.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 
 export const aanbiederPages = PAKKETTEN.map((a) => {
   const r = { ...REDACTIE[a.id], ...(VERDIEPING[a.id] || {}) }, v = vanaf(a), t = praktijktest(a.id), c = checked(a), mod = [c, t && t.datum, r.bijgewerkt].filter(Boolean).sort().at(-1), path = `/${r.slug}/`;
-  const prijzen = a.plannen.map((p) => p.prijs).filter((x) => x > 0);
+  const prijzen = a.plannen.filter((p) => !p.opAanvraag).map((p) => p.prijs).filter((x) => x > 0);
   const pl = (id) => { const x = a.plannen.find((q) => q.id === id); if (!x) throw new Error(`Onbekend pakket ${a.id}/${id}`); return x; };
   // Placeholders met prijzen uit pakketten.js: p = per maand, pj = p/m bij jaarbetaling, pjj = 12 × pj, pmj = 12 × p (onze rekensom), verschil = pmj − pjj. Op de cent (L3).
   const c2 = (x) => Math.round(x * 100) / 100;
   const vul = (x) => x
-    .replace(/\{\{p:([a-z-]+)\}\}/g, (_, id) => e2(pl(id).prijs))
+    .replace(/\{\{p:([a-z-]+)\}\}/g, (_, id) => (pl(id).opAanvraag ? 'prijs op aanvraag' : e2(pl(id).prijs)))
     .replace(/\{\{pj:([a-z-]+)\}\}/g, (_, id) => e2(pl(id).prijsJaar))
     .replace(/\{\{pjj:([a-z-]+)\}\}/g, (_, id) => e2(c2(12 * (pl(id).prijsJaar ?? pl(id).prijs))))
     .replace(/\{\{pmj:([a-z-]+)\}\}/g, (_, id) => e2(c2(12 * pl(id).prijs)))
