@@ -114,7 +114,7 @@ export function gidsPages() {
 ${meta.update ? `<p class="alert ok"><strong>Update ${fmtDate(meta.updated)}:</strong> ${esc(meta.update)}</p>` : ''}
 ${metFoto(html, meta)}
 <aside class="cta"><h2>Verder kiezen</h2><ul><li><a href="/boekhoudprogramma-kiezen/">Doe de match (8 vragen) →</a></li><li><a href="/boekhoudprogramma-vergelijken/">Vergelijk alle ${N_PAK} pakketten →</a></li>${(meta.related || []).map((r) => { const [t, u] = r.split(/\s+\|\s+/); return `<li><a href="${u}">${esc(t)} →</a></li>`; }).join('')}</ul></aside>
-<h2>Bronnen</h2>
+<h2 class="bronregel">Bronnen</h2>
 <ul class="sources">${[...sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a></li>`), ...vendors.flatMap((a) => a.bronnen.slice(0, 1).map((b) => `<li><a href="${b.url}" rel="noopener" data-vendor="${esc(a.naam)}">${esc(b.titel)}</a></li>`))].join('')}<li><a href="/bronnen/">Alle prijsbronnen</a></li></ul>
 </article>
 {{related}}`;
