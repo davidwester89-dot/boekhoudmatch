@@ -317,7 +317,7 @@ const GA_COOKIE = GA_ID ? `_ga_${GA_ID.slice(2)}` : '_ga_<ID>';
 const gaHtml = `
 <h2 id="cookies">Cookies en statistieken</h2>
 <p>We gebruiken Google Analytics 4 om te zien hoeveel mensen de site bezoeken, hoe ze ons vinden (bijvoorbeeld via Google) en welke pagina's en tools ze gebruiken. Zo weten we wat helpt en wat beter kan.</p>
-<p><strong>Alleen met jouw toestemming.</strong> Pas als je op “Accepteren” klikt, laden we Google Analytics en plaatst Google cookies. Kies je “Alleen essentieel”, of kies je niets, dan laden we geen statistieken en plaatst Google niets. De site werkt in alle gevallen volledig.</p>
+<p><strong>Alleen met jouw toestemming.</strong> Pas als je op “Accepteren” klikt, laden we Google Analytics en plaatst Google-cookies. Kies je “Alleen essentieel”, of kies je niets, dan laden we geen statistieken en plaatst Google niets. De site werkt in alle gevallen volledig.</p>
 <div class="table-wrap"><table class="data">
 <thead><tr><th scope="col">Cookie</th><th scope="col">Doel</th><th scope="col">Bewaartermijn</th></tr></thead>
 <tbody>
@@ -347,7 +347,7 @@ const gaHtml = `
 <p>Je mag ons vragen welke gegevens we over je hebben, of die laten aanpassen of verwijderen. Mail ons daarvoor. Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>`;
 
 // Datum van de laatste inhoudelijke wijziging van /privacy/ (los van SITE.updated): stempel, "Bijgewerkt op", dateModified en lastmod.
-export const PRIVACY_UPDATED = '2026-11-30';
+export const PRIVACY_UPDATED = '2026-12-03'; // 3-12 stijlregel Google-cookies (L7)
 
 export const privacy = {
   path: '/privacy/',

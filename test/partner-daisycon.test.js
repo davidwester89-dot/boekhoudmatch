@@ -61,11 +61,11 @@ test('over en privacy noemen Daisycon én Awin, geen "nu niet"', () => {
 });
 
 test('privacy: eigen datum (PRIVACY_UPDATED) voor "Bijgewerkt op" en lastmod; SITE.updated ongewijzigd', () => {
-  assert.equal(PRIVACY_UPDATED, '2026-11-30');
+  assert.equal(PRIVACY_UPDATED, '2026-12-03'); // 3-12 stijlregel Google-cookies
   assert.equal(privacy.updated, PRIVACY_UPDATED);
   assert.equal(privacy.stamp.updated, PRIVACY_UPDATED);
   assert.equal(privacy.schema[0].dateModified, PRIVACY_UPDATED);
-  assert.match(privacy.body, /Bijgewerkt op 30 november 2026\./);
+  assert.match(privacy.body, /Bijgewerkt op 3 december 2026\./);
   assert.equal(SITE.updated, '2026-10-10');
   assert.match(readFileSync('src/pages/static.mjs', 'utf8'), /fmtDate\(PRIVACY_UPDATED\)/);
 });
