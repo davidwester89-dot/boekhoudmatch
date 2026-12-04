@@ -6,7 +6,7 @@
   "description": "BoekhoudMatch: boekhoudprogramma kiezen en rekentools voor zzp'ers. Statische site, statistieken alleen met toestemming.",
   "scripts": {
     "test": "node --test test/",
-    "build": "node build.mjs",
+    "build": "node build.mjs && node scripts/merklogos.mjs dist",
     "check": "node scripts/check.mjs",
     "og": "node scripts/og.mjs",
     "new-post": "node scripts/new-post.mjs",
