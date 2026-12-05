@@ -46,7 +46,7 @@ Een starterskorting is geen reden om een pakket te kiezen dat niet past. Kijk ee
 
 Bijna elke aanbieder laat je eerst proberen. De aanbieders noemen deze proefperiodes:
 
-- Moneybird: 60 dagen (je gebruikt dan pakket Compleet).
+- [Moneybird](/moneybird/): 60 dagen (je gebruikt dan pakket Compleet). Daarna betaal je; een gratis pakket heeft Moneybird niet.
 - SnelStart, Informer, Exact, Silvasoft en MoneyMonk: 30 dagen.
 - e-Boekhouden: 14 dagen.
 - Tellow: 14 dagen niet-goed-geld-teruggarantie op betaalde pakketten.

@@ -40,20 +40,20 @@ Dit zijn de reguliere prijzen per maand bij maandbetaling, zoals de aanbieders z
 
 | Aanbieder | Instappakket | Goedkoopste pakket zonder limieten |
 |---|---|---|
-| e-Boekhouden.nl | ZZP € 9,95 (max. 240 boekingen per jaar) | Standaard + Factureren € 24,00 |
-| Moneybird | Compact € 4 (1 factuur, 5 transacties) | Compleet € 49 (€ 41 bij jaarbetaling) |
-| Jortt | Starter € 0 (geen boekhouding) | MKB € 29,95 |
-| SnelStart | inKaart € 22,00 | inKaart € 22,00 |
-| Tellow | Gratis € 0 (3 facturen) | Basis € 12,99 |
-| Rompslomp | Starter € 0 (€ 1,50 per factuur) | Professional € 28,95 |
-| Informer | ZZP Basis € 15 (30 transacties) | ZZP Plus € 23 |
-| Exact Reeleezee | Slim Boekhouden Start € 18 | Slim Boekhouden € 43 |
-| Silvasoft | Boekhouden € 13,95 (zonder facturen) | Boekhouden + Facturatie € 22,90 |
-| MoneyMonk | Basis € 9,00 (20 transacties) | Ultra € 37,50 |
+| [e-Boekhouden.nl](/e-boekhouden/) | ZZP € 9,95 (max. 240 boekingen per jaar) | Standaard + Factureren € 24,00 |
+| [Moneybird](/moneybird/) | Compact € 4 (1 factuur, 5 transacties) | Compleet € 49 (€ 41 bij jaarbetaling) |
+| [Jortt](/jortt/) | Starter € 0 (geen boekhouding) | MKB € 29,95 |
+| [SnelStart](/snelstart/) | inKaart € 22,00 | inKaart € 22,00 |
+| [Tellow](/tellow/) | Gratis € 0 (3 facturen) | Basis € 12,99 |
+| [Rompslomp](/rompslomp/) | Starter € 0 (€ 1,50 per factuur) | Professional € 28,95 |
+| [Informer](/informer/) | ZZP Basis € 15 (30 transacties) | ZZP Plus € 23 |
+| [Exact Reeleezee](/exact/) | Slim Boekhouden Start € 18 | Slim Boekhouden € 43 |
+| [Silvasoft](/silvasoft/) | Boekhouden € 13,95 (zonder facturen) | Boekhouden + Facturatie € 22,90 |
+| [MoneyMonk](/moneymonk/) | Basis € 9,00 (20 transacties) | Ultra € 37,50 |
 
 Rompslomp rekent met de tarieven die per 1 november 2026 gelden. Bij [SnelStart](/snelstart/) zijn inOrde en inStap goedkoper, maar die zijn bedoeld voor samenwerking met een boekhouder (inOrde krijg je alleen via een boekhouder).
 
-Alle pakketten naast elkaar, met functies per abonnement, zie je op [boekhoudprogramma's vergelijken](/boekhoudprogramma-vergelijken/).
+Alle pakketten naast elkaar, met functies per abonnement, zie je als je [boekhoudpakketten vergelijkt](/boekhoudprogramma-vergelijken/).
 
 ## Waar zit het prijsverschil in? De limieten per prijsklasse
 

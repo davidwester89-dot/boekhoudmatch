@@ -11,7 +11,7 @@ related:
 - Moneybird vs e-Boekhouden | /moneybird-vs-e-boekhouden/
 - Overstappen naar een ander boekhoudprogramma | /overstappen-boekhoudprogramma/
 ---
-Zoek je een alternatief voor Moneybird? Kijk eerst wat er knelt. Moneybird Start ({{p:moneybird/start}}) verwerkt maximaal 20 banktransacties per maand, en je externe bank automatisch koppelen kan pas vanaf Groei ({{p:moneybird/groei}}). e-Boekhouden.nl, MoneyMonk, Rompslomp en Tellow hebben goedkopere pakketten met een automatische bankkoppeling, elk met een eigen grens.
+Zoek je een alternatief voor Moneybird? Kijk eerst wat er knelt in de [Moneybird prijzen en kosten](/moneybird/). Moneybird Start ({{p:moneybird/start}}) verwerkt maximaal 20 banktransacties per maand, en je externe bank automatisch koppelen kan pas vanaf Groei ({{p:moneybird/groei}}). e-Boekhouden.nl, MoneyMonk, Rompslomp en Tellow hebben goedkopere pakketten met een automatische bankkoppeling, elk met een eigen grens.
 
 ## Waarom zoeken mensen een alternatief voor Moneybird?
 

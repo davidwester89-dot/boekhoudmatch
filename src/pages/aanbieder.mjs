@@ -100,7 +100,7 @@ ${vsVoor(r.slug).map((g) => `<p>Twijfel je tussen ${esc(r.kort)} en ${esc(g.ande
 ${matchCta('bottom', { tekst: `Twijfel je over ${r.kort}? Doe de match` })}
 {{related}}`;
   const titelStandaard = `${r.kort} prijzen 2026: kosten per pakket | BoekhoudMatch`; // max. 60 tekens, anders korter
-  const titel = a.id === 'moneybird' ? 'Is Moneybird nog gratis? Geen gratis pakket | BoekhoudMatch' : (r.title || titelStandaard);
+  const titel = a.id === 'moneybird' ? 'Moneybird prijs en kosten 2026: niet gratis | BoekhoudMatch' : (r.title || titelStandaard);
   const description = a.id === 'moneybird'
     ? `Nee, Moneybird heeft geen gratis pakket. Compact kost ${e2(pl('compact').prijs)} per maand, of ${e2(pl('compact').prijsJaar)} bij jaarbetaling; ${btwNoot(a)}. Gecontroleerd op ${fmtDate(c)}.`
     : (r.description ? vul(r.description) : `${r.kort}: ${a.plannen.length} pakketten, ${v.prijs === 0 ? 'ook een gratis pakket' : `vanaf ${e2(v.prijs)} p/m`}. Prijs, limieten, btw-aangifte en bankkoppeling per pakket, gecontroleerd op ${fmtDate(c)}.`);

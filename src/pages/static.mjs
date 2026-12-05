@@ -139,7 +139,7 @@ ${[...situaties().filter((x) => x.top && uitgaand(x.top.a).partner), ...situatie
 <h2 id="h-overzicht">Alle ${N_AANB} aanbieders in één oogopslag</h2>
 <p class="sub">Per aanbieder het goedkoopste pakket waarmee je zelf boekhoudt en btw-aangifte doet. Partners eerst, daarna op prijs. Prijzen van de aanbieder zelf, gecontroleerd op <time datetime="${LAATSTE_CONTROLE}">${fmtDate(LAATSTE_CONTROLE)}</time>.</p>
 ${overzichtTabel()}
-<p><a href="/boekhoudprogramma-vergelijken/">Vergelijk alle ${N_PAK} pakketten met limieten en functies →</a></p>
+<p><a href="/boekhoudprogramma-vergelijken/">Boekhoudpakketten vergelijken: alle ${N_PAK} met limieten en functies →</a></p>
 <a class="vid-teaser" href="/boekhoudprogramma-kiezen/"><img src="/video/boekhoudprogramma-kiezen-480-v2.webp" width="480" height="270" loading="lazy" decoding="async" alt="Stilstaand beeld uit de video: vraag 1 van de match, met een afspeelknop"><span><strong>Video: zo werkt de match in 1 minuut</strong><span>Bekijk hoe je met een paar vragen je boekhoudprogramma kiest →</span></span></a>
 </section>
 

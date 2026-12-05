@@ -58,7 +58,7 @@ test('Vergelijken: controledatum = echte laatste controle uit de data, ook in FA
 
 test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankgids; controle en Jortt blijven', () => {
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
-  assert.equal(mb.title, 'Is Moneybird nog gratis? Geen gratis pakket | BoekhoudMatch');
+  assert.equal(mb.title, 'Moneybird prijs en kosten 2026: niet gratis | BoekhoudMatch');
   assert.ok(mb.title.length <= 60 && mb.description.length >= 70 && mb.description.length <= 155);
   assert.match(mb.description, /geen gratis pakket/);
   assert.doesNotMatch(mb.title + mb.description, /niet meer gratis/);

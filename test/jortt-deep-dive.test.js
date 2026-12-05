@@ -67,7 +67,7 @@ test('Jortt: eigen title en meta (SEO 29-10), og:title gelijk, bedragen uit pakk
   assert.doesNotMatch(p.description, /&nbsp;|\u00a0|\{\{/);
   // Andere aanbieders houden het sjabloon.
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
-  assert.equal(mb.title, 'Is Moneybird nog gratis? Geen gratis pakket | BoekhoudMatch');
+  assert.equal(mb.title, 'Moneybird prijs en kosten 2026: niet gratis | BoekhoudMatch');
   assert.equal(mb.ogTitle, 'Moneybird: prijzen en pakketten');
 });
 
