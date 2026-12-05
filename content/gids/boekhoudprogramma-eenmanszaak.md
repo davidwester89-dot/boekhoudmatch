@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma eenmanszaak 2026 | BoekhoudMatch
 description: Welk boekhoudprogramma past bij je eenmanszaak? Alle pakketten voor een eenmanszaak met prijs, limiet en bron, en waar je op let bij btw, bank en IB.
 crumb: Boekhoudprogramma eenmanszaak
 published: 2026-10-10
-updated: 2026-12-03
+updated: 2026-12-06
 vendors: eboekhouden, moneybird, jortt, moneymonk
 related:
 - Beste boekhoudprogramma voor zzp'ers | /beste-boekhoudprogramma-zzp/
@@ -17,6 +17,8 @@ sources:
 - Belastingdienst: uiterste aangifte- en betaaldatums btw | https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-aangifte-en-betaaldatums
 ---
 De meeste zzp'ers hebben een eenmanszaak. Daar zijn de meeste boekhoudprogramma's ook voor gemaakt. Toch zijn de verschillen groot: in prijs, in limieten en in wat het pakket voor je btw- en IB-aangifte doet. Op deze pagina zie je alle pakketten die je als eenmanszaak kunt gebruiken, en waar je op let.
+
+{{blok:cta}}
 
 ## Wat moet je als eenmanszaak bijhouden?
 
@@ -80,3 +82,21 @@ Kijk bij een overstap later vooral naar de grens van je huidige pakket. Bij veel
 - Vergelijk dan alleen de pakketten die passen, op prijs.
 
 {{blok:cta rechtsvorm=eenmanszaak}}
+
+## Veelgestelde vragen
+
+### Welk boekhoudprogramma is het beste voor een eenmanszaak?
+
+Het pakket dat past bij je aantal facturen, bonnen en banktransacties per maand, voor de laagste prijs. Bijna elk boekhoudprogramma is geschikt voor een eenmanszaak; de verschillen zitten in prijs, limieten en hulp bij je aangifte. De match rekent het voor je uit.
+
+### Moet ik als eenmanszaak een jaarrekening maken?
+
+Je hoeft als eenmanszaak geen jaarrekening bij de KVK in te leveren. Je maakt hem wel voor je eigen administratie en gebruikt hem voor je aangifte inkomstenbelasting.
+
+### Hoelang moet ik mijn administratie bewaren?
+
+Zeven jaar. Daar horen in elk geval je verkoop- en inkoopfacturen, je bankafschriften en je grootboek bij.
+
+### Kan ik mijn btw-aangifte direct indienen?
+
+Ja, bij onder meer Moneybird (vanaf Start, {{p:moneybird/start}}), Rompslomp (vanaf Puur Factuur, {{p:rompslomp/puur}}), MoneyMonk en Silvasoft.

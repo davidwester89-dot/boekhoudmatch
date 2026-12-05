@@ -4,7 +4,7 @@ seo_title: Gratis boekhoudprogramma zzp 2026 (en de grenzen)
 description: Welke boekhoudprogramma's zijn gratis, en wat zijn de grenzen? Gratis pakketten, starterskortingen en proefperiodes op een rij, met bron en datum.
 crumb: Gratis boekhoudprogramma
 published: 2026-10-10
-updated: 2026-12-02
+updated: 2026-12-06
 vendors: tellow, rompslomp, jortt, eboekhouden, moneymonk
 related:
 - Boekhoudprogramma voor starters | /boekhoudprogramma-starters/
@@ -17,6 +17,8 @@ sources:
 - Belastingdienst: hoelang moet u gegevens bewaren? | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/ondernemen/administratie/hoelang-moet-u-gegevens-bewaren
 ---
 “Gratis” betekent bij boekhoudprogramma's drie verschillende dingen: een pakket dat altijd gratis is, een starterskorting van een jaar of langer, of een proefperiode van een paar weken. Op deze pagina zie je per soort wat er is, met de grenzen erbij.
+
+{{blok:cta}}
 
 ## 1. Pakketten die altijd gratis zijn
 
@@ -73,3 +75,17 @@ Als je tijd iets waard is. Een pakket van zo'n € 9 tot € 15 per maand dient 
 Heb je alleen af en toe een factuur nodig en houd je de rest zelf bij, dan kun je ook onze [gratis factuurtool](/offerte-factuur-maken/) gebruiken. Die werkt zonder account; je gegevens blijven in je eigen browser.
 
 {{blok:cta budget=0}}
+
+## Veelgestelde vragen
+
+### Welk boekhoudprogramma is helemaal gratis?
+
+Tellow Gratis en Rompslomp Starter hebben geen maandprijs. Tellow Gratis heeft een grens van 3 facturen, 20 uitgaven en 25 transacties per maand. Bij Rompslomp Starter kost elke factuur € 1,50. Jortt Starter is ook gratis, maar is een factuurprogramma zonder btw-aangifte.
+
+### Kan ik met een gratis pakket btw-aangifte doen?
+
+Bij Tellow Gratis dien je je btw-aangifte zelf in bij de Belastingdienst; direct indienen kan vanaf Plus. Rompslomp Starter geeft alleen een btw-overzicht.
+
+### Welke aanbieders geven starters een gratis periode?
+
+e-Boekhouden en MoneyMonk geven starters 15 maanden gratis. Informer geeft starters met een KVK-inschrijving van maximaal 6 maanden oud 12 maanden gratis. Daarna betaal je het gewone tarief.
