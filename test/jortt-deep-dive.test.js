@@ -27,7 +27,7 @@ test('Jortt deep-dive: prijzen in de tabel komen uit pakketten.js en kloppen op 
 });
 
 test('Jortt deep-dive: geen placeholders, geen dollars, geen extra partnerlinks in de tekst', () => {
-  assert.doesNotMatch(p.body.replace('{{related}}', ''), /\{\{/); // {{related}} vult build.mjs
+  assert.doesNotMatch(p.body.replace('{{related}}', '').replace('{{AUTEUR}}', ''), /\{\{/); // {{AUTEUR}} vult build.mjs // {{related}} vult build.mjs
   assert.doesNotMatch(p.body, /\$|USD|dollar/i);
   assert.equal((p.body.match(/rel="[^"]*sponsored/g) || []).length, (p.body.match(/class="card vendor-out"/g) || []).length, 'alleen de bestaande partnerknop');
 });

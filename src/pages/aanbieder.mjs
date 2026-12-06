@@ -1,5 +1,6 @@
 // Aanbiederpagina's: /<slug>/ per aanbieder. Alleen feiten uit pakketten.js en aanbieders.js (bron: site van de aanbieder).
 import { existsSync } from 'node:fs';
+import { AUTEUR } from '../auteurs.mjs';
 import { SITE, esc, fmtDate, faqSchema, matchCta } from '../layout.mjs';
 import { PAKKETTEN } from '../lib/pakketten.js';
 import { REDACTIE } from '../lib/aanbieders.js';
@@ -72,7 +73,7 @@ export const aanbiederPages = PAKKETTEN.map((a) => {
   const body = `
 <h1>${esc(a.naam)}: prijzen en pakketten (2026)</h1>
 <p class="lead">${esc(r.kort)} heeft ${a.plannen.length} pakketten${prijzen.length ? `, van ${e2(Math.min(...prijzen))} tot ${e2(Math.max(...prijzen))} per maand` : ''}.</p>
-<p class="post-meta">Door <a href="/over/">Redactie BoekhoudMatch</a> · <a href="/boekhoudprogramma-kiezen/#methode">Hoe we vergelijken</a></p>
+<p class="post-meta">Door ${AUTEUR} · <a href="/boekhoudprogramma-kiezen/#methode">Hoe we vergelijken</a></p>
 ${matchCta('top', { tekst: `Past ${r.kort} bij jou? Doe de match`, href: `/boekhoudprogramma-kiezen/?aanbieder=${a.id}`, sub: '' })}
 <p><a href="/boekhoudprogramma-vergelijken/">Vergelijk met ${N_AANB - 1} andere aanbieders →</a></p>
 ${a.id === 'moneybird' ? `${faqHtml}\n${naGratis}\n` : ''}

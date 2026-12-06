@@ -1,4 +1,5 @@
 import { existsSync } from 'node:fs';
+import { AUTEUR } from '../auteurs.mjs';
 import { SITE, esc, fmtDate, ORG, faqFromHtml, faqSchema, matchCta } from '../layout.mjs';
 
 const TOOLNAMES = {
@@ -11,7 +12,7 @@ const TOOLNAMES = {
 };
 export { TOOLNAMES };
 
-const AUTHOR = ORG;
+const AUTHOR = { '@type': 'Person', name: AUTEUR };
 const readMin = (w) => Math.max(1, Math.round(w / 200));
 // Blogafbeelding: vaste maten 1200×630 (ook og:image) en 600×315.
 export const POST_IMG = { w: 1200, h: 630, small: 600 };
@@ -25,7 +26,7 @@ export function postPage(post, all, ogKey) {
   const body = `
 <article class="article">
 <h1>${esc(post.title)}</h1>
-<p class="post-meta">Door <a href="/over/">Redactie BoekhoudMatch</a> · <time datetime="${post.date}">${fmtDate(post.date)}</time> · ${readMin(post.words)} min lezen</p>
+<p class="post-meta">Door ${AUTEUR} · <time datetime="${post.date}">${fmtDate(post.date)}</time> · ${readMin(post.words)} min lezen</p>
 ${matchCta('top', { sub: '' })}
 ${post.image ? figure(post.image) : ''}
 ${post.html}
