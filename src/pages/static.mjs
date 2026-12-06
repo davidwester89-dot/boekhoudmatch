@@ -1,4 +1,5 @@
 import { SITE, GA_ID, esc, field, slot, sourceList, webApp, fmtDate, more, ORG, ICONS, FOUNDER, METHODE_LIJST, volgendeStap } from '../layout.mjs';
+import { AUTEUR } from '../auteurs.mjs';
 import { SOURCES, IB2026, BTW, CHECKED } from '../lib/constants.js';
 import { PAKKETTEN, CHECKED as PCHECKED } from '../lib/pakketten.js';
 import { REDACTIE, vendorHref } from '../lib/aanbieders.js';
@@ -152,7 +153,7 @@ ${overzichtTabel()}
 <li><strong>Periodiek gecontroleerd.</strong> Bij elk pakket staat de datum van de laatste controle.</li>
 <li><strong>De match is eerlijk.</strong> Eerst wat past, dan je budget, dan de prijs. In overzichten staan partners bovenaan, met de tag Partner.</li>
 </ol>
-<p class="author">Door <a href="/over/">Redactie BoekhoudMatch</a> · <a href="/boekhoudprogramma-kiezen/#methode">Hoe de match werkt</a></p>
+<p class="author">Door ${AUTEUR} · <a href="/boekhoudprogramma-kiezen/#methode">Hoe de match werkt</a></p>
 </section>
 
 <section class="sec tint">

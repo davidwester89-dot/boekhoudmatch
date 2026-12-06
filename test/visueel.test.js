@@ -30,7 +30,7 @@ test('homepage: volgorde hero (vraag 1), trustbar, situaties, logobalk, overzich
   assert.deepEqual([...idx].sort((a, b) => a - b), idx);
   assert.equal((home.body.match(/<li>/g) || []).length >= 4, true);
   assert.equal((home.body.split('class="trustbar"')[1].split('</ul>')[0].match(/<li>/g) || []).length, 4);
-  assert.match(home.body, /Redactie BoekhoudMatch/);
+  assert.match(home.body, /Door \{\{AUTEUR\}\}/); assert.doesNotMatch(home.body, /Redactie/);
   assert.doesNotMatch(home.body, /Dave|<img[^>]*(foto|portret)/i);
   assert.doesNotMatch(home.body, /★|sterren|\/10\b|#1/);
   assert.match(home.body, /href="\/boekhoudprogramma-kiezen\/\?rechtsvorm=eenmanszaak"/);

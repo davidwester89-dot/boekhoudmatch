@@ -35,7 +35,7 @@ test('SnelStart deep-dive: functietabel 11 rijen × 5 pakketten; extra kosten le
 });
 
 test('SnelStart deep-dive: geen placeholders/dollars, partnerlinks en CTA ongewijzigd, interne links + keuzehulp', () => {
-  assert.doesNotMatch(p.body.replace('{{related}}', ''), /\{\{/);
+  assert.doesNotMatch(p.body.replace('{{related}}', '').replace('{{AUTEUR}}', ''), /\{\{/);
   assert.doesNotMatch(p.body, /\$|USD|dollar/i);
   const verd = p.body.slice(p.body.indexOf('<h2>Wat kost SnelStart per maand?</h2>'), p.body.indexOf('Veelgestelde vragen over SnelStart'));
   assert.ok(verd.length > 1000);
