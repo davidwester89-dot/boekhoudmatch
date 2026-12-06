@@ -4,19 +4,16 @@ import { readFileSync } from 'node:fs';
 import { networkFor } from '../src/network.mjs';
 
 const VERWACHT = [
-  ['https://verduurzaammatch.nl/', 'Je huis verduurzamen'],
   ['https://shopmatch.nl/', 'Webshopplatform kiezen'],
-  ['https://warmtepompenmatch.nl/', 'Warmtepomp kiezen'],
-  ['https://thuisaccumatch.nl/', 'Thuisaccu kiezen'],
   ['https://kassamatch.nl/', 'Kassasysteem kiezen'],
   ['https://toolmatch.nl/', 'AI-tools kiezen'],
-  ['https://simracingmatch.com/', 'Simrace-setup kiezen'],
+  ['https://matchcheck.nl/', 'Alle vergelijkers'],
 ];
 
 test('BM-footer toont alle eigen match-sites, zonder deze site', () => {
   const sites = networkFor('boekhoudmatch.nl');
   assert.deepEqual(sites.map((s) => [s.url, s.wat]), VERWACHT);
-  for (const s of sites) {
+  for (const s of sites.filter((x) => x.naam !== 'Matchcheck')) {
     assert.match(s.logo, /<b>Match<\/b>/);
     assert.ok(s.wat.split(/\s+/).length >= 2 && s.wat.split(/\s+/).length <= 3, s.wat);
   }

@@ -11,4 +11,9 @@ export const NETWORK = [
   { naam: 'SimracingMatch', logo: 'Simracing<b>Match</b>.com', url: 'https://simracingmatch.com/', wat: 'Simrace-setup kiezen' },
 ];
 
-export const networkFor = (self) => NETWORK.filter((s) => !s.url.includes(self));
+// Audit 6-12-2026: alleen verwante zustersites (energie onderling, ondernemen onderling) plus één link naar Matchcheck,
+// zodat de footer geen sitebreed linknetwerk vormt. Een site zonder verwante zus toont alleen de Matchcheck-link.
+export const GROEPEN = [['verduurzaammatch.nl', 'warmtepompenmatch.nl', 'thuisaccumatch.nl'], ['boekhoudmatch.nl', 'shopmatch.nl', 'kassamatch.nl', 'toolmatch.nl'], ['simracingmatch.com']];
+export const MATCHCHECK = { naam: 'Matchcheck', logo: 'Onderdeel van <b>Matchcheck</b>', url: 'https://matchcheck.nl/', wat: 'Alle vergelijkers' };
+const groepVan = (self) => GROEPEN.find((g) => g.some((d) => d.includes(self) || self.includes(d))) || [];
+export const networkFor = (self) => [...NETWORK.filter((s) => !s.url.includes(self) && groepVan(self).some((d) => s.url.includes(d))), MATCHCHECK];
