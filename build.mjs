@@ -1,3 +1,4 @@
+import { subidsPerPagina } from './src/subid-per-pagina.mjs';
 import { nuchterDatum } from './src/nuchter-datums.mjs';
 import { vulAuteur } from './src/auteurs.mjs';
 import { mkdirSync, writeFileSync, readFileSync, cpSync, rmSync, readdirSync, existsSync } from 'node:fs';
@@ -35,7 +36,7 @@ const pages = [home, kiezen, vergelijken, ...aanbiederPages, ...(gidsen.length ?
 
 for (const p of pages) {
   const file = p.path.endsWith('.html') ? join(OUT, p.path) : join(OUT, p.path, 'index.html');
-  write(file, partnerNoten(layout(p)));
+  write(file, subidsPerPagina(partnerNoten(layout(p)), p.path)); // subID per pagina (7-12)
 }
 
 // assets
