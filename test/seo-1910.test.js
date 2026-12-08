@@ -65,8 +65,8 @@ test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankg
   assert.match(mb.description, /Compact kost € 4,00 per maand, of € 3,00 bij jaarbetaling; btw niet vermeld/);
   assert.doesNotMatch(mb.description, /excl\. btw|incl\. btw/);
   assert.match(mb.description, /Gecontroleerd op 10 oktober 2026/);
-  assert.equal(mb.updated, '2026-11-17');
-  assert.equal(mb.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-11-17');
+  assert.equal(mb.updated, '2026-12-08'); // 8-12 link naar vs-gids Moneybird vs Jortt
+  assert.equal(mb.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-12-08');
   assert.match(mb.body, /href="\/bankkoppeling-boekhoudprogramma\/">bankkoppeling in je boekhoudprogramma<\/a>/);
   assert.equal(mb.stamp.checked, '2026-10-10');
   assert.match(mb.body, /<h2>Is Moneybird nog gratis\?<\/h2>[\s\S]*<h2>In het kort<\/h2>/);
@@ -193,10 +193,10 @@ test('SEO-herstel: /gidsen/ lastmod, zichtbare datum en dateModified blijven de 
   const gidsen = gidsPages();
   const hub = gidsHub(gidsen);
   const nieuwsteKind = gidsen.map((p) => p.updated).filter(Boolean).sort().at(-1);
-  assert.equal(nieuwsteKind, '2026-12-06'); // 6-12: CTA + FAQ in vier geldgidsen (hub blijft 2-12). Eerder 3-12: 3-12: Tellow Compleet op aanvraag in 4 gidsen (hub blijft 2-12). Eerder: gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
-  assert.equal(hub.updated, '2026-12-02');
-  assert.equal(hub.stamp.updated, '2026-12-02');
-  assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-12-02');
+  assert.equal(nieuwsteKind, '2026-12-08'); // 8-12: nieuwe gids moneybird-vs-jortt (hub eigen lift, nieuwe gids in de lijst). Eerder 6-12: 6-12: CTA + FAQ in vier geldgidsen (hub blijft 2-12). Eerder 3-12: 3-12: Tellow Compleet op aanvraag in 4 gidsen (hub blijft 2-12). Eerder: gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
+  assert.equal(hub.updated, '2026-12-08');
+  assert.equal(hub.stamp.updated, '2026-12-08');
+  assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-12-08');
 });
 
 test('Geen layoutverschuiving: cookiemelding fixed zonder body-padding; skiplink 48px; match-intro max. 1 regel', () => {
