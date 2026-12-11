@@ -100,6 +100,15 @@ export const REDACTIE = {
     wel: ['Je wilt alleen betalen voor de modules die je gebruikt.', 'Je wilt onbeperkt boeken zonder volumegrens.'],
     niet: ['Je wilt hulp bij je IB-aangifte: niet vermeld.', 'Je wilt weten welke rechtsvormen worden ondersteund: niet vermeld.'],
   },
+  netto: {
+    slug: 'netto', kort: 'Netto', logo: 'netto', proef: 30,
+    bijgewerkt: '2026-12-11',
+    sterk: 'Starter (€ 14,95) heeft onbeperkt facturen, een automatische bankkoppeling en de volledige btw-aangifte; je prijs staat 2 jaar vast.',
+    zwak: 'Gratis heeft geen bankkoppeling en maximaal 5 facturen per maand; welke rechtsvormen passen, staat niet op de prijspagina.',
+    knelt: 'Starter: max. 150 automatisch geboekte betalingen per maand, 1 bankrekening',
+    wel: ['Je bent zzp’er en wilt dat je boekhouding zich grotendeels vanzelf doet (bank, bonnen, btw-vakken).', 'Je stuurt bonnen het liefst via WhatsApp of e-mail in.', 'Je wilt het hele jaar weten hoeveel inkomstenbelasting je straks betaalt.'],
+    niet: ['Je hebt meer dan 150 bankbetalingen per maand en een klein budget: dan wordt het Pro (€ 29,95).', 'Je wilt je btw-aangifte rechtstreeks vanuit het pakket indienen: op de site staat dat jij controleert en indient.'],
+  },
 };
 
 // Link naar de pagina van een aanbieder. VENDOR_PAGES=false: anker in de vergelijking (tot de aanbiederpagina's live zijn).

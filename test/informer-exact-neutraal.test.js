@@ -102,7 +102,9 @@ test('betaalde merken blijven partnerlink; standaarduitslag kiezen heeft bronlin
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
   assert.match(mb.body, /rel="nofollow sponsored noopener"/);
 
-  assert.match(kiezen.body, /<a href="https:\/\/www\.informer\.nl" rel="noopener">Bron: Informer<\/a>/);
+  // 11-12-2026: Netto (nieuw, partner) neemt in de standaarduitslag de plek van Informer over; Informer blijft elders een bronlink.
+  assert.match(kiezen.body, /Bekijk Netto/);
+  assert.match(bronLinkHtml('informer'), /<a href="https:\/\/www\.informer\.nl" rel="noopener">Bron: Informer<\/a>/);
   assert.doesNotMatch(kiezen.body, /Bekijk Informer|proberen bij Informer/);
   assert.doesNotMatch(kiezen.body, /Bron: Exact|Bekijk Exact|proberen bij Exact/);
   assert.match(kiezen.body, /<a href="https:\/\/www\.moneymonk\.nl" rel="noopener">Bron: MoneyMonk<\/a>/);

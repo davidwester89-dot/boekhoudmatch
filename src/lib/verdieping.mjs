@@ -5,7 +5,7 @@ export const VERDIEPING = {
   moneybird: {
     // Interne link naar de bankkoppelingsgids in 'Goed om te weten' (alinea over bank koppelen). Bodywijziging, L7-datum = pushdatum 2026-11-17.
     // 8-12: link naar /moneybird-vs-jortt/ onderaan (nieuwe vs-gids) = bodywijziging, L7-lift.
-    bijgewerkt: '2026-12-08',
+    bijgewerkt: '2026-12-11', // 11-12: link naar /netto-vs-moneybird/ (L7). Eerder 8-12.
     nootLink: 'Hoe je de automatische bankkoppeling in Moneybird instelt en wat die per pakket kost, lees je in <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling in je boekhoudprogramma</a>.',
   },
   jortt: {

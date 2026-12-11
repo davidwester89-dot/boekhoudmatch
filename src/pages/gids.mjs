@@ -12,6 +12,7 @@ import { situaties } from '../lib/situaties.mjs';
 import { e2, pp, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, N_AANB, N_PAK, ALFA, byId, btwNoot } from '../lib/weergave.mjs';
 import { VOORBEELDEN, matchUrl } from './static.mjs';
 import { POST_IMG, postImg } from './blog.mjs';
+import { uitgaand, ctaTekst, NOOT_HTML } from '../lib/partnerlinks.js';
 
 const plan = (ref) => { const [v, p] = ref.split('/'); const a = byId[v]; const pl = a && a.plannen.find((x) => x.id === p); if (!pl) throw new Error(`Onbekend pakket ${ref}`); return { a, p: pl }; };
 const prijsTxt = (ref) => pp(plan(ref).p);
@@ -77,6 +78,14 @@ const gidsFig = (name, alt) => `<figure class="post-img"><img src="${postImg(nam
 const metFoto = (html, meta) => (meta.image ? html.replace('</p>', `</p>\n${gidsFig(meta.image, meta.image_alt || '')}`) : html);
 const cta = (q) => `<div class="actions"><a class="btn" href="/boekhoudprogramma-kiezen/${q ? `?${q}` : ''}"${q ? ' rel="nofollow"' : ''}>Doe de match</a><a class="btn ghost" href="/boekhoudprogramma-vergelijken/">Vergelijk alle ${N_PAK} pakketten</a></div>`;
 
+// Partnerknop naar de productpagina van een aanbieder ({{blok:knop netto}}). Alleen bij een goedgekeurde partnerlink; anders niets (geen onbetaalde CTA).
+function knop(id) {
+  const a = byId[id], r = REDACTIE[id], u = uitgaand(a);
+  if (!u.partner) return '';
+  const c = ctaTekst(r.kort, { proef: r.proef, prijs: Math.min(...a.plannen.map((p) => p.prijs)), id });
+  return `<div class="card vendor-out"><a class="btn" href="${esc(u.href)}" target="_blank" rel="${u.rel}" data-vendor="${esc(a.naam)}" data-pos="gids_knop" data-cta="${c.gratis ? 'trial' : 'visit'}">${esc(c.tekst)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a></div>${NOOT_HTML}`;
+}
+
 function blok(line) {
   const [naam, ...args] = line.trim().split(/\s+/);
   if (naam === 'tabel') return tabel(args[0], { perAanbieder: args.includes('per-aanbieder') });
@@ -84,6 +93,7 @@ function blok(line) {
   if (naam === 'voorbeelden') return voorbeelden(args.length ? args : null);
   if (naam === 'vs') return vs(args[0], args[1]);
   if (naam === 'cta') return cta(args[0]);
+  if (naam === 'knop') return knop(args[0]);
   throw new Error('Onbekend blok ' + naam);
 }
 

@@ -2,7 +2,9 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { PAKKETTEN as NU } from '../src/lib/pakketten.js';
+import { PAKKETTEN as ALLE } from '../src/lib/pakketten.js';
+// Netto (11-12-2026) is een nieuwe aanbieder; deze vastgelegde regressie geldt voor de bestaande tien. Netto heeft eigen tests (test/netto.test.js).
+const NU = ALLE.filter((a) => a.id !== 'netto');
 import { PAKKETTEN as OUD } from './fixtures/pakketten-9ede387.js';
 import { match, VRAGEN } from '../src/lib/match.js';
 

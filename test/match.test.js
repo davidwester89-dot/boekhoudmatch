@@ -14,7 +14,7 @@ test('data: elke aanbieder heeft bron-URL van eigen domein, plannen met prijs, e
     for (const b of a.bronnen) assert.ok(new URL(b.url).hostname.endsWith(host), `${a.id} bron ${b.url} niet van eigen site`);
     for (const p of a.plannen) assert.ok(typeof p.prijs === 'number' && p.prijs >= 0, `${a.id}/${p.id}`);
   }
-  assert.equal(PAKKETTEN.length, 10);
+  assert.equal(PAKKETTEN.length, 11); // 11-12-2026: Netto erbij
 });
 
 test('affiliate-status beïnvloedt de rangorde niet', () => {
