@@ -193,10 +193,10 @@ test('SEO-herstel: /gidsen/ lastmod, zichtbare datum en dateModified blijven de 
   const gidsen = gidsPages();
   const hub = gidsHub(gidsen);
   const nieuwsteKind = gidsen.map((p) => p.updated).filter(Boolean).sort().at(-1);
-  assert.equal(nieuwsteKind, '2026-12-08'); // 8-12: nieuwe gids moneybird-vs-jortt (hub eigen lift, nieuwe gids in de lijst). Eerder 6-12: 6-12: CTA + FAQ in vier geldgidsen (hub blijft 2-12). Eerder 3-12: 3-12: Tellow Compleet op aanvraag in 4 gidsen (hub blijft 2-12). Eerder: gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
-  assert.equal(hub.updated, '2026-12-08');
-  assert.equal(hub.stamp.updated, '2026-12-08');
-  assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-12-08');
+  assert.equal(nieuwsteKind, '2026-12-11'); // 11-12: nieuwe gids e-boekhouden-vs-jortt. Eerder: 8-12: nieuwe gids moneybird-vs-jortt (hub eigen lift, nieuwe gids in de lijst). Eerder 6-12: 6-12: CTA + FAQ in vier geldgidsen (hub blijft 2-12). Eerder 3-12: 3-12: Tellow Compleet op aanvraag in 4 gidsen (hub blijft 2-12). Eerder: gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
+  assert.equal(hub.updated, '2026-12-11');
+  assert.equal(hub.stamp.updated, '2026-12-11');
+  assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-12-11');
 });
 
 test('Geen layoutverschuiving: cookiemelding fixed zonder body-padding; skiplink 48px; match-intro max. 1 regel', () => {

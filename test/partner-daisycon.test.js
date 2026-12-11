@@ -83,7 +83,7 @@ test('kiezen 2026-11-24 (Informer-bronlink in standaarduitslag); vergelijken 202
   assert.equal(kiezen.updated, '2026-12-02'); // partners eerst (2-12)
   assert.equal(kiezen.stamp.updated, '2026-12-02');
   assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebApplication').dateModified, '2026-12-02');
-  assert.equal(vergelijken.updated, '2026-12-08'); // 8-12 link naar vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag 3-12
+  assert.equal(vergelijken.updated, '2026-12-11'); // 11-12 vs-gids e-Boekhouden vs Jortt. Eerder: 8-12 link naar vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag 3-12
   const kSrc = readFileSync('src/pages/kiezen.mjs', 'utf8');
   const vSrc = readFileSync('src/pages/vergelijken.mjs', 'utf8');
   assert.match(kSrc, /affiliatenetwerk Daisycon of Awin/);

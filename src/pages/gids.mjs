@@ -136,7 +136,8 @@ export function gidsHub(gidsen) {
   // Hubdatum is de eigen laatste bodywijziging, niet de nieuwste kind-updated (Jortt v2: niet optillen met 12-11-gidsen).
   // 2-12: nieuwe gids /boekhoudprogramma-vereniging/ in de lijst = eigen bodywijziging.
   // 8-12: nieuwe gids /moneybird-vs-jortt/ in de lijst = eigen bodywijziging.
-  const GIDSEN_HUB_UPDATED = '2026-12-08';
+  // 11-12: nieuwe gids /e-boekhouden-vs-jortt/ in de lijst.
+  const GIDSEN_HUB_UPDATED = '2026-12-11';
   const laatste = GIDSEN_HUB_UPDATED;
   return {
     path: '/gidsen/', title: 'Gidsen over boekhoudprogramma\'s voor zzp | BoekhoudMatch', description: `Gidsen bij het kiezen van een boekhoudprogramma: per rechtsvorm, gratis, starters, btw, bank, KOR en uren. Prijzen gecontroleerd op ${fmtDate(CHECKED)}.`, crumb: 'Gidsen', og: 'vergelijken', updated: laatste, stamp: { updated: laatste },

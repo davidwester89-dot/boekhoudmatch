@@ -12,7 +12,7 @@ export const VERDIEPING = {
     // Deep-dive /jortt/ (zoekvraag 'jortt kosten'). Alles uit jortt.nl/prijs/, de abonnementen-FAQ, de prijswijziging-FAQ en jortt.nl/boekhouder/, gecontroleerd 29-10-2026, prijzen herberekend 10-11-2026. Welkomstactie/loonstroken-gratis/HR-bèta weggelaten: geen kalender-einddatum op de bron (L4, SC B3).
     // {{p:pakket}} = maandprijs, {{pj:pakket}} = prijs p/m bij jaarbetaling, {{pjj:pakket}} = 12 × prijs bij jaarbetaling, {{pmj:pakket}} = 12 × maandprijs (onze rekensom). Alles uit pakketten.js.
     // 8-12: link naar /moneybird-vs-jortt/ onderaan (nieuwe vs-gids) = bodywijziging, L7-lift.
-    bijgewerkt: '2026-12-08',
+    bijgewerkt: '2026-12-11', // 11-12: link naar /e-boekhouden-vs-jortt/
     // Title ongewijzigd (SEO 29-10). Meta: exacte L4-vervangtekst SC B3 punt 5 (geen 30-dagen-actie). Bedragen via placeholders uit pakketten.js.
     title: 'Jortt kosten 2026: prijs per maand en jaar | BoekhoudMatch',
     description: 'Jortt ZZP kost {{p:zzp}} per maand of {{pj:zzp}} bij jaarbetaling (excl. btw). Bekijk pakketten, limieten, extra kosten en voorwaarden.',
