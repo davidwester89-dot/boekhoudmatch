@@ -12,7 +12,7 @@ const T = {
  "demo": {
   "doel": "/gratis-ai-tool-proberen/",
   "kop": "Offertes en klantmails sneller met AI",
-  "tekst": "Een AI-tool op maat zet je offertes, betalingsherinneringen en antwoorden op klantmails klaar, met jouw prijzen en in jouw toon. Jij controleert en verstuurt. Vaste prijs vanaf €950, en je probeert eerst gratis een demo.",
+  "tekst": "Een AI-tool op maat zet je offertes, betalingsherinneringen en antwoorden op klantmails klaar, met jouw prijzen en in jouw toon. Jij controleert en verstuurt. Vaste prijs vanaf €895, en je probeert eerst gratis een demo.",
   "knop": "Probeer gratis een demo bij AI Tool Match"
  }
 };
