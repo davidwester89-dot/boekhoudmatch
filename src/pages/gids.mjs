@@ -9,7 +9,7 @@ import { PAKKETTEN, CHECKED } from '../lib/pakketten.js';
 import { REDACTIE, vendorHref } from '../lib/aanbieders.js';
 import { match } from '../lib/match.js';
 import { situaties } from '../lib/situaties.mjs';
-import { e2, pp, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, N_AANB, N_PAK, ALFA, byId, btwNoot } from '../lib/weergave.mjs';
+import { e2, pp, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, N_AANB, N_PAK, VOLGORDE, isPartner, PTAG, byId, btwNoot } from '../lib/weergave.mjs';
 import { VOORBEELDEN, matchUrl } from './static.mjs';
 import { POST_IMG, postImg } from './blog.mjs';
 
@@ -29,10 +29,12 @@ const FILTERS = {
 };
 function tabel(filter, { perAanbieder = false } = {}) {
   const f = FILTERS[filter]; if (!f) throw new Error('Onbekend filter ' + filter);
-  let l = ALFA.flatMap((a) => a.plannen.filter((p) => f(a, p)).map((p) => ({ a, p })));
-  if (perAanbieder) { const seen = new Set(); l = l.sort((x, y) => x.p.prijs - y.p.prijs).filter(({ a }) => !seen.has(a.id) && seen.add(a.id)).sort((x, y) => x.a.naam.localeCompare(y.a.naam, 'nl')); }
+  // Overzicht: partners eerst met tag Partner + vinkje, daarna alfabet (VOLGORDE, Dave 2-12; nachtrun 12-12). Filter en prijzen blijven gelijk.
+  const rang = new Map(VOLGORDE.map((a, i) => [a.id, i]));
+  let l = VOLGORDE.flatMap((a) => a.plannen.filter((p) => f(a, p)).map((p) => ({ a, p })));
+  if (perAanbieder) { const seen = new Set(); l = l.sort((x, y) => x.p.prijs - y.p.prijs).filter(({ a }) => !seen.has(a.id) && seen.add(a.id)).sort((x, y) => rang.get(x.a.id) - rang.get(y.a.id)); }
   return `<div class="table-wrap" tabindex="0" role="region" aria-label="Pakketten"><table class="data"><thead><tr><th>Aanbieder</th><th>Pakket</th><th>Prijs p/m</th><th>Limieten</th><th>Btw-aangifte</th><th>Bankkoppeling</th><th>Uren</th><th>Rechtsvorm</th></tr></thead><tbody>
-${l.map(({ a, p }) => `<tr><th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a></th><td>${esc(p.naam)}</td><td class="n">${pp(p)}${p.opAanvraag || a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td><td>${limieten(p)}</td><td>${BTW_L[String(p.btwAangifte)]}</td><td>${bankL(p, a)}</td><td>${yn(p.uren)}</td><td>${rvL(p, a)}</td></tr>`).join('')}
+${l.map(({ a, p }) => `<tr><th scope="row"><a href="${vendorHref(a.id)}">${esc(a.naam)}</a>${isPartner(a) ? ' ' + PTAG : ''}</th><td>${esc(p.naam)}</td><td class="n">${pp(p)}${p.opAanvraag || a.btwPrijzen === 'excl' ? '' : '<sup>*</sup>'}</td><td>${limieten(p)}</td><td>${BTW_L[String(p.btwAangifte)]}</td><td>${bankL(p, a)}</td><td>${yn(p.uren)}</td><td>${rvL(p, a)}</td></tr>`).join('')}
 </tbody></table></div><p>Maandprijzen bij maandbetaling, exclusief btw. <sup>*</sup> Btw niet vermeld door de aanbieder.</p>`;
 }
 function sitBlokken(ids) {
