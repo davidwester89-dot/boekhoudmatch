@@ -29,10 +29,10 @@ export const MERKEN = {
   razer: ['Razer'], apex: ['Apex Sim Racing', 'Apex'], google: ['Google'], calcom: ['Cal.com'],
   simplybook: ['SimplyBook.me', 'SimplyBook'], metricool: ['Metricool'], make: ['Make'], gemini: ['Gemini'],
   leadinfo: ['Leadinfo'], nordvpn: ['NordVPN'], discord: ['Discord'], tradingpaints: ['Trading Paints'],
-  driffle: ['Driffle'], amazon: ['Amazon'], teufel: ['Teufel'], snelstart: ['SnelStart'], aitoolmatch: ['AI Tool Match'],
+  driffle: ['Driffle'], amazon: ['Amazon'], teufel: ['Teufel'], snelstart: ['SnelStart'], aitoolmatch: ['AI Tool Match'], netto: ['Netto'],
 };
 // Losse woorden die ook gewone (Engelse) woorden zijn: alleen als merk na deze werkwoorden/voorzetsels.
-const ALLEEN_NA = { make: /(?:Bekijk|Naar|van|bij|met|Probeer|Visit|View|on) $/ };
+const ALLEEN_NA = { make: /(?:Bekijk|Naar|van|bij|met|Probeer|Visit|View|on) $/, netto: /(?:Bekijk|Naar|naar|van|bij|met|Probeer|Start) $/ }; // Netto (boekhoudapp) niet verwarren met netto-inkomen
 
 // Eenkleurige (zwarte) logo's: getekend in de tekstkleur van de knop, zodat ze op donkere en lichte knoppen leesbaar blijven.
 export const MONO = new Set(['aitoolmatch', 'groenpand', 'fanatec', 'moza', 'simucube', 'tellow', 'thrustmaster', 'untill', 'wix', 'panasonic', 'ccv', 'nefitbosch', 'mypos']);

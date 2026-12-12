@@ -181,4 +181,22 @@ export const PAKKETTEN = [
       { id: 'ultra', naam: 'Ultra', prijs: 37.50, transacties: Infinity, btwAangifte: 'direct', bank: 'auto', offertes: true, uren: true, ib: 'rapportage' },
     ],
   },
+  {
+    id: 'netto', naam: 'Netto', site: 'https://nettoapp.nl/nl', gecontroleerd: '2026-12-11',
+    bronnen: [
+      { url: 'https://nettoapp.nl/nl/pricing', titel: 'Netto – Prijzen' },
+      { url: 'https://nettoapp.nl/nl/features/btw-aangifte', titel: 'Netto – Btw-aangifte' },
+      { url: 'https://nettoapp.nl/nl/features/inkomstenbelasting', titel: 'Netto – Inkomstenbelasting' },
+    ],
+    btwPrijzen: 'excl', rechtsvormen: null, eigenRekening: false, partner: 'eigen affiliateprogramma',
+    actie: null,
+    noot: 'Starter: 1 bankrekening met 150 automatisch geboekte betalingen en 100 automatisch ingelezen bonnen per maand; Pro: 3 bankrekeningen en onbeperkt. Bonnen insturen via WhatsApp of e-mail. Netto vult je btw-aangifte per vak terwijl je werkt; jij controleert en dient in. Inkomstenbelasting en Zvw worden het hele jaar geschat. Je normale prijs staat de eerste 2 jaar vast; jaarbetaling scheelt minimaal 16%. Boekhouder krijgt gratis toegang (Starter en Pro).',
+    webshopkoppelingen: { gecontroleerd: '2026-12-11', shopify: 'niet gevonden', woocommerce: 'niet gevonden', lightspeed: 'niet gevonden', bol: 'niet gevonden', mollie: 'ja', noot: 'Mollie: eigen account koppelen voor betaallinks op facturen; een betaalde factuur wordt vanzelf gekoppeld.',
+      bronnen: [{ url: 'https://nettoapp.nl/nl/integrations', titel: 'Netto – Koppelingen' }, { url: 'https://nettoapp.nl/nl/integrations/mollie', titel: 'Netto – Mollie' }] },
+    plannen: [
+      { id: 'gratis', naam: 'Gratis', prijs: 0, facturen: 5, btwAangifte: 'overzicht', bank: 'import', offertes: true, uren: true, ib: false, noot: '5 facturen per maand; btw-aangifte alleen als voorproefje.' },
+      { id: 'starter', naam: 'Starter', prijs: 14.95, prijsJaar: 12.46 /* jaar = 10 maanden: bespaar € 29,90 */, facturen: INF, transacties: 150, btwAangifte: 'ja', bank: 'auto', offertes: true, uren: true, ib: 'rapportage' },
+      { id: 'pro', naam: 'Pro', prijs: 29.95, prijsJaar: 24.96 /* bespaar € 59,90 per jaar */, facturen: INF, transacties: INF, btwAangifte: 'ja', bank: 'auto', offertes: true, uren: true, ib: 'rapportage', noot: '3 bankrekeningen, 3 gebruikers, facturen in eigen huisstijl, eigen rekeningschema en memoriaal.' },
+    ],
+  },
 ];
