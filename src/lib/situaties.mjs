@@ -14,7 +14,7 @@ const geenGrens = (p) => [p.facturen, p.uitgaven, p.transacties, p.boekingenMaan
 const noemt = (a, p, rv) => (p.rechtsvormen ?? a.rechtsvormen ?? []).includes(rv);
 
 export const SITUATIES = [
-  { id: 'instap', titel: 'Beste instap', regel: 'Goedkoopste pakket om zelf te boekhouden, met btw-aangifte, voor 5 facturen en 5 uitgaven per maand.',
+  { id: 'instap', titel: 'Beste instap', regel: 'Goedkoopste pakket om zelf te boekhouden, met btw-aangifte, bij 5 facturen en 5 uitgaven per maand.',
     filter: ({ p }) => zelf(p) && btwOk(p) && ruim(p, 5) },
   { id: 'uren', titel: 'Beste voor uren', regel: 'Goedkoopste pakket met urenregistratie, btw-aangifte en bankkoppeling, voor 10 facturen en 10 uitgaven per maand.',
     filter: ({ p }) => zelf(p) && p.uren === true && btwOk(p) && bankOk(p) && ruim(p, 10) },

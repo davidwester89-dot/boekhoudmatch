@@ -91,9 +91,10 @@ export const home = {
   ogTitle: 'BoekhoudMatch: welk boekhoudprogramma past bij jouw zzp-bedrijf?',
   description: `Welk boekhoudprogramma past bij jouw zzp-bedrijf? 8 vragen, ${N_PAK} pakketten van ${N_AANB} aanbieders, met prijs, limiet en bron. Gratis, zonder account.`,
   og: 'home',
-  updated: '2026-12-03',
-  stamp: { updated: '2026-12-03' },
-  schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Boekhoudprogramma zzp: welk pakket past?', url: SITE.domain + '/', dateModified: '2026-12-03', inLanguage: 'nl-NL' }],
+  // 14-12 taalronde: situatieregel 'Beste instap' verduidelijkt (bodywijziging).
+  updated: '2026-12-14',
+  stamp: { updated: '2026-12-14' },
+  schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Boekhoudprogramma zzp: welk pakket past?', url: SITE.domain + '/', dateModified: '2026-12-14', inLanguage: 'nl-NL' }],
   body: `
 <section class="hero sec">
 <div class="hero-txt">
