@@ -12,7 +12,7 @@ export const VERDIEPING = {
     // Deep-dive /jortt/ (zoekvraag 'jortt kosten'). Alles uit jortt.nl/prijs/, de abonnementen-FAQ, de prijswijziging-FAQ en jortt.nl/boekhouder/, gecontroleerd 29-10-2026, prijzen herberekend 10-11-2026. Welkomstactie/loonstroken-gratis/HR-bèta weggelaten: geen kalender-einddatum op de bron (L4, SC B3).
     // {{p:pakket}} = maandprijs, {{pj:pakket}} = prijs p/m bij jaarbetaling, {{pjj:pakket}} = 12 × prijs bij jaarbetaling, {{pmj:pakket}} = 12 × maandprijs (onze rekensom). Alles uit pakketten.js.
     // 8-12: link naar /moneybird-vs-jortt/ onderaan (nieuwe vs-gids) = bodywijziging, L7-lift.
-    bijgewerkt: '2026-12-11', // 11-12: link naar /e-boekhouden-vs-jortt/
+    bijgewerkt: '2026-12-14', // 14-12: taalronde (tabelcel ZZP-richtlijn). Eerder 11-12: link naar /e-boekhouden-vs-jortt/
     // Title ongewijzigd (SEO 29-10). Meta: exacte L4-vervangtekst SC B3 punt 5 (geen 30-dagen-actie). Bedragen via placeholders uit pakketten.js.
     title: 'Jortt kosten 2026: prijs per maand en jaar | BoekhoudMatch',
     description: 'Jortt ZZP kost {{p:zzp}} per maand of {{pj:zzp}} bij jaarbetaling (excl. btw). Bekijk pakketten, limieten, extra kosten en voorwaarden.',
@@ -36,7 +36,7 @@ export const VERDIEPING = {
       ['Wat zit er in elk Jortt-pakket?', `<div class="table-wrap" tabindex="0" role="region" aria-label="Functies per Jortt-pakket"><table class="data"><thead><tr><th></th><th>Starter</th><th>ZZP</th><th>MKB</th><th>Plus</th></tr></thead><tbody>
 <tr><th scope="row">Facturen, offertes en uren</th><td>Ja</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
 <tr><th scope="row">E-facturen via Peppol versturen en ontvangen</th><td>Ja</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-<tr><th scope="row">Boekhouding</th><td>Nee</td><td>Ja, bedoeld voor maximaal 250 boekingen per maand</td><td>Ja, onbeperkt boekingen</td><td>Ja, onbeperkt boekingen</td></tr>
+<tr><th scope="row">Boekhouding</th><td>Nee</td><td>Ja, bedoeld voor wie tot 250 boekingen per maand heeft</td><td>Ja, onbeperkt boekingen</td><td>Ja, onbeperkt boekingen</td></tr>
 <tr><th scope="row">Rechtsvorm</th><td>Niet vermeld</td><td>Alleen eenmanszaak</td><td>Alle</td><td>Alle</td></tr>
 <tr><th scope="row">Bankkoppeling</th><td>Nee</td><td>1 bank (meerdere rekeningen van die bank)</td><td>Onbeperkt banken en rekeningen</td><td>Onbeperkt banken en rekeningen</td></tr>
 <tr><th scope="row">Btw-aangifte</th><td>Nee</td><td colspan="3">Nagelopen op 21 punten en elektronisch ingediend bij de Belastingdienst</td></tr>

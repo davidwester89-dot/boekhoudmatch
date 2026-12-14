@@ -12,7 +12,7 @@ related:
 - Moneybird vs Jortt | /moneybird-vs-jortt/
 - Moneybird vs e-Boekhouden | /moneybird-vs-e-boekhouden/
 ---
-e-Boekhouden.nl ZZP is met {{p:eboekhouden/zzp}} de goedkoopste van de twee, maar heeft een grens van 240 boekingen per jaar. Jortt ZZP kost {{p:jortt/zzp}} en is bedoeld voor maximaal 250 boekingen per maand, met een gecontroleerde aangifte inkomstenbelasting. Heb je weinig boekingen, dan is e-Boekhouden voordeliger. Groei je of wil je hulp bij je IB-aangifte, dan past Jortt beter.
+e-Boekhouden.nl ZZP is met {{p:eboekhouden/zzp}} de goedkoopste van de twee, maar heeft een grens van 240 boekingen per jaar. Jortt ZZP kost {{p:jortt/zzp}} en is bedoeld voor wie tot 250 boekingen per maand heeft, met een gecontroleerde aangifte inkomstenbelasting. Heb je weinig boekingen, dan is e-Boekhouden voordeliger. Groei je of wil je hulp bij je IB-aangifte, dan past Jortt beter.
 
 {{blok:cta}}
 

@@ -47,7 +47,7 @@ Dit is per aanbieder het goedkoopste pakket. Alle pakketten staan in de [vergeli
 Dit bepaalt welk pakket je nodig hebt. Met twee facturen en een handvol bonnen per maand red je het met een klein pakket. Stuur je twintig facturen en heb je vijftig bonnen, dan vallen de goedkoopste pakketten af. Bijvoorbeeld:
 
 - e-Boekhouden ZZP ({{p:eboekhouden/zzp}}): maximaal 240 boekingen per jaar, en elke verkoop, inkoop en banktransactie telt mee.
-- Jortt ZZP ({{p:jortt/zzp}}): bedoeld voor maximaal 250 boekingen per maand (richtlijn), alleen voor een eenmanszaak.
+- Jortt ZZP ({{p:jortt/zzp}}): bedoeld voor wie tot 250 boekingen per maand heeft (richtlijn), alleen voor een eenmanszaak.
 - MoneyMonk Basis ({{p:moneymonk/basis}}): 20 banktransacties per maand en een omzet tot € 20.000 per jaar.
 
 ### Wil je je btw-aangifte direct indienen?

@@ -29,7 +29,7 @@ Moneybird is goedkoper om mee te beginnen: Start kost {{p:moneybird/start}} tege
 De pakketten tellen op een andere manier.
 
 - **Moneybird** telt verwerkte banktransacties per maand: 5 bij Compact, 20 bij Start, 50 bij Groei en geen grens bij Compleet.
-- **Jortt ZZP** is bedoeld voor maximaal 250 boekingen per maand. Jortt noemt dat een richtlijn, geen harde grens. MKB en Plus hebben geen boekingsgrens.
+- **Jortt ZZP** is bedoeld voor wie tot 250 boekingen per maand heeft. Jortt noemt dat een richtlijn, geen harde grens. MKB en Plus hebben geen boekingsgrens.
 
 Heb je meer dan 20 banktransacties per maand, dan moet je bij Moneybird naar Groei ({{p:moneybird/groei}}). Jortt ZZP ({{p:jortt/zzp}}) is dan goedkoper.
 

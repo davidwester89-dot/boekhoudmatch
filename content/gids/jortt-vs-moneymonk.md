@@ -17,7 +17,7 @@ Jortt en MoneyMonk richten zich allebei op zzp'ers met een eenmanszaak, en alleb
 
 ## Prijs en limiet
 
-**Jortt** heeft een gratis Starter, maar dat is bewust geen boekhouding: je maakt er facturen en offertes mee en houdt uren bij. De boekhouding begint bij ZZP ({{p:jortt/zzp}}). Dat pakket is alleen voor een eenmanszaak, bedoeld voor maximaal 250 boekingen per maand (Jortt hanteert dit als richtlijn, niet als harde grens) en 1 bankkoppeling. MKB ({{p:jortt/mkb}}) en Plus ({{p:jortt/plus}}) hebben geen boekingsgrens en noemen ook vof en bv. Jortt heeft de prijzen per 9 september 2026 verhoogd. Bij jaarbetaling kost ZZP € 19,95 per maand, MKB € 27,95 en Plus € 37,95.
+**Jortt** heeft een gratis Starter, maar dat is bewust geen boekhouding: je maakt er facturen en offertes mee en houdt uren bij. De boekhouding begint bij ZZP ({{p:jortt/zzp}}). Dat pakket is alleen voor een eenmanszaak, bedoeld voor wie tot 250 boekingen per maand heeft (Jortt hanteert dit als richtlijn, niet als harde grens) en 1 bankkoppeling. MKB ({{p:jortt/mkb}}) en Plus ({{p:jortt/plus}}) hebben geen boekingsgrens en noemen ook vof en bv. Jortt heeft de prijzen per 9 september 2026 verhoogd. Bij jaarbetaling kost ZZP € 19,95 per maand, MKB € 27,95 en Plus € 37,95.
 
 **MoneyMonk** heeft drie pakketten met een grens op banktransacties per maand en omzet per jaar. Basis ({{p:moneymonk/basis}}) gaat tot 20 banktransacties per maand en een omzet tot € 20.000 per jaar. Pro ({{p:moneymonk/pro}}) tot 50 transacties en € 100.000 omzet. Ultra ({{p:moneymonk/ultra}}) heeft geen transactiegrens.
 
