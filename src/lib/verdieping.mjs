@@ -36,7 +36,7 @@ export const VERDIEPING = {
       ['Wat zit er in elk Jortt-pakket?', `<div class="table-wrap" tabindex="0" role="region" aria-label="Functies per Jortt-pakket"><table class="data"><thead><tr><th></th><th>Starter</th><th>ZZP</th><th>MKB</th><th>Plus</th></tr></thead><tbody>
 <tr><th scope="row">Facturen, offertes en uren</th><td>Ja</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
 <tr><th scope="row">E-facturen via Peppol versturen en ontvangen</th><td>Ja</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-<tr><th scope="row">Boekhouding</th><td>Nee</td><td>Ja, bedoeld voor tot 250 boekingen per maand</td><td>Ja, onbeperkt boekingen</td><td>Ja, onbeperkt boekingen</td></tr>
+<tr><th scope="row">Boekhouding</th><td>Nee</td><td>Ja, bedoeld voor maximaal 250 boekingen per maand</td><td>Ja, onbeperkt boekingen</td><td>Ja, onbeperkt boekingen</td></tr>
 <tr><th scope="row">Rechtsvorm</th><td>Niet vermeld</td><td>Alleen eenmanszaak</td><td>Alle</td><td>Alle</td></tr>
 <tr><th scope="row">Bankkoppeling</th><td>Nee</td><td>1 bank (meerdere rekeningen van die bank)</td><td>Onbeperkt banken en rekeningen</td><td>Onbeperkt banken en rekeningen</td></tr>
 <tr><th scope="row">Btw-aangifte</th><td>Nee</td><td colspan="3">Nagelopen op 21 punten en elektronisch ingediend bij de Belastingdienst</td></tr>

@@ -4,7 +4,7 @@ seo_title: e-Boekhouden vs Jortt 2026: prijs en limiet
 description: e-Boekhouden.nl of Jortt? Prijzen, boekingslimiet, bankkoppeling, btw- en IB-aangifte naast elkaar, met de uitkomst van de match in drie situaties.
 crumb: e-Boekhouden vs Jortt
 published: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-14
 vendors: eboekhouden, jortt
 related:
 - e-Boekhouden: prijzen en pakketten | /e-boekhouden/
@@ -12,7 +12,7 @@ related:
 - Moneybird vs Jortt | /moneybird-vs-jortt/
 - Moneybird vs e-Boekhouden | /moneybird-vs-e-boekhouden/
 ---
-e-Boekhouden.nl ZZP is met {{p:eboekhouden/zzp}} de goedkoopste van de twee, maar heeft een grens van 240 boekingen per jaar. Jortt ZZP kost {{p:jortt/zzp}} en is bedoeld voor tot 250 boekingen per maand, met een gecontroleerde aangifte inkomstenbelasting. Heb je weinig boekingen, dan is e-Boekhouden voordeliger. Groei je of wil je hulp bij je IB-aangifte, dan past Jortt beter.
+e-Boekhouden.nl ZZP is met {{p:eboekhouden/zzp}} de goedkoopste van de twee, maar heeft een grens van 240 boekingen per jaar. Jortt ZZP kost {{p:jortt/zzp}} en is bedoeld voor maximaal 250 boekingen per maand, met een gecontroleerde aangifte inkomstenbelasting. Heb je weinig boekingen, dan is e-Boekhouden voordeliger. Groei je of wil je hulp bij je IB-aangifte, dan past Jortt beter.
 
 {{blok:cta}}
 
@@ -28,7 +28,7 @@ e-Boekhouden.nl ZZP is met {{p:eboekhouden/zzp}} de goedkoopste van de twee, maa
 
 Beide ZZP-pakketten hebben een grens op boekingen, maar de schaal verschilt sterk.
 
-- **e-Boekhouden ZZP:** 240 boekingen per **jaar**. Elke mutatie telt: een verkoopfactuur, een inkoopfactuur en een banktransactie. Een factuur die via de bank wordt betaald, zijn al twee boekingen. Gemiddeld is dat 20 per maand.
+- **e-Boekhouden ZZP:** 240 boekingen per **jaar**. Elke mutatie telt: een verkoopfactuur, een inkoopfactuur en een banktransactie. Een factuur die via de bank wordt betaald, telt al als twee boekingen. Gemiddeld is dat 20 per maand.
 - **Jortt ZZP:** tot 250 boekingen per **maand**. Jortt noemt dat een richtlijn, geen harde grens.
 
 Zit je boven de grens van e-Boekhouden ZZP, dan wordt het Standaard + Factureren ({{p:eboekhouden/standaard-f}}), zonder grens. Jortt ZZP ({{p:jortt/zzp}}) is dan goedkoper, zolang je een eenmanszaak hebt.

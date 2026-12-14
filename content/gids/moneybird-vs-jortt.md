@@ -4,7 +4,7 @@ seo_title: Moneybird vs Jortt 2026: prijs en verschillen
 description: Moneybird of Jortt? Prijzen, limieten, bankkoppeling, btw- en IB-aangifte naast elkaar, met de uitkomst van de match in drie situaties.
 crumb: Moneybird vs Jortt
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-14
 vendors: moneybird, jortt
 related:
 - Moneybird: prijzen en pakketten | /moneybird/
@@ -29,7 +29,7 @@ Moneybird is goedkoper om mee te beginnen: Start kost {{p:moneybird/start}} tege
 De pakketten tellen op een andere manier.
 
 - **Moneybird** telt verwerkte banktransacties per maand: 5 bij Compact, 20 bij Start, 50 bij Groei en geen grens bij Compleet.
-- **Jortt ZZP** is bedoeld voor tot 250 boekingen per maand. Jortt noemt dat een richtlijn, geen harde grens. MKB en Plus hebben geen boekingsgrens.
+- **Jortt ZZP** is bedoeld voor maximaal 250 boekingen per maand. Jortt noemt dat een richtlijn, geen harde grens. MKB en Plus hebben geen boekingsgrens.
 
 Heb je meer dan 20 banktransacties per maand, dan moet je bij Moneybird naar Groei ({{p:moneybird/groei}}). Jortt ZZP ({{p:jortt/zzp}}) is dan goedkoper.
 
