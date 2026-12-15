@@ -10,10 +10,14 @@ export const MONEYBIRD_DAISYCON = 'https://bdt9.net/c/?si=19080&li=1819984&wi=43
 // Awin, publisher Matchchecker 3145721: e-Boekhouden.nl (mid 101519) goedgekeurd 5-11-2026.
 // Awin-trackinglink, homepage (officiële link; geen zelfgemaakte deeplink).
 export const EBOEKHOUDEN_AWIN = 'https://www.awin1.com/cread.php?awinmid=101519&awinaffid=3145721&ued=https%3A%2F%2Fwww.e-boekhouden.nl%2F';
+// Netto (eigen partnerprogramma, nettoapp.nl): goedgekeurd 14-12-2026 (mail Sam), affiliatelink https://nettoapp.nl/?ref=boekhoudmatch.
+// Deeplink naar de prijspagina (ref-parameter werkt op elke pagina; kliks per link zichtbaar in het partnerportaal).
+export const NETTO_PARTNER = 'https://nettoapp.nl/nl/pricing?ref=boekhoudmatch';
 export const PARTNERLINKS = {
   jortt: { url: JORTT_DAISYCON, netwerk: 'Daisycon' },
   moneybird: { url: MONEYBIRD_DAISYCON, netwerk: 'Daisycon' },
   eboekhouden: { url: EBOEKHOUDEN_AWIN, netwerk: 'Awin' },
+  netto: { url: NETTO_PARTNER, netwerk: 'Netto' },
 };
 
 // SnelStart (sinds Jortt v3), Informer en Exact (10-11-2026), plus Tellow, MoneyMonk, Rompslomp en Silvasoft (2-12-2026):
