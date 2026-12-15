@@ -4,8 +4,8 @@ seo_title: Gratis boekhoudprogramma zzp 2026 (en de grenzen)
 description: Welke boekhoudprogramma's zijn gratis, en wat zijn de grenzen? Gratis pakketten, starterskortingen en proefperiodes op een rij, met bron en datum.
 crumb: Gratis boekhoudprogramma
 published: 2026-10-10
-updated: 2026-12-06
-vendors: tellow, rompslomp, jortt, eboekhouden, moneymonk
+updated: 2026-12-11
+vendors: tellow, rompslomp, jortt, netto, eboekhouden, moneymonk
 related:
 - Boekhoudprogramma voor starters | /boekhoudprogramma-starters/
 - Rompslomp vs Tellow | /rompslomp-vs-tellow/
@@ -22,7 +22,7 @@ sources:
 
 ## 1. Pakketten die altijd gratis zijn
 
-Van de {{n:pakketten}} pakketten die we vergelijken, zijn er drie zonder maandprijs:
+Van de {{n:pakketten}} pakketten die we vergelijken, zijn er vier zonder maandprijs:
 
 {{blok:tabel gratis}}
 
@@ -30,6 +30,7 @@ Wat dat in de praktijk betekent:
 
 - **Tellow Gratis** heeft een boekhouding en een betaalrekening, maar een grens van 3 facturen, 20 uitgaven en 25 transacties per maand. Je btw-aangifte dien je bij Gratis zelf in bij de Belastingdienst; direct indienen kan vanaf Plus. Stuur je meer dan 3 facturen per maand, dan heb je Basis ({{p:tellow/basis}}) nodig.
 - **Rompslomp Starter** heeft geen maandprijs, maar per 1 november 2026 kost elke factuur € 1,50. Er is een grens van 5 uitgaven per maand en je krijgt alleen een btw-overzicht. Bij 6 facturen per maand betaal je dus € 9,00, meer dan Puur Factuur ({{p:rompslomp/puur}}).
+- **Netto Gratis** heeft 5 facturen per maand, offertes, uitgaven en bonnen, maar geen bankkoppeling. De btw-aangifte zie je alleen als voorproefje; de volledige aangifte zit in Starter ({{p:netto/starter}}), die je 30 dagen gratis kunt proberen. Lees [Netto vs Moneybird](/netto-vs-moneybird/).
 - **Jortt Starter** is bewust geen boekhouding: je kunt er facturen en offertes mee maken en uren bijhouden, maar geen btw-aangifte doen. Het is een factuurprogramma.
 
 Voor wie heel weinig facturen stuurt, kan een gratis pakket genoeg zijn. Voor een gewone zzp'er met elke maand een paar klanten is de grens snel bereikt.
@@ -49,7 +50,7 @@ Een starterskorting is geen reden om een pakket te kiezen dat niet past. Kijk ee
 Bijna elke aanbieder laat je eerst proberen. De aanbieders noemen deze proefperiodes:
 
 - [Moneybird](/moneybird/): 60 dagen (je gebruikt dan pakket Compleet). Daarna betaal je; een gratis pakket heeft Moneybird niet.
-- SnelStart, Informer, Exact, Silvasoft en MoneyMonk: 30 dagen.
+- SnelStart, Informer, Exact, Silvasoft, MoneyMonk en Netto: 30 dagen.
 - e-Boekhouden: 14 dagen.
 - Tellow: 14 dagen niet-goed-geld-teruggarantie op betaalde pakketten.
 - Rompslomp: een gratis Starter-pakket; een aparte proefperiode staat niet vermeld.
@@ -80,11 +81,11 @@ Heb je alleen af en toe een factuur nodig en houd je de rest zelf bij, dan kun j
 
 ### Welk boekhoudprogramma is helemaal gratis?
 
-Tellow Gratis en Rompslomp Starter hebben geen maandprijs. Tellow Gratis heeft een grens van 3 facturen, 20 uitgaven en 25 transacties per maand. Bij Rompslomp Starter kost elke factuur € 1,50. Jortt Starter is ook gratis, maar is een factuurprogramma zonder btw-aangifte.
+Tellow Gratis, Rompslomp Starter en Netto Gratis hebben geen maandprijs. Tellow Gratis heeft een grens van 3 facturen, 20 uitgaven en 25 transacties per maand. Bij Rompslomp Starter kost elke factuur € 1,50. Netto Gratis heeft 5 facturen per maand, maar geen bankkoppeling. Jortt Starter is ook gratis, maar is een factuurprogramma zonder btw-aangifte.
 
 ### Kan ik met een gratis pakket btw-aangifte doen?
 
-Bij Tellow Gratis dien je je btw-aangifte zelf in bij de Belastingdienst; direct indienen kan vanaf Plus. Rompslomp Starter geeft alleen een btw-overzicht.
+Bij Tellow Gratis dien je je btw-aangifte zelf in bij de Belastingdienst; direct indienen kan vanaf Plus. Rompslomp Starter geeft alleen een btw-overzicht, Netto Gratis een voorproefje van je aangifte.
 
 ### Welke aanbieders geven starters een gratis periode?
 

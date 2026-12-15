@@ -4,14 +4,15 @@ seo_title: Moneybird alternatief 2026: opties met bankkoppeling
 description: Zoek je een alternatief voor Moneybird? Welke boekhoudprogramma's goedkoper zijn, waar de limieten zitten en wie een automatische bankkoppeling heeft.
 crumb: Moneybird alternatief
 published: 2026-12-02
-updated: 2026-12-02
-vendors: moneybird, eboekhouden, jortt, moneymonk, rompslomp, tellow
+updated: 2026-12-11
+vendors: moneybird, eboekhouden, jortt, moneymonk, netto, rompslomp, tellow
 related:
 - Moneybird: prijzen en pakketten | /moneybird/
 - Moneybird vs e-Boekhouden | /moneybird-vs-e-boekhouden/
+- Netto vs Moneybird | /netto-vs-moneybird/
 - Overstappen naar een ander boekhoudprogramma | /overstappen-boekhoudprogramma/
 ---
-Zoek je een alternatief voor Moneybird? Kijk eerst wat er knelt in de [Moneybird prijzen en kosten](/moneybird/). Moneybird Start ({{p:moneybird/start}}) verwerkt maximaal 20 banktransacties per maand, en je externe bank automatisch koppelen kan pas vanaf Groei ({{p:moneybird/groei}}). e-Boekhouden.nl, MoneyMonk, Rompslomp en Tellow hebben goedkopere pakketten met een automatische bankkoppeling, elk met een eigen grens.
+Zoek je een alternatief voor Moneybird? Kijk eerst wat er knelt in de [Moneybird prijzen en kosten](/moneybird/). Moneybird Start ({{p:moneybird/start}}) verwerkt maximaal 20 banktransacties per maand, en je externe bank automatisch koppelen kan pas vanaf Groei ({{p:moneybird/groei}}). e-Boekhouden.nl, MoneyMonk, Netto, Rompslomp en Tellow hebben goedkopere pakketten met een automatische bankkoppeling, elk met een eigen grens.
 
 ## Waarom zoeken mensen een alternatief voor Moneybird?
 
@@ -32,13 +33,14 @@ Per aanbieder het goedkoopste pakket met een automatische bankkoppeling, op alfa
 
 Let op bij Informer en Silvasoft: daar kost de automatische koppeling met je eigen bank extra, € 1 per rekening per maand bij Informer en € 3 per rekening per maand bij Silvasoft. SnelStart inOrde werkt alleen samen met een boekhouder die SnelStart gebruikt.
 
-## Goedkoper dan Moneybird Groei: vijf opties
+## Goedkoper dan Moneybird Groei: zes opties
 
 Op alfabet, met de grens die vaak knelt:
 
 - **e-Boekhouden.nl ZZP** ({{p:eboekhouden/zzp}}): bankkoppeling, btw-aangifte en urenregistratie zitten in elk pakket. De grens is 240 boekingen per jaar, en elke mutatie telt: verkoop, inkoop en bank. Meer weten? Lees [Moneybird vs e-Boekhouden](/moneybird-vs-e-boekhouden/).
 - **Jortt ZZP** ({{p:jortt/zzp}}): met gecontroleerde aangifte inkomstenbelasting. ZZP is alleen voor een eenmanszaak, met tot 250 boekingen per maand als richtlijn.
 - **MoneyMonk Basis** ({{p:moneymonk/basis}}): gratis PSD2-bankkoppeling voor al je bankrekeningen, in elk pakket. Basis heeft een grens van 20 banktransacties per maand en € 20.000 omzet per jaar. Pro ({{p:moneymonk/pro}}) gaat tot 50 transacties en € 100.000 omzet.
+- **Netto Starter** ({{p:netto/starter}}): automatische bankkoppeling met 150 automatisch geboekte betalingen per maand, onbeperkt facturen en de volledige btw-aangifte, die je zelf controleert en indient. Bonnen stuur je in via WhatsApp of e-mail. Netto zet met een overstapservice je klanten en facturen van Moneybird over. Lees [Netto vs Moneybird](/netto-vs-moneybird/).
 - **Rompslomp Basic** ({{p:rompslomp/basic}}): automatische bankkoppeling vanaf Basic en btw-aangifte direct versturen. Basic heeft een grens van 10 facturen en 10 uitgaven per maand.
 - **Tellow Basis** ({{p:tellow/basis}}): automatische bankkoppeling en onbeperkt factureren. Bij Gratis en Basis dien je de btw-aangifte zelf in; vanaf Plus ({{p:tellow/plus}}) kan dat direct.
 
@@ -61,7 +63,7 @@ Wissel je van programma, dan neem je je openstaande facturen en je beginbalans m
 
 ### Wat is een goedkoper alternatief voor Moneybird?
 
-e-Boekhouden.nl ZZP ({{p:eboekhouden/zzp}}), MoneyMonk Basis ({{p:moneymonk/basis}}), Tellow Basis ({{p:tellow/basis}}) en Rompslomp Basic ({{p:rompslomp/basic}}) hebben een automatische bankkoppeling en kosten minder dan Moneybird Groei ({{p:moneybird/groei}}). Elk pakket heeft wel een eigen grens, dus tel eerst je boekingen of transacties.
+e-Boekhouden.nl ZZP ({{p:eboekhouden/zzp}}), MoneyMonk Basis ({{p:moneymonk/basis}}), Netto Starter ({{p:netto/starter}}), Tellow Basis ({{p:tellow/basis}}) en Rompslomp Basic ({{p:rompslomp/basic}}) hebben een automatische bankkoppeling en kosten minder dan Moneybird Groei ({{p:moneybird/groei}}). Elk pakket heeft wel een eigen grens, dus tel eerst je boekingen of transacties.
 
 ### Vanaf welk pakket koppelt Moneybird je bank automatisch?
 
@@ -69,7 +71,7 @@ Je externe bank automatisch koppelen kan bij Moneybird vanaf Groei ({{p:moneybir
 
 ### Kan ik een alternatief eerst gratis proberen?
 
-Ja, bij de meeste. e-Boekhouden.nl noemt 14 dagen gratis proberen, Jortt en MoneyMonk 30 dagen. Tellow heeft een gratis pakket. Moneybird zelf noemt 60 dagen.
+Ja, bij de meeste. e-Boekhouden.nl noemt 14 dagen gratis proberen, Jortt, MoneyMonk en Netto 30 dagen. Tellow en Netto hebben ook een gratis pakket. Moneybird zelf noemt 60 dagen.
 
 ### Is e-Boekhouden.nl goedkoper dan Moneybird?
 

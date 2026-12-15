@@ -5,7 +5,9 @@ import { revisieDatum } from './nuchter-datums-helper.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { PAKKETTEN } from '../src/lib/pakketten.js';
+import { PAKKETTEN as ALLE } from '../src/lib/pakketten.js';
+// Netto (11-12-2026) is een nieuwe aanbieder; deze vastgelegde regressie geldt voor de bestaande tien. Netto heeft eigen tests (test/netto.test.js).
+const PAKKETTEN = ALLE.filter((a) => a.id !== 'netto');
 import { match, beoordeel, normaliseer, VRAGEN } from '../src/lib/match.js';
 import { limieten, pakketTabel } from '../src/lib/weergave.mjs';
 import { aanbiederPages } from '../src/pages/aanbieder.mjs';

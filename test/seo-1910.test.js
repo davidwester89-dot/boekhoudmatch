@@ -53,7 +53,7 @@ test('Vergelijken: controledatum = echte laatste controle uit de data, ook in FA
   const faq = vergelijken.schema.find((s) => s['@type'] === 'FAQPage');
   const a = faq.mainEntity.find((q) => q.name === 'Hoe vaak worden de prijzen gecontroleerd?').acceptedAnswer.text;
   assert.doesNotMatch(a, /laatste controle was op 10 oktober 2026/);
-  assert.match(a, /11 oktober 2026/);
+  assert.match(a, /11 december 2026/); // 11-12-2026: Netto gecontroleerd (eerder 11 oktober: Informer en Exact)
 });
 
 test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankgids; controle en Jortt blijven', () => {
@@ -65,8 +65,8 @@ test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankg
   assert.match(mb.description, /Compact kost € 4,00 per maand, of € 3,00 bij jaarbetaling; btw niet vermeld/);
   assert.doesNotMatch(mb.description, /excl\. btw|incl\. btw/);
   assert.match(mb.description, /Gecontroleerd op 10 oktober 2026/);
-  assert.equal(mb.updated, '2026-12-08'); // 8-12 link naar vs-gids Moneybird vs Jortt
-  assert.equal(mb.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-12-08');
+  assert.equal(mb.updated, '2026-12-11'); // 11-12 link naar vs-gids Netto vs Moneybird. Eerder 8-12 Moneybird vs Jortt
+  assert.equal(mb.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-12-11');
   assert.match(mb.body, /href="\/bankkoppeling-boekhoudprogramma\/">bankkoppeling in je boekhoudprogramma<\/a>/);
   assert.equal(mb.stamp.checked, '2026-10-10');
   assert.match(mb.body, /<h2>Is Moneybird nog gratis\?<\/h2>[\s\S]*<h2>In het kort<\/h2>/);
