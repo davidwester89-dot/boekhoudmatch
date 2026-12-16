@@ -4,7 +4,7 @@ seo_title: Rompslomp vs Tellow: tarieven 2026 | BoekhoudMatch
 description: Rompslomp vs Tellow: betaald vanaf € 8,95 (Rompslomp) en € 12,99 (Tellow) per maand excl. btw. Stand 26 oktober 2026; er is ook een gratis pakket.
 crumb: Rompslomp vs Tellow
 published: 2026-10-26
-updated: 2026-12-03
+updated: 2026-12-17
 checked: 2026-10-26
 vendors: rompslomp, tellow
 related:
@@ -68,5 +68,23 @@ Geen van beide noemt rechtsvormen op de prijspagina. Beide noemen prijzen exclus
 **Tellow** past bij veel facturen en uitgaven tegen een vaste prijs, zeker als je zelf je btw-aangifte wilt invullen (Basis) of als je een boekhouder in het pakket wilt (Compleet).
 
 De tabel hierboven toont wat de match kiest in drie situaties. Met je eigen aantallen doe je de match hieronder.
+
+## Veelgestelde vragen
+
+### Zijn Rompslomp en Tellow gratis?
+
+Allebei hebben een gratis pakket. Rompslomp Starter heeft geen maandprijs, maar sinds 1 november 2026 betaal je € 1,50 per factuur. Tellow Gratis kost niets, met een grens van 3 facturen, 20 uitgaven en 25 transacties per maand.
+
+### Waar dien ik mijn btw-aangifte direct in, Rompslomp of Tellow?
+
+Bij Rompslomp vanaf Puur Factuur ({{p:rompslomp/puur}}), bij Tellow vanaf Plus ({{p:tellow/plus}}).
+
+### Heeft Tellow een boekhouder in het pakket?
+
+Ja, in Compleet ({{p:tellow/compleet}}). Daar stelt een boekhouder je btw- en IB-aangifte op en controleert die.
+
+### Kan ik mijn eigen bank koppelen aan Rompslomp of Tellow?
+
+Rompslomp koppelt je bank automatisch vanaf Basic ({{p:rompslomp/basic}}). Tellow werkt in alle pakketten met een eigen betaalrekening.
 
 {{blok:cta}}

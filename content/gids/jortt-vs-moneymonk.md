@@ -4,7 +4,7 @@ seo_title: Jortt vs MoneyMonk 2026: prijs en limiet | BoekhoudMatch
 description: Jortt of MoneyMonk? Prijzen, limieten, btw-aangifte, bankkoppeling en hulp bij de IB-aangifte naast elkaar, met de uitkomst van de match. Met bron.
 crumb: Jortt vs MoneyMonk
 published: 2026-10-10
-updated: 2026-12-14
+updated: 2026-12-17
 vendors: jortt, moneymonk
 related:
 - Jortt: prijzen en pakketten | /jortt/
@@ -61,5 +61,23 @@ Acties tellen in de match niet mee. Na de actie betaal je het gewone tarief, en 
 **Jortt ZZP** heeft een ruimere boekingsgrens en een gecontroleerde IB-aangifte, voor een hoger bedrag per maand. Heb je een vof of bv, dan noemt van deze twee alleen Jortt (MKB en Plus) die rechtsvormen.
 
 De tabel hierboven laat zien wat de match kiest in drie voorbeeldsituaties. Met je eigen aantallen doe je de match hieronder.
+
+## Veelgestelde vragen
+
+### Is MoneyMonk goedkoper dan Jortt?
+
+MoneyMonk Basis ({{p:moneymonk/basis}}) is goedkoper dan Jortt ZZP ({{p:jortt/zzp}}), maar Basis gaat maar tot 20 banktransacties per maand en een omzet van € 20.000 per jaar. Pro ({{p:moneymonk/pro}}) gaat tot 50 transacties en € 100.000 omzet.
+
+### Doet Jortt of MoneyMonk mijn aangifte inkomstenbelasting?
+
+Jortt noemt bij ZZP, MKB en Plus een gecontroleerde IB-aangifte. MoneyMonk maakt een balans en winst-en-verliesrekening die je zelf overneemt in je aangifte.
+
+### Kan ik met Jortt of MoneyMonk een vof of bv boekhouden?
+
+Jortt MKB en Plus noemen vof en bv; Jortt ZZP is alleen voor een eenmanszaak. MoneyMonk noemt geen rechtsvormen op de prijspagina.
+
+### Is Jortt gratis?
+
+Het Starter-pakket is gratis, maar dat is geen boekhouding: je maakt er facturen en offertes mee en houdt uren bij. De boekhouding begint bij ZZP ({{p:jortt/zzp}}).
 
 {{blok:cta}}

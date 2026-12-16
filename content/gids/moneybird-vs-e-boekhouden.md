@@ -4,7 +4,7 @@ seo_title: Moneybird vs e-Boekhouden 2026: verschillen | BoekhoudMatch
 description: Moneybird of e-Boekhouden? Prijzen, limieten, btw-aangifte en bankkoppeling naast elkaar, met de uitkomst van de match in drie situaties. Met bron.
 crumb: Moneybird vs e-Boekhouden
 published: 2026-10-10
-updated: 2026-12-02
+updated: 2026-12-17
 vendors: moneybird, eboekhouden
 related:
 - Moneybird: prijzen en pakketten | /moneybird/
@@ -57,5 +57,23 @@ Allebei noemen ze offertes en urenregistratie. Bij e-Boekhouden zit alles in elk
 **Moneybird** past als je je btw-aangifte direct vanuit het pakket wilt indienen, als je een vof of bv hebt, of als je weinig banktransacties hebt of de Moneybird Betaalrekening gebruikt.
 
 Twijfel je, doe dan de match met je eigen aantallen. Die rekent alle {{n:pakketten}} pakketten door.
+
+## Veelgestelde vragen
+
+### Is e-Boekhouden goedkoper dan Moneybird?
+
+Met weinig boekingen wel: e-Boekhouden ZZP ({{p:eboekhouden/zzp}}) is goedkoper dan Moneybird Start ({{p:moneybird/start}}). ZZP gaat tot 240 boekingen per jaar. Zit je daarboven, dan vergelijk je Standaard + Factureren ({{p:eboekhouden/standaard-f}}) met Moneybird Start of Groei.
+
+### Kan ik bij Moneybird mijn eigen bank koppelen?
+
+Vanaf Groei ({{p:moneybird/groei}}). Bij Compact en Start importeer je je bankafschrift zelf of gebruik je de Moneybird Betaalrekening. e-Boekhouden noemt de bankkoppeling in elk pakket.
+
+### Kan ik mijn btw-aangifte direct indienen bij Moneybird of e-Boekhouden?
+
+Bij Moneybird vanaf Start. Bij e-Boekhouden zit de btw-aangifte in elk pakket, maar de prijspagina zegt niet of je rechtstreeks indient.
+
+### Hoe lang kun je Moneybird en e-Boekhouden gratis proberen?
+
+Moneybird 60 dagen, e-Boekhouden 14 dagen. Starters krijgen bij e-Boekhouden 15 maanden gratis.
 
 {{blok:cta}}
