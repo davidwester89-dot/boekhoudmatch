@@ -3,7 +3,7 @@ title: Boekhoudprogramma voor een bv (2026)
 seo_title: Boekhoudprogramma bv 2026: wat past? | BoekhoudMatch
 description: Welk boekhoudprogramma kun je met een bv gebruiken? Aanbieders die de bv noemen, prijzen, limieten en waar je op let met jaarrekening en btw.
 crumb: Boekhoudprogramma bv
-updated: 2026-10-10
+updated: 2026-12-17
 vendors: moneybird, jortt
 related:
 - Boekhoudprogramma voor een vof | /boekhoudprogramma-vof/
@@ -66,5 +66,23 @@ Ga je van een eenmanszaak naar een bv, dan begin je een nieuwe administratie voo
 - Moneybird en Jortt (MKB en Plus) noemen de bv; bij de rest staat het niet vermeld.
 - Een bv deponeert elk jaar een jaarrekening; je pakket moet een balans opleveren.
 - Kies een pakket zonder krappe volumegrens, zodat je niet halverwege moet wisselen.
+
+## Veelgestelde vragen
+
+### Welk boekhoudprogramma is geschikt voor een bv?
+
+Van de aanbieders die we vergelijken noemen Moneybird (alle pakketten) en Jortt (MKB en Plus) de bv op de prijspagina. Bij de andere staat de rechtsvorm niet vermeld; vraag het dan na bij de aanbieder.
+
+### Wat is het goedkoopste boekhoudprogramma voor een bv?
+
+In onze gegevens Moneybird Start ({{p:moneybird/start}}): de bv wordt genoemd en je doet er je btw-aangifte mee. Het pakket gaat tot 20 verwerkte banktransacties per maand en koppelt je externe bank niet.
+
+### Moet een bv een jaarrekening deponeren?
+
+Ja, elk boekjaar bij de KVK. Voor micro en klein gaat dat digitaal. Je boekhouding moet dus een kloppende balans opleveren.
+
+### Helpt een boekhoudprogramma bij de vennootschapsbelasting?
+
+Hulp bij de aangifte vennootschapsbelasting staat bij geen van de pakketten in onze tabel. Veel bv's laten die aangifte door een boekhouder of accountant doen.
 
 {{blok:cta rechtsvorm=bv}}

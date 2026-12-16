@@ -4,7 +4,7 @@ seo_title: KOR en boekhoudprogramma: wat heb je nodig? | BoekhoudMatch
 description: Gebruik je de kleineondernemersregeling? Wat je dan nog moet bijhouden, welke functies je niet nodig hebt en wat de match kiest zonder btw-aangifte.
 crumb: KOR en boekhoudsoftware
 published: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-17
 vendors: moneymonk, rompslomp, tellow, eboekhouden
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
@@ -75,5 +75,23 @@ Ook kan het voordelig zijn om juist niet mee te doen, bijvoorbeeld als je veel i
 - De KOR: omzet tot € 20.000 per kalenderjaar, geen btw rekenen, geen btw-aangifte, geen btw terug.
 - Je houdt nog steeds een administratie bij en bewaart die zeven jaar.
 - Btw-functies tellen in de match dan niet mee; let op de factuur- en transactiegrenzen.
+
+## Veelgestelde vragen
+
+### Heb je met de KOR nog een boekhoudprogramma nodig?
+
+Je doet geen btw-aangifte, maar je houdt nog steeds je verkopen, inkoopfacturen, bonnen en bankafschriften bij en bewaart die zeven jaar. Voor je aangifte inkomstenbelasting heb je je winst nodig. Een eenvoudig of gratis pakket is vaak genoeg.
+
+### Wat is de omzetgrens van de KOR?
+
+€ 20.000 per kalenderjaar. Gaat je omzet daarboven, dan houdt de KOR op en moet je btw berekenen en aangifte doen.
+
+### Welk goedkoop boekhoudprogramma past bij de KOR?
+
+In onze gegevens e-Boekhouden ZZP ({{p:eboekhouden/zzp}}, tot 240 boekingen per jaar), MoneyMonk Basis ({{p:moneymonk/basis}}, tot 20 banktransacties per maand) of Moneybird Compact ({{p:moneybird/compact}}). Zonder maandprijs zijn er Tellow Gratis en Rompslomp Starter, elk met eigen grenzen.
+
+### Kun je met de KOR btw terugvragen?
+
+Nee. Met de KOR bereken je geen btw, doe je geen btw-aangifte en kun je geen btw terugvragen over je kosten en investeringen.
 
 {{blok:cta btw=kor}}
