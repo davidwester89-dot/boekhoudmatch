@@ -9,11 +9,13 @@
 export const REDACTIE = {
   eboekhouden: {
     slug: 'e-boekhouden', kort: 'e-Boekhouden', logo: 'e-boekhouden', proef: 14,
-    bijgewerkt: '2026-12-11', // 11-12: link naar /e-boekhouden-vs-jortt/ (L7)
+    bijgewerkt: '2026-12-17', // 17-12: geen partnerlink meer (Awin stopt), bronlink. 11-12: link naar /e-boekhouden-vs-jortt/ (L7)
     sterk: 'Alle functies (bankkoppeling, btw-aangifte, offertes, uren) zitten in elk pakket.',
     zwak: 'Het ZZP-pakket heeft een grens van 240 boekingen per jaar; elke mutatie (verkoop, inkoop, bank) telt.',
     knelt: 'ZZP: max. 240 boekingen per jaar',
     wel: ['Je hebt weinig boekingen en wilt een laag vast bedrag.', 'Je start net: e-Boekhouden geeft starters 15 maanden gratis.', 'Je wilt offertes en uren in hetzelfde pakket.'],
+    // 17-12: interne verwijzing naar partner Netto (factureren zonder boekingsgrens van 240 per jaar), feiten uit pakketten.js.
+    alternatief: 'Veel boekingen en wil je factureren? Bekijk ook <a href="/netto/">Netto</a>: onbeperkt facturen en btw-aangifte vanaf € 14,95 per maand, 30 dagen gratis proberen.',
     niet: ['Je hebt meer dan 240 boekingen per jaar en wilt factureren: dan wordt het Standaard + Factureren (€ 24,00).', 'Je hebt een vof of bv: of die wordt ondersteund, staat niet op de prijspagina.'],
   },
   moneybird: {

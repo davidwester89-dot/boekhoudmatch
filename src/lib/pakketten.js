@@ -19,7 +19,7 @@ export const PAKKETTEN = [
     id: 'eboekhouden', naam: 'e-Boekhouden.nl', site: 'https://www.e-boekhouden.nl',
     bronnen: [{ url: 'https://www.e-boekhouden.nl/prijzen', titel: 'e-Boekhouden.nl – Prijzen' }],
     btwPrijzen: null, // prijspagina vermeldt niet of prijzen excl. of incl. btw zijn
-    rechtsvormen: null, eigenRekening: false, partner: 'Awin',
+    rechtsvormen: null, eigenRekening: false, partner: null, // Awin-programma stopt 1-1-2027; partnerlink weg 17-12-2026
     actie: null,
     noot: 'Bij e-Boekhouden zitten alle functies (bankkoppeling, btw-aangifte, offertes, uren) in elk pakket. Een boeking = elke mutatie (verkoop, inkoop, bank).',
     webshopkoppelingen: { gecontroleerd: '2026-10-16', shopify: 'ja', woocommerce: 'ja', lightspeed: 'ja', bol: 'ja', mollie: 'ja',

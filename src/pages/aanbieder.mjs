@@ -93,7 +93,7 @@ ${t ? praktijkSectie(a, r, t) : ''}
 <div class="card"><h2 class="h3">Voor wie niet</h2>${ul(r.niet)}</div>
 </div>
 ${uitCta(a, r)}
-
+${r.alternatief ? `<p>${r.alternatief}</p>` : ''}
 <h2 id="bronnen" class="bronregel">Bronnen</h2>
 <ul class="sources">${bronnen.map((b) => `<li><a href="${b.url}" rel="noopener" data-vendor="${esc(a.naam)}">${esc(b.titel)}</a></li>`).join('')}</ul>
 ${vsVoor(r.slug).map((g) => `<p>Twijfel je tussen ${esc(r.kort)} en ${esc(g.ander)}? Lees <a href="${g.path}">${esc(g.kort)}</a>.</p>`).join('\n')}
