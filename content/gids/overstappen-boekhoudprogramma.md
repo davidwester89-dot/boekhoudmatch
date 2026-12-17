@@ -3,7 +3,7 @@ title: Overstappen naar een ander boekhoudprogramma
 seo_title: Overstappen boekhoudprogramma: zo doe je het | BoekhoudMatch
 description: Wil je overstappen naar een ander boekhoudprogramma? Wanneer je het beste wisselt, wat je meeneemt, wat je zeven jaar bewaart en hoe je de nieuwe kiest.
 crumb: Overstappen
-updated: 2026-10-10
+updated: 2026-12-18
 vendors: moneybird, rompslomp, jortt
 related:
 - Bankkoppeling: wel of niet? | /bankkoppeling-boekhoudprogramma/
@@ -83,5 +83,23 @@ Word je een bv, dan begin je sowieso een nieuwe administratie, want de bv is een
 5. Exporteer je oude administratie en bewaar die zeven jaar (tien jaar voor gegevens over onroerende zaken).
 6. Zet relaties, openstaande facturen en beginbalans in het nieuwe pakket.
 7. Zeg je oude abonnement op.
+
+## Veelgestelde vragen
+
+### Wanneer stap ik het beste over naar een ander boekhoudprogramma?
+
+Het makkelijkst aan het begin van een boekjaar. Midden in het jaar kan ook, maar doe het dan aan het begin van een btw-tijdvak, en niet in de laatste weken voor een btw-deadline.
+
+### Wat neem ik mee naar mijn nieuwe boekhoudprogramma?
+
+Je relaties (klanten en leveranciers), openstaande facturen, de beginbalans op de overstapdatum en eventueel je producten en tarieven.
+
+### Hoelang moet ik mijn oude administratie bewaren?
+
+De basisregel van de Belastingdienst is zeven jaar; voor sommige gegevens, zoals over onroerende zaken, tien jaar. Exporteer je oude jaren voordat je je oude abonnement opzegt.
+
+### Wat kost overstappen?
+
+Vooral tijd: relaties, openstaande facturen en de beginbalans overzetten, en soms een paar maanden twee pakketten tegelijk. Heb je een boekhouder, tel dan ook diens uren mee.
 
 {{blok:cta}}
