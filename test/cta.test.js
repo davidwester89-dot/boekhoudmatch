@@ -12,7 +12,7 @@ test('partnerlinks: alleen bestaande aanbieders en https', () => {
   }
 });
 test('uitgaand: zonder partnerlink de eigen site, nofollow noopener, geen label', () => {
-  const a = PAKKETTEN[0];
+  const a = PAKKETTEN.find((x) => x.id === 'netto'); // 17-12: PAKKETTEN[0] (e-Boekhouden) is nu een neutrale bronlink
   assert.deepEqual(uitgaand(a, {}), { href: a.site, partner: false, rel: 'nofollow noopener', bron: false });
 });
 test('uitgaand: met partnerlink sponsored + label', () => {

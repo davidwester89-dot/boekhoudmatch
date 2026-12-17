@@ -7,22 +7,20 @@
 export const JORTT_DAISYCON = 'https://jf79.net/c/?si=16611&li=1713658&wi=436745&ws=&dl=prijs%2F';
 // Daisycon-trackinglink, homepage (geen deeplink mogelijk).
 export const MONEYBIRD_DAISYCON = 'https://bdt9.net/c/?si=19080&li=1819984&wi=436745&ws=';
-// Awin, publisher Matchchecker 3145721: e-Boekhouden.nl (mid 101519) goedgekeurd 5-11-2026.
-// Awin-trackinglink, homepage (officiële link; geen zelfgemaakte deeplink).
-export const EBOEKHOUDEN_AWIN = 'https://www.awin1.com/cread.php?awinmid=101519&awinaffid=3145721&ued=https%3A%2F%2Fwww.e-boekhouden.nl%2F';
+// e-Boekhouden.nl: Awin stopt per 1-1-2027 met het programma (mid 101519); partnerlink weggehaald 17-12-2026, nu neutrale bronlink.
 // Netto (eigen partnerprogramma, nettoapp.nl): goedgekeurd 14-12-2026 (mail Sam), affiliatelink https://nettoapp.nl/?ref=boekhoudmatch.
 // Deeplink naar de prijspagina (ref-parameter werkt op elke pagina; kliks per link zichtbaar in het partnerportaal).
 export const NETTO_PARTNER = 'https://nettoapp.nl/nl/pricing?ref=boekhoudmatch';
 export const PARTNERLINKS = {
   jortt: { url: JORTT_DAISYCON, netwerk: 'Daisycon' },
   moneybird: { url: MONEYBIRD_DAISYCON, netwerk: 'Daisycon' },
-  eboekhouden: { url: EBOEKHOUDEN_AWIN, netwerk: 'Awin' },
   netto: { url: NETTO_PARTNER, netwerk: 'Netto' },
 };
 
 // SnelStart (sinds Jortt v3), Informer en Exact (10-11-2026), plus Tellow, MoneyMonk, Rompslomp en Silvasoft (2-12-2026):
-// geen goedgekeurde betaalde partnerroute. Geen CTA, geen sponsored/ref; gewone bronlink. URL's = site uit pakketten.js.
+// e-Boekhouden (17-12-2026, Awin-programma stopt): geen goedgekeurde betaalde partnerroute. Geen CTA, geen sponsored/ref; gewone bronlink. URL's = site uit pakketten.js.
 export const NEUTRALE_BRONNEN = {
+  eboekhouden: { href: 'https://www.e-boekhouden.nl', naam: 'e-Boekhouden' },
   snelstart: { href: 'https://www.snelstart.nl', naam: 'SnelStart' },
   informer: { href: 'https://www.informer.nl', naam: 'Informer' },
   exact: { href: 'https://www.exact.com/nl', naam: 'Exact' },

@@ -5,7 +5,9 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { execSync } from 'node:child_process';
 import { subidsPerPagina, subidWaarde, zonderSubid } from '../src/subid-per-pagina.mjs';
-import { JORTT_DAISYCON, MONEYBIRD_DAISYCON, EBOEKHOUDEN_AWIN } from '../src/lib/partnerlinks.js';
+import { JORTT_DAISYCON, MONEYBIRD_DAISYCON } from '../src/lib/partnerlinks.js';
+// 17-12-2026: e-Boekhouden (Awin) is geen partner meer; de Awin-regel in subid-per-pagina blijft werken, getest met de oude vaste link.
+const EBOEKHOUDEN_AWIN = 'https://www.awin1.com/cread.php?awinmid=101519&awinaffid=3145721&ued=https%3A%2F%2Fwww.e-boekhouden.nl%2F';
 
 const esc = (u) => u.replace(/&/g, '&amp;');
 test('subidWaarde: bm-<slug>-<n>', () => {

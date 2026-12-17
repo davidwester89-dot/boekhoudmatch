@@ -11,7 +11,7 @@ const byId = Object.fromEntries(PAKKETTEN.map((a) => [a.id, a]));
 const NEUTRAAL_0212 = ['moneymonk', 'rompslomp', 'tellow', 'silvasoft'];
 
 test('Informer en Exact: neutrale bronlink, geen partner/CTA/sponsored/ref', () => {
-  assert.deepEqual(Object.keys(NEUTRALE_BRONNEN).sort(), ['exact', 'informer', 'moneymonk', 'rompslomp', 'silvasoft', 'snelstart', 'tellow']);
+  assert.deepEqual(Object.keys(NEUTRALE_BRONNEN).sort(), ['eboekhouden', 'exact', 'informer', 'moneymonk', 'rompslomp', 'silvasoft', 'snelstart', 'tellow']);
   assert.equal(NEUTRALE_BRONNEN.informer.href, 'https://www.informer.nl');
   assert.equal(NEUTRALE_BRONNEN.exact.href, 'https://www.exact.com/nl');
   assert.equal(bronLinkHtml('informer'), '<a href="https://www.informer.nl" rel="noopener">Bron: Informer</a>');
