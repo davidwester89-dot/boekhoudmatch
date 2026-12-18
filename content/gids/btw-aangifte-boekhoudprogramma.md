@@ -4,7 +4,7 @@ seo_title: Btw-aangifte vanuit je boekhoudprogramma | BoekhoudMatch
 description: Welke boekhoudprogramma's dienen je btw-aangifte direct in, en bij welke typ je zelf over? De deadlines van 2026 en per aanbieder wat de prijspagina zegt.
 crumb: Btw-aangifte
 published: 2026-10-10
-updated: 2026-12-03
+updated: 2026-12-18
 vendors: moneybird, rompslomp, tellow, silvasoft, moneymonk
 related:
 - Btw berekenen | /btw-berekenen/
@@ -74,5 +74,23 @@ Twijfel je over een bedrag met of zonder btw? Gebruik onze [btw-calculator](/btw
 - Meestal per kwartaal; aangifte en betaling vóór het einde van de volgende maand.
 - Direct indienen kan bij Rompslomp vanaf Puur Factuur, Moneybird vanaf Start, Tellow vanaf Plus, MoneyMonk, Silvasoft en Exact Slim Boekhouden.
 - Bij de rest zit de aangifte erin, maar staat de manier van indienen niet vermeld.
+
+## Veelgestelde vragen
+
+### Welke boekhoudprogramma's dienen de btw-aangifte direct in?
+
+Volgens de prijspagina's Rompslomp vanaf Puur Factuur, Moneybird vanaf Start, Tellow vanaf Plus, MoneyMonk, Silvasoft en Exact (Reeleezee Slim Boekhouden). Bij andere pakketten zit de aangifte erin, maar staat de manier van indienen niet vermeld.
+
+### Wanneer moet de btw-aangifte over het vierde kwartaal van 2026 binnen zijn?
+
+Aangifte en betaling moeten uiterlijk 31 januari 2027 binnen zijn. Met boekhoudsoftware kun je insturen vanaf de 24e van de laatste maand van het tijdvak.
+
+### Is direct indienen het extra geld waard?
+
+Overtypen in Mijn Belastingdienst Zakelijk kost een paar minuten per kwartaal. Direct indienen voorkomt tikfouten, maar een paar euro per maand meer betalen alleen hiervoor is een keuze, geen noodzaak.
+
+### Hoe herstel ik een fout in mijn btw-aangifte?
+
+Met een suppletie. Te laat indienen of betalen kan een boete opleveren.
 
 {{blok:cta}}

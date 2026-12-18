@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma starters 2026: kortingen en tips
 description: Net begonnen als zzp'er? Welk boekhoudprogramma past, welke starterskortingen er zijn en wat je vanaf dag één bijhoudt. Met prijs, bron en datum.
 crumb: Boekhoudprogramma starters
 published: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-18
 vendors: eboekhouden, moneymonk, informer, rompslomp
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
@@ -73,5 +73,23 @@ Verwerk elke maand je bonnen en bank. Dan is je eerste btw-aangifte een kwartier
 ## Wanneer stap je over?
 
 Als je een grens van je pakket haalt, of als je een functie mist (bankkoppeling, offertes, uren). Kijk eerst of een groter pakket bij dezelfde aanbieder past; dat scheelt verhuizen. Wil je naar een andere aanbieder, doe dat dan bij voorkeur aan het begin van een boekjaar of kwartaal.
+
+## Veelgestelde vragen
+
+### Welk boekhoudprogramma is goed voor een starter?
+
+Kies een pakket dat past bij je eerste jaar, met ruimte om te groeien bij dezelfde aanbieder. Een vuistregel: de grens van het pakket past nog bij twee keer je huidige aantal facturen en bonnen. De match rekent het uit met je eigen aantallen.
+
+### Welke starterskortingen zijn er?
+
+MoneyMonk geeft 15 maanden gratis als je onlangs bent ingeschreven bij de KVK. Informer geeft 12 maanden gratis als je KVK-inschrijving maximaal 6 maanden oud is. Let op de voorwaarden en op de prijs na de korting.
+
+### Wat moet ik als starter vanaf dag één bijhouden?
+
+Alle facturen die je stuurt en ontvangt, je bonnen en bankafschriften, en je btw per tijdvak (meestal per kwartaal). Wil je zelfstandigenaftrek of startersaftrek, houd dan ook je uren bij: minstens 1.225 uur per jaar.
+
+### Moet ik als starter btw-aangifte doen?
+
+Meestal wel, per kwartaal. Verwacht je minder dan € 20.000 omzet per jaar, dan kun je kiezen voor de kleineondernemersregeling (KOR). Dan doe je geen btw-aangifte.
 
 {{blok:cta facturen=2&uitgaven=5&budget=10}}

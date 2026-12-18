@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma vof 2026: wat past? | BoekhoudMatch
 description: Een boekhoudprogramma voor je vof? Welke aanbieders de vof noemen, wat het kost en waar je op let met twee of meer vennoten. Met prijs, bron en datum.
 crumb: Boekhoudprogramma vof
 published: 2026-10-10
-updated: 2026-12-02
+updated: 2026-12-18
 vendors: moneybird, jortt
 related:
 - Boekhoudprogramma voor een bv | /boekhoudprogramma-bv/
@@ -68,5 +68,23 @@ Vul in de match bij vraag 1 “Vof of maatschap” in. Pakketten die de vof niet
 - Moneybird en Jortt (MKB en Plus) noemen de vof; bij de rest staat het niet vermeld.
 - Let op het aantal gebruikers en op je volume aan banktransacties.
 - Iedere vennoot doet zijn eigen IB-aangifte; de vof doet één btw-aangifte.
+
+## Veelgestelde vragen
+
+### Welk boekhoudprogramma is geschikt voor een vof?
+
+Op de prijspagina's noemen Moneybird (alle pakketten) en Jortt (MKB en Plus) de vof expliciet. Bij andere aanbieders staat de rechtsvorm niet vermeld; vraag het dan na of probeer het in de proefperiode.
+
+### Doet een vof één btw-aangifte?
+
+Ja. De vof is voor de btw één ondernemer en doet één btw-aangifte. De KOR kan ook gelden voor een vof, als de omzet van de vof niet hoger is dan € 20.000 per kalenderjaar.
+
+### Hoe werkt de inkomstenbelasting bij een vof?
+
+De vof betaalt zelf geen inkomstenbelasting. Elke vennoot geeft zijn deel van de winst op in zijn eigen aangifte. Hoe jullie de winst verdelen, spreek je onderling af.
+
+### Moet een vof een jaarrekening deponeren bij de KVK?
+
+In de meeste gevallen niet. Dat is alleen anders als alle beherende vennoten buitenlandse kapitaalvennootschappen zijn.
 
 {{blok:cta rechtsvorm=vof}}
