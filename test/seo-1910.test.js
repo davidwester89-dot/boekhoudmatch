@@ -19,8 +19,11 @@ test('Moneybird: H2 "Is Moneybird nog gratis?" met FAQPage-schema en prijzen uit
   const p = aanbiederPages.find((x) => x.path === '/moneybird/');
   assert.match(p.body, /<h2>Is Moneybird nog gratis\?<\/h2>\s*<p>Nee, Moneybird heeft geen gratis pakket\. Het kleinste pakket is Compact: € 4,00 per maand, of € 3,00/);
   const faq = p.schema.find((s) => s['@type'] === 'FAQPage');
-  assert.equal(faq.mainEntity[0].name, 'Is Moneybird nog gratis?');
-  assert.doesNotMatch(faq.mainEntity[0].acceptedAnswer.text, /\{\{|<[a-z]/);
+  assert.equal(faq.mainEntity[1].name, 'Is Moneybird nog gratis?'); // 21-12: 'Wat kost Moneybird per maand?' staat eerst
+  assert.equal(faq.mainEntity[0].name, 'Wat kost Moneybird per maand?');
+  assert.equal(faq.mainEntity.length, 5);
+  assert.doesNotMatch(JSON.stringify(faq), /\{\{|<[a-z]/);
+  assert.doesNotMatch(faq.mainEntity[1].acceptedAnswer.text, /\{\{|<[a-z]/);
 });
 
 test('Match-knop boven en onder op elke aanbiederpagina en blogpost (data-cta match_top/match_bottom)', () => {
@@ -58,15 +61,14 @@ test('Vergelijken: controledatum = echte laatste controle uit de data, ook in FA
 
 test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankgids; controle en Jortt blijven', () => {
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
-  assert.equal(mb.title, 'Moneybird prijs en kosten 2026: niet gratis | BoekhoudMatch');
+  assert.equal(mb.title, 'Moneybird kosten 2026: prijs per maand | BoekhoudMatch'); // 21-12 zoekvolume: 'moneybird kosten' vooraan
   assert.ok(mb.title.length <= 60 && mb.description.length >= 70 && mb.description.length <= 155);
-  assert.match(mb.description, /geen gratis pakket/);
+  assert.match(mb.description, /Geen gratis pakket/);
   assert.doesNotMatch(mb.title + mb.description, /niet meer gratis/);
-  assert.match(mb.description, /Compact kost € 4,00 per maand, of € 3,00 bij jaarbetaling; btw niet vermeld/);
+  assert.match(mb.description, /Moneybird kost € 4,00 tot € 49,00 per maand; btw niet vermeld/);
   assert.doesNotMatch(mb.description, /excl\. btw|incl\. btw/);
-  assert.match(mb.description, /Gecontroleerd op 10 oktober 2026/);
-  assert.equal(mb.updated, '2026-12-11'); // 11-12 link naar vs-gids Netto vs Moneybird. Eerder 8-12 Moneybird vs Jortt
-  assert.equal(mb.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-12-11');
+  assert.equal(mb.updated, '2026-12-21'); // 21-12 SEO op zoekvolume (H1, FAQ). Eerder 11-12 link naar vs-gids Netto vs Moneybird
+  assert.equal(mb.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-12-21');
   assert.match(mb.body, /href="\/bankkoppeling-boekhoudprogramma\/">bankkoppeling in je boekhoudprogramma<\/a>/);
   assert.equal(mb.stamp.checked, '2026-10-10');
   assert.match(mb.body, /<h2>Is Moneybird nog gratis\?<\/h2>[\s\S]*<h2>In het kort<\/h2>/);

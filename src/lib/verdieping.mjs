@@ -5,7 +5,17 @@ export const VERDIEPING = {
   moneybird: {
     // Interne link naar de bankkoppelingsgids in 'Goed om te weten' (alinea over bank koppelen). Bodywijziging, L7-datum = pushdatum 2026-11-17.
     // 8-12: link naar /moneybird-vs-jortt/ onderaan (nieuwe vs-gids) = bodywijziging, L7-lift.
-    bijgewerkt: '2026-12-11', // 11-12: link naar /netto-vs-moneybird/ (L7). Eerder 8-12.
+    bijgewerkt: '2026-12-21', // 21-12: SEO op zoekvolume (GSC 90d: 'moneybird kosten', 'prijs', 'abonnement', 'is moneybird gratis'; Ahrefs NL >100): H1, title, meta, FAQ. Eerder 11-12: link naar /netto-vs-moneybird/.
+    // 21-12: FAQ op de zoekvragen uit GSC/Ahrefs. Bedragen via placeholders uit pakketten.js; prijzen en 'Bespaar € 36/72/96/12 per jaar' nagekeken op moneybird.nl/prijzen 21-12.
+    faq: [
+      ['Wat kost Moneybird per maand?', 'Moneybird kost van {{p:compact}} tot {{p:compleet}} per maand: Compact {{p:compact}}, Start {{p:start}}, Groei {{p:groei}} en Compleet {{p:compleet}}. Betaal je per jaar, dan is het {{pj:compact}}, {{pj:start}}, {{pj:groei}} of {{pj:compleet}} per maand. Het verschil zit vooral in het aantal verwerkte banktransacties: 5, 20, 50 of onbeperkt per maand.'],
+      ['Is Moneybird nog gratis?', 'Nee, Moneybird heeft geen gratis pakket. Het kleinste pakket is Compact: {{p:compact}} per maand, of {{pj:compact}} per maand bij jaarbetaling. Wel kun je Moneybird 60 dagen onbeperkt proberen en daarna een betaald pakket kiezen.'],
+      ['Welk Moneybird-abonnement past bij mij?', 'Tel je banktransacties per maand. Tot 20 en geen automatische bankkoppeling nodig: Start ({{p:start}}). Wil je je eigen bank automatisch koppelen, of heb je tot 50 transacties: Groei ({{p:groei}}). Daarboven: Compleet ({{p:compleet}}). Compact ({{p:compact}}) is voor een kleine of stille administratie.'],
+      ['Hoeveel bespaar je met jaarbetaling bij Moneybird?', 'Per jaar betalen scheelt {{verschil:compact}} (Compact), {{verschil:start}} (Start), {{verschil:groei}} (Groei) of {{verschil:compleet}} (Compleet) per jaar ten opzichte van maandbetaling.'],
+      ['Wat is Moneybird?', 'Moneybird is online boekhoudsoftware voor zzp\'ers en kleine bedrijven: facturen en offertes maken, bonnen scannen met de app, banktransacties verwerken en je btw-aangifte doen. Je kunt het 60 dagen gratis proberen; tijdens de proef gebruik je pakket Compleet.'],
+    ],
+    // 21-12: alternatief onderaan (zoekvraag 'moneybird alternatief' 27 vert.); feiten uit pakketten.js (Netto Starter).
+    alternatief: 'Wil je je eigen bank automatisch koppelen voor minder dan Groei? Netto Starter doet dat vanaf {{p:netto/starter}} per maand, met 150 automatisch geboekte betalingen. Zie <a href="/netto-vs-moneybird/">Netto vs Moneybird</a> of <a href="/moneybird-alternatief/">Moneybird-alternatieven</a>.',
     nootLink: 'Hoe je de automatische bankkoppeling in Moneybird instelt en wat die per pakket kost, lees je in <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling in je boekhoudprogramma</a>.',
   },
   jortt: {
