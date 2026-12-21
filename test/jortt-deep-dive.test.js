@@ -51,7 +51,8 @@ test('Jortt deep-dive: bijwerkdatum = pushdatum (L7) in stamp en dateModified; e
 test('Andere aanbiederpagina\'s: geen verdieping, Moneybird-vraag blijft een eigen H2', () => {
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
   assert.match(mb.body, /<h2>Is Moneybird nog gratis\?<\/h2>/);
-  assert.doesNotMatch(mb.body, /Veelgestelde vragen over/);
+  // 21-12: Moneybird heeft nu ook 'Veelgestelde vragen over Moneybird' (zoekvolume); andere aanbieders zonder verdieping niet.
+  assert.match(mb.body, /<h2>Wat kost Moneybird per maand\?<\/h2>[\s\S]*<h2>Is Moneybird nog gratis\?<\/h2>[\s\S]*<h2>Veelgestelde vragen over Moneybird<\/h2>/);
 });
 
 test('Jortt: eigen title en meta (SEO 29-10), og:title gelijk, bedragen uit pakketten.js', () => {
@@ -67,7 +68,7 @@ test('Jortt: eigen title en meta (SEO 29-10), og:title gelijk, bedragen uit pakk
   assert.doesNotMatch(p.description, /&nbsp;|\u00a0|\{\{/);
   // Andere aanbieders houden het sjabloon.
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
-  assert.equal(mb.title, 'Moneybird prijs en kosten 2026: niet gratis | BoekhoudMatch');
+  assert.equal(mb.title, 'Moneybird kosten 2026: prijs per maand | BoekhoudMatch');
   assert.equal(mb.ogTitle, 'Moneybird: prijzen en pakketten');
 });
 
