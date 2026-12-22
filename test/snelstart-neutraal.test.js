@@ -66,7 +66,8 @@ test('client/quiz (kiezen.js): SnelStart wordt bronlink, zonder data-cta of btn'
   assert.match(src, /l\.textContent = c\.tekst/);
   assert.doesNotMatch(src, CTA_RE);
   // Standaard-SSR-uitslag op /boekhoudprogramma-kiezen/: als SnelStart in de top staat, alleen de bronlink.
-  if (kiezen.body.includes('SnelStart')) {
+  // (FAQ telt niet mee: die noemt SnelStart sinds 22-12 neutraal in lopende tekst, zonder link.)
+  if (kiezen.body.replace(/<details[^]*?<\/details>/g, '').includes('SnelStart')) {
     assert.match(kiezen.body, /<a href="https:\/\/www\.snelstart\.nl" rel="noopener">Bron: SnelStart<\/a>/);
     assert.doesNotMatch(kiezen.body, CTA_RE);
     assert.doesNotMatch(kiezen.body, /data-cta="(?:trial|visit)"[^>]*>[^<]*SnelStart/);

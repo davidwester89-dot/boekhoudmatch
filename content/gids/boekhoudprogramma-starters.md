@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma starters 2026: kortingen en tips
 description: Net begonnen als zzp'er? Welk boekhoudprogramma past, welke starterskortingen er zijn en wat je vanaf dag één bijhoudt. Met prijs, bron en datum.
 crumb: Boekhoudprogramma starters
 published: 2026-10-10
-updated: 2026-12-18
+updated: 2026-12-22
 vendors: eboekhouden, moneymonk, informer, rompslomp
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
@@ -79,6 +79,10 @@ Als je een grens van je pakket haalt, of als je een functie mist (bankkoppeling,
 ### Welk boekhoudprogramma is goed voor een starter?
 
 Kies een pakket dat past bij je eerste jaar, met ruimte om te groeien bij dezelfde aanbieder. Een vuistregel: de grens van het pakket past nog bij twee keer je huidige aantal facturen en bonnen. De match rekent het uit met je eigen aantallen.
+
+### Wat kost boekhoudsoftware voor startende ondernemers?
+
+Een klein pakket kost {{p:rompslomp/puur}} tot {{p:informer/zzp-basis}} per maand. Met starterskorting betaal je de eerste 12 tot 15 maanden niets bij MoneyMonk en Informer, als je bedrijf net is ingeschreven bij de KVK. Over je eerste twee jaar kom je dan uit op € 81,00 (MoneyMonk Basis) tot € 180,00 (Informer ZZP Basis).
 
 ### Welke starterskortingen zijn er?
 

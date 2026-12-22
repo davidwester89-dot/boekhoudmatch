@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma vof 2026: wat past? | BoekhoudMatch
 description: Een boekhoudprogramma voor je vof? Welke aanbieders de vof noemen, wat het kost en waar je op let met twee of meer vennoten. Met prijs, bron en datum.
 crumb: Boekhoudprogramma vof
 published: 2026-10-10
-updated: 2026-12-18
+updated: 2026-12-22
 vendors: moneybird, jortt
 related:
 - Boekhoudprogramma voor een bv | /boekhoudprogramma-bv/
@@ -71,7 +71,7 @@ Vul in de match bij vraag 1 “Vof of maatschap” in. Pakketten die de vof niet
 
 ## Veelgestelde vragen
 
-### Welk boekhoudprogramma is geschikt voor een vof?
+### Wat is een goed boekhoudpakket voor een vof?
 
 Op de prijspagina's noemen Moneybird (alle pakketten) en Jortt (MKB en Plus) de vof expliciet. Bij andere aanbieders staat de rechtsvorm niet vermeld; vraag het dan na of probeer het in de proefperiode.
 

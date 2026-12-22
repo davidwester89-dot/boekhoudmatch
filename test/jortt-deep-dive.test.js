@@ -37,13 +37,13 @@ test('Jortt deep-dive: interne links en FAQPage-schema zonder HTML', () => {
     assert.ok(p.body.includes(`href="${href}`), href);
   }
   const faq = p.schema.find((s) => s['@type'] === 'FAQPage');
-  assert.deepEqual(faq.mainEntity.map((q) => q.name), ['Is Jortt gratis?', 'Kan ik Jortt per maand opzeggen?', 'Wat kost Jortt voor bestaande klanten in 2027?']);
+  assert.deepEqual(faq.mainEntity.map((q) => q.name), ['Wat kost Jortt en wat zit er in welk pakket?', 'Is Jortt gratis?', 'Kan ik Jortt per maand opzeggen?', 'Wat kost Jortt voor bestaande klanten in 2027?']);
   for (const q of faq.mainEntity) assert.doesNotMatch(q.acceptedAnswer.text, /\{\{|<[a-z]/);
 });
 
 test('Jortt deep-dive: bijwerkdatum = pushdatum (L7) in stamp en dateModified; extra bronnen onderaan', () => {
-  assert.equal(p.updated, '2026-12-14'); // 14-12 taalronde; eerder 11-12 link naar vs-gids e-Boekhouden vs Jortt
-  assert.equal(p.schema[0].dateModified, '2026-12-14');
+  assert.equal(p.updated, '2026-12-22'); // 22-12 AEO: FAQ pakketten; eerder 14-12 taalronde; eerder 11-12 link naar vs-gids e-Boekhouden vs Jortt
+  assert.equal(p.schema[0].dateModified, '2026-12-22');
   assert.match(p.body, /jortt\.nl\/uitleg\/faq\/prijswijziging-jortt\/" rel="noopener"/);
   assert.match(p.body, /jortt\.nl\/boekhouder\/" rel="noopener"/);
 });
