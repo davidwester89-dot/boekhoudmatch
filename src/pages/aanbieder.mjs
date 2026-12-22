@@ -74,7 +74,7 @@ export const aanbiederPages = PAKKETTEN.map((a) => {
   const verdieping = (r.verdieping || []).map(([kop, html]) => `<h2>${esc(kop)}</h2>\n${vul(html).replace(/€ (?=\d)/g, '€&nbsp;')}`).join('\n');
   const bronnen = [...a.bronnen, ...(r.bronnen || [])];
   // Alleen deze twee pagina's. Bedragen komen uit pakketten.js. Geen partnerlink en geen andere aanbieder.
-  const naGratis = a.id === 'moneybird' ? `<p>Zoek je een pakket zonder maandprijs, zie <a href="/gratis-boekhoudprogramma/">gratis boekhoudprogramma</a>. Je externe bank koppelen kan vanaf Groei (${e2(pl('groei').prijs)} per maand; ${btwNoot(a)}). De stappen staan bij <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling per pakket</a>.</p>` : '';
+  const naGratis = a.id === 'moneybird' ? `<p>Zoek je een pakket zonder maandprijs, kijk dan bij <a href="/gratis-boekhoudprogramma/">gratis boekhoudprogramma</a>. Je externe bank koppelen kan vanaf Groei (${e2(pl('groei').prijs)} per maand; ${btwNoot(a)}). De stappen staan bij <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling per pakket</a>.</p>` : '';
   const naTabel = a.id === 'snelstart' ? `\n<p>Elk SnelStart-pakket in deze lijst heeft een bankkoppeling. De stappen voor de Rabobank staan bij <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling per pakket</a>.</p>` : '';
   const body = `
 <h1>${a.id === 'moneybird' ? 'Moneybird kosten: prijzen en pakketten (2026)' : `${esc(a.naam)}: prijzen en pakketten (2026)`}</h1>

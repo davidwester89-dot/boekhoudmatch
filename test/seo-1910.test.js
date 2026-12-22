@@ -67,8 +67,8 @@ test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankg
   assert.doesNotMatch(mb.title + mb.description, /niet meer gratis/);
   assert.match(mb.description, /Moneybird kost € 4,00 tot € 49,00 per maand; btw niet vermeld/);
   assert.doesNotMatch(mb.description, /excl\. btw|incl\. btw/);
-  assert.equal(mb.updated, '2026-12-21'); // 21-12 SEO op zoekvolume (H1, FAQ). Eerder 11-12 link naar vs-gids Netto vs Moneybird
-  assert.equal(mb.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-12-21');
+  assert.equal(mb.updated, '2026-12-22'); // taalronde 22-12; 21-12 SEO op zoekvolume (H1, FAQ). Eerder 11-12 link naar vs-gids Netto vs Moneybird
+  assert.equal(mb.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-12-22');
   assert.match(mb.body, /href="\/bankkoppeling-boekhoudprogramma\/">bankkoppeling in je boekhoudprogramma<\/a>/);
   assert.equal(mb.stamp.checked, '2026-10-10');
   assert.match(mb.body, /<h2>Is Moneybird nog gratis\?<\/h2>[\s\S]*<h2>In het kort<\/h2>/);
