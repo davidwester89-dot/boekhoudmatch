@@ -3,7 +3,7 @@ title: Factuur maken als zzp'er: eisen, voorbeeld en gratis tools
 seo_title: Factuur maken zzp: alle eisen, voorbeeld en gratis tools
 description: Factuur maken als zzp'er? Dit moet erop volgens de Belastingdienst, zo werkt het met de KOR of zonder KvK, en hier maak je gratis een factuur.
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 checked: 2026-12-21
 image: factuur-maken-zzp
 image_alt: Factuur maken als zzp'er: 11 verplichte gegevens, versturen uiterlijk de 15e van de maand erna, 7 jaar bewaren
@@ -81,7 +81,7 @@ Stuur je elke maand meer dan een handvol facturen, dan scheelt een boekhoudprogr
 
 ## Fouten die je beter voorkomt
 
-1. **Een gat in je nummering.** Sla geen nummers over en gebruik er geen twee keer een.
+1. **Een gat in je nummering.** Sla geen nummers over en gebruik elk nummer maar één keer.
 2. **Geen leverdatum.** De factuurdatum alleen is niet genoeg.
 3. **Te laat factureren.** Na de 15e van de volgende maand ben je te laat.
 4. **Niet bewaren.** Facturen horen bij je administratie; je bewaart ze 7 jaar. Meer bij [bewaarplicht administratie](/blog/bewaarplicht-administratie-zzp/).

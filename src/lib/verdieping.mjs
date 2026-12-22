@@ -5,7 +5,7 @@ export const VERDIEPING = {
   moneybird: {
     // Interne link naar de bankkoppelingsgids in 'Goed om te weten' (alinea over bank koppelen). Bodywijziging, L7-datum = pushdatum 2026-11-17.
     // 8-12: link naar /moneybird-vs-jortt/ onderaan (nieuwe vs-gids) = bodywijziging, L7-lift.
-    bijgewerkt: '2026-12-21', // 21-12: SEO op zoekvolume (GSC 90d: 'moneybird kosten', 'prijs', 'abonnement', 'is moneybird gratis'; Ahrefs NL >100): H1, title, meta, FAQ. Eerder 11-12: link naar /netto-vs-moneybird/.
+    bijgewerkt: '2026-12-22', // 22-12: taalronde. 21-12: SEO op zoekvolume (GSC 90d: 'moneybird kosten', 'prijs', 'abonnement', 'is moneybird gratis'; Ahrefs NL >100): H1, title, meta, FAQ. Eerder 11-12: link naar /netto-vs-moneybird/.
     // 21-12: FAQ op de zoekvragen uit GSC/Ahrefs. Bedragen via placeholders uit pakketten.js; prijzen en 'Bespaar € 36/72/96/12 per jaar' nagekeken op moneybird.nl/prijzen 21-12.
     faq: [
       ['Wat kost Moneybird per maand?', 'Moneybird kost van {{p:compact}} tot {{p:compleet}} per maand: Compact {{p:compact}}, Start {{p:start}}, Groei {{p:groei}} en Compleet {{p:compleet}}. Betaal je per jaar, dan is het {{pj:compact}}, {{pj:start}}, {{pj:groei}} of {{pj:compleet}} per maand. Het verschil zit vooral in het aantal verwerkte banktransacties: 5, 20, 50 of onbeperkt per maand.'],
