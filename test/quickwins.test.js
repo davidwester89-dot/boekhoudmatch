@@ -59,10 +59,10 @@ test('badge: echte datums, niets verzonnen', () => {
   }
 });
 
-test('aanbiederpagina: SoftwareApplication zonder ratings of reviews', () => {
+test('aanbiederpagina: Service (geen SoftwareApplication) zonder ratings of reviews', () => {
   for (const p of aanbiederPages) {
     const s = JSON.stringify(p.schema);
-    assert.match(s, /"@type":"SoftwareApplication"/);
+    assert.match(s, /"@type":"Service"/);
     assert.doesNotMatch(s, /aggregateRating|"review"/i);
   }
 });

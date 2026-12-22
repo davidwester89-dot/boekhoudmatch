@@ -207,9 +207,8 @@ export const ORG = {
 };
 export function webApp({ name, url, description }) {
   return {
-    '@context': 'https://schema.org', '@type': 'WebApplication', name, url, description,
-    applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: 'nl-NL', browserRequirements: 'Requires JavaScript',
-    isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, publisher: ORG,
+    '@context': 'https://schema.org', '@type': 'WebPage', name, url, description,
+    inLanguage: 'nl-NL', isAccessibleForFree: true, publisher: ORG,
   };
 }
 export function faqSchema(items) {

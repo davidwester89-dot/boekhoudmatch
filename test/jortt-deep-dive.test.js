@@ -43,7 +43,7 @@ test('Jortt deep-dive: interne links en FAQPage-schema zonder HTML', () => {
 
 test('Jortt deep-dive: bijwerkdatum = pushdatum (L7) in stamp en dateModified; extra bronnen onderaan', () => {
   assert.equal(p.updated, '2026-12-22'); // 22-12 AEO: FAQ pakketten; eerder 14-12 taalronde; eerder 11-12 link naar vs-gids e-Boekhouden vs Jortt
-  assert.equal(p.schema[0].dateModified, '2026-12-22');
+  assert.equal(p.schema[0].mainEntityOfPage.dateModified, '2026-12-22');
   assert.match(p.body, /jortt\.nl\/uitleg\/faq\/prijswijziging-jortt\/" rel="noopener"/);
   assert.match(p.body, /jortt\.nl\/boekhouder\/" rel="noopener"/);
 });

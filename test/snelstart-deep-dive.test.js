@@ -48,7 +48,7 @@ test('SnelStart deep-dive: FAQPage-schema zonder HTML, datums 2026-11-12', () =>
   assert.deepEqual(faq.mainEntity.map((q) => q.name), ['Kun je SnelStart gratis proberen?', 'Betaal je SnelStart per maand of per jaar?', 'Kan ik SnelStart zonder boekhouder gebruiken?']);
   for (const q of faq.mainEntity) assert.doesNotMatch(q.acceptedAnswer.text, /\{\{|<[a-z]/);
   assert.equal(p.updated, '2026-11-12');
-  assert.equal(p.schema[0].dateModified, '2026-11-12');
+  assert.equal(p.schema[0].mainEntityOfPage.dateModified, '2026-11-12');
 });
 
 test('SnelStart: title en meta van SEO (30-10), placeholders {{p:inorde}}/{{p:inzicht}} gerenderd', () => {

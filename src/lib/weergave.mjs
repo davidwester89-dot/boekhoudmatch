@@ -39,12 +39,12 @@ export const byId = Object.fromEntries(PAKKETTEN.map((a) => [a.id, a]));
 /** priceValidUntil = controledatum + 3 maanden (we controleren maandelijks). */
 export function geldigTot(iso) { const d = new Date(iso + 'T00:00:00Z'); d.setUTCMonth(d.getUTCMonth() + 3); return d.toISOString().slice(0, 10); }
 
-/** Schema.org SoftwareApplication met één Offer per pakket. Geen beoordelingen. */
-export function softwareSchema(a, url) {
+/** Schema.org Service met één Offer per pakket. Geen SoftwareApplication: die is zonder beoordelingen ongeldig bij Google. */
+export function softwareSchema(a, url, mod = checked(a)) {
   const c = checked(a);
   return {
-    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.naam, url: a.site, applicationCategory: 'BusinessApplication', applicationSubCategory: 'Boekhoudsoftware', operatingSystem: 'Web',
-    dateModified: c, ...(url ? { mainEntityOfPage: url } : {}),
+    '@context': 'https://schema.org', '@type': 'Service', name: a.naam, url: a.site, serviceType: 'Boekhoudsoftware',
+    ...(url ? { mainEntityOfPage: { '@type': 'WebPage', '@id': url, dateModified: mod } } : {}),
     offers: a.plannen.filter((p) => !p.opAanvraag).map((p) => ({ '@type': 'Offer', name: `${a.naam} ${p.naam}`, price: p.prijs.toFixed(2), priceCurrency: 'EUR', priceValidUntil: geldigTot(c), url: a.bronnen[0].url,
       priceSpecification: { '@type': 'UnitPriceSpecification', price: p.prijs.toFixed(2), priceCurrency: 'EUR', unitText: 'maand', ...(a.btwPrijzen === 'excl' ? { valueAddedTaxIncluded: false } : {}) } })),
   };

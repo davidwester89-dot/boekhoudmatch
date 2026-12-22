@@ -34,6 +34,7 @@ export function inline(s) {
 export function markdown(src) {
   const lines = src.replace(/\r\n/g, '\n').split('\n');
   const html = [];
+  const ids = new Map(); // dezelfde kop twee keer op een pagina (bijv. ook in de FAQ): tweede id krijgt -2
   let i = 0;
   const isBlockStart = (l) => /^(#{2,3}\s|[-*]\s|\d+\.\s|>\s?|\|)/.test(l);
   while (i < lines.length) {
@@ -42,7 +43,9 @@ export function markdown(src) {
     let m;
     if ((m = l.match(/^(#{2,3})\s+(.*)$/))) {
       const lvl = m[1].length;
-      const id = m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const basis = m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const n = (ids.get(basis) || 0) + 1; ids.set(basis, n);
+      const id = n > 1 ? `${basis}-${n}` : basis;
       html.push(`<h${lvl} id="${id}">${inline(m[2])}</h${lvl}>`); i++; continue;
     }
     if (/^[-*]\s/.test(l) || /^\d+\.\s/.test(l)) {
