@@ -1,9 +1,9 @@
 ---
 title: Boekhoudprogramma voor je webshop: koppelingen, btw en OSS
-seo_title: Boekhoudprogramma webshop: koppelingen, btw en OSS
-description: Welk boekhoudprogramma past bij je webshop? Koppelingen met Shopify en WooCommerce, btw en OSS bij verkoop in de EU, en waar je als zzp'er op let.
+seo_title: Boekhoudprogramma webshop: 8 met Shopify en WooCommerce
+description: Welk boekhoudprogramma voor je webshop? 8 van de 10 pakketten koppelen met Shopify en WooCommerce. Plus btw en OSS bij verkoop in de EU, en waar je op let.
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-22
 checked: 2026-11-16
 image: boekhoudprogramma-webshop
 image_alt: Boekhoudprogramma voor je webshop: 8 van de 10 pakketten noemen een koppeling met Shopify en WooCommerce, omzetdrempel van € 10.000 per jaar voor verkoop aan particulieren in de EU, OSS-melding 1 keer per kwartaal
@@ -98,5 +98,27 @@ Verkoop je alleen via Mollie-betaallinks of Plug & Pay, dan komt MoneyMonk ook i
 5. **Probeer het met echte bestellingen.** Heeft het pakket een proefperiode, koppel dan je shop en kijk of de verkopen goed binnenkomen.
 
 Twijfel je tussen een paar pakketten? Leg ze naast elkaar in [boekhoudprogramma's vergelijken](/boekhoudprogramma-vergelijken/), of doe de [boekhoudmatch](/boekhoudprogramma-kiezen/).
+
+## Veelgestelde vragen
+
+### Welk boekhoudprogramma koppelt met Shopify?
+
+Van de tien pakketten die we bekeken, noemen er acht een koppeling met Shopify: e-Boekhouden.nl, Moneybird, Jortt, SnelStart, Exact, Silvasoft, Rompslomp en Informer. Bij de meeste loopt die koppeling via een partner, die je vaak apart betaalt.
+
+### Welk boekhoudprogramma koppelt met WooCommerce?
+
+Dezelfde acht pakketten noemen ook een koppeling met WooCommerce. MoneyMonk en Tellow noemen er geen.
+
+### Wanneer reken ik buitenlandse btw in mijn webshop?
+
+Als je goederen verkoopt aan particulieren in andere EU-landen en die verkopen samen boven de € 10.000 per kalenderjaar komen. Vanaf dat moment reken je de btw van het land van je klant en kun je die aangeven via het eenloketsysteem (OSS).
+
+### Kan ik met Tellow een webshop bijhouden?
+
+Het helpcentrum van Tellow beschrijft alleen het handmatig verwerken van verkopen uit Mollie, bol en Shopify. Bij veel bestellingen per maand kost dat veel tijd; een pakket met een webshopkoppeling scheelt dan werk.
+
+### Moet ik de koppeling apart betalen?
+
+Vaak wel. Loopt de koppeling via een partner zoals Webwinkelfacturen.nl, Combidesk of S for Software, dan rekent die partner er meestal zelf voor. Tel die kosten op bij de prijs van het pakket.
 
 **Ook van ons:** begin je net met verkopen? Op ShopMatch lees je [wat een webshop beginnen kost](https://shopmatch.nl/webshop-beginnen-kosten/).
