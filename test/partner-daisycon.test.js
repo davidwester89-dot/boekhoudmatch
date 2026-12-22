@@ -79,9 +79,9 @@ test('kiezen 2026-11-24 (Informer-bronlink in standaarduitslag); vergelijken 202
   const kiezen = (await import('../src/pages/kiezen.mjs')).default;
   const vergelijken = (await import('../src/pages/vergelijken.mjs')).default;
   // 1-12: neutrale bronlinks Tellow/MoneyMonk/Rompslomp/Silvasoft in de uitslag (laag op Golf 1) tillen kiezen naar de pushdag.
-  assert.equal(kiezen.updated, '2026-12-17'); // 17-12 Awin weg. // 15-12 Netto in partnerzin FAQ. Eerder partners eerst (2-12)
-  assert.equal(kiezen.stamp.updated, '2026-12-17');
-  assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebApplication').dateModified, '2026-12-17');
+  assert.equal(kiezen.updated, '2026-12-22'); // 22-12 AEO: twee FAQ's. Eerder 17-12 Awin weg. // 15-12 Netto in partnerzin FAQ. Eerder partners eerst (2-12)
+  assert.equal(kiezen.stamp.updated, '2026-12-22');
+  assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebApplication').dateModified, '2026-12-22');
   assert.equal(vergelijken.updated, '2026-12-17'); // 17-12 e-Boekhouden geen partner meer. 15-12 Netto in partnerzin FAQ. Eerder 14-12 taalronde (FAQ volgorde). Eerder 11-12 vs-gids e-Boekhouden vs Jortt. Eerder: 8-12 link naar vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag 3-12
   const kSrc = readFileSync('src/pages/kiezen.mjs', 'utf8');
   const vSrc = readFileSync('src/pages/vergelijken.mjs', 'utf8');

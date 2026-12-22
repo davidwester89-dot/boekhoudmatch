@@ -3,7 +3,7 @@ title: Aangifte inkomstenbelasting 2026: wat je boekhoudprogramma doet
 seo_title: Aangifte inkomstenbelasting zzp: welk boekhoudprogramma?
 description: Welk boekhoudprogramma helpt bij je aangifte inkomstenbelasting over 2026? Rapport, controle of indienen per pakket, plus de cijfers en je eindejaarscheck.
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-22
 checked: 2026-11-30
 image: aangifte-inkomstenbelasting-boekhoudprogramma
 image_alt: Aangifte inkomstenbelasting 2026 voor zzp'ers: zelfstandigenaftrek € 1.200, urencriterium 1.225 uur per jaar, aangifte meestal vóór 1 mei 2027
@@ -89,6 +89,10 @@ Hoe netter je boekjaar 2026 eindigt, hoe sneller je aangifte straks gaat.
 6. **Kijk naar je voorlopige aanslag.** Wijkt je winst flink af, pas hem dan aan. Lees [voorlopige aanslag als zzp'er](/blog/voorlopige-aanslag-zzp/).
 
 ## Veelgestelde vragen
+
+### Welk boekhoudprogramma doet mijn inkomstenbelasting voor me?
+
+Tellow Compleet komt het dichtst in de buurt: een boekhouder checkt je aangifte inkomstenbelasting en dient hem in, zakelijk en privé. Wil je de aangifte zelf doen maar wel zekerheid, kijk dan naar Jortt ZZP, MKB of Plus. Jortt loopt je jaarafsluiting na op 32 punten en maakt het rapport dat je overneemt.
 
 ### Kan een boekhoudprogramma mijn aangifte inkomstenbelasting indienen?
 
