@@ -77,7 +77,7 @@ test('aanbiederpagina Informer/Exact: bronlink zonder btn/sponsored/partnernoot;
     assert.equal(p.stamp.updated, '2026-11-18');
     assert.equal(p.stamp.checked, checked(byId[id]));
     assert.notEqual(p.stamp.checked, '2026-11-18');
-    assert.equal(p.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, '2026-11-18');
+    assert.equal(p.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, '2026-11-18');
   }
 });
 
@@ -93,7 +93,7 @@ test('aanbiederpagina Tellow/MoneyMonk/Rompslomp/Silvasoft: bronlink zonder btn/
     assert.equal(html.split(NOOT_HTML).length - 1, 0, id);
     assert.equal(p.updated, revisieDatum(p.path, '2026-11-24'));
     assert.equal(p.stamp.updated, revisieDatum(p.path, '2026-11-24'));
-    assert.equal(p.schema.find((s) => s['@type'] === 'SoftwareApplication').dateModified, revisieDatum(p.path, '2026-11-24'));
+    assert.equal(p.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, revisieDatum(p.path, '2026-11-24'));
   }
 });
 

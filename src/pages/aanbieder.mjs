@@ -116,6 +116,6 @@ ${matchCta('bottom', { tekst: `Twijfel je over ${r.kort}? Doe de match` })}
     path, title: a.id === 'moneybird' || titel.length <= 60 ? titel : `${r.kort} prijzen 2026 | BoekhoudMatch`, ogTitle: a.id === 'moneybird' ? `${a.naam}: prijzen en pakketten` : (r.title || `${a.naam}: prijzen en pakketten`), og: existsSync(`src/assets/og/vendor-${r.slug}.png`) ? `vendor-${r.slug}` : 'vergelijken',
     description,
     crumb: r.kort, parents: [['/boekhoudprogramma-vergelijken/', 'Vergelijken']], navPath: '/boekhoudprogramma-vergelijken/', updated: mod, stamp: { checked: c, updated: mod },
-    body, schema: [{ ...softwareSchema(a, SITE.domain + path), dateModified: mod }, ...(faq.length ? [faqSchema(faq)] : [])],
+    body, schema: [softwareSchema(a, SITE.domain + path, mod), ...(faq.length ? [faqSchema(faq)] : [])],
   };
 });

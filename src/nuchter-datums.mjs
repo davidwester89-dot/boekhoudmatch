@@ -47,5 +47,5 @@ export function nuchterDatum(p) {
   if (p.full && !hasUpdated) body = body.replace(/<\/h1>/, `$&<p class="stamp">Laatst bijgewerkt <time datetime="${UPD}">${DATUM}</time></p>`);
   return { ...p, body, updated: UPD, lastmod: UPD, stamp: { ...p.stamp, updated: UPD },
     ...(p.article ? { article: { ...p.article, updated: UPD } } : {}),
-    ...(p.schema ? { schema: p.schema.map((x) => ('dateModified' in x ? { ...x, dateModified: UPD } : x)) } : {}) };
+    ...(p.schema ? { schema: p.schema.map((x) => ('dateModified' in x ? { ...x, dateModified: UPD } : x.mainEntityOfPage?.dateModified ? { ...x, mainEntityOfPage: { ...x.mainEntityOfPage, dateModified: UPD } } : x)) } : {}) };
 }
