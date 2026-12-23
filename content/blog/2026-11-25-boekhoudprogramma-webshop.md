@@ -3,7 +3,7 @@ title: Boekhoudprogramma voor je webshop: koppelingen, btw en OSS
 seo_title: Boekhoudprogramma webshop: 8 met Shopify en WooCommerce
 description: Welk boekhoudprogramma voor je webshop? 8 van de 10 pakketten koppelen met Shopify en WooCommerce. Plus btw en OSS bij verkoop in de EU, en waar je op let.
 date: 2026-11-25
-updated: 2026-12-22
+updated: 2026-12-23
 checked: 2026-11-16
 image: boekhoudprogramma-webshop
 image_alt: Boekhoudprogramma voor je webshop: 8 van de 10 pakketten noemen een koppeling met Shopify en WooCommerce, omzetdrempel van € 10.000 per jaar voor verkoop aan particulieren in de EU, OSS-melding 1 keer per kwartaal
@@ -58,7 +58,7 @@ We hebben voor tien boekhoudprogramma's op hun eigen site, helpcentrum of app st
 "Ja" betekent dat de aanbieder de koppeling op de eigen site, in het helpcentrum of in de app store noemt. Dat zegt niet wie de koppeling bouwt. Bij veel pakketten loopt de koppeling via een partner:
 
 - **Moneybird:** webshopkoppelingen via partners, onder meer Combidesk en Webwinkelfacturen.nl. Mollie ook direct.
-- **Jortt:** deels via Webwinkelfacturen.nl. De koppeling rekent de partner, niet Jortt. Webshoporders verwerken vraagt bij Jortt een MKB- of Plus-abonnement.
+- **Jortt:** deels via Webwinkelfacturen.nl. Voor de koppeling betaal je de partner, niet Jortt. Webshoporders verwerken vraagt bij Jortt een MKB- of Plus-abonnement.
 - **SnelStart:** de meeste koppelingen via partners, zoals S for Software en Webwinkelfacturen.nl.
 - **Rompslomp en Informer:** webshopkoppelingen via Webwinkelfacturen.nl.
 - **Exact:** apps van partners in de Exact Online App Store.
@@ -75,7 +75,7 @@ Verkoop je vanuit Nederland goederen aan particulieren in andere EU-landen, en r
 - **Boven de € 10.000:** je rekent de btw van het EU-land waar de goederen naartoe gaan. Kom je in de loop van het jaar over de drempel, dan doe je dat vanaf dat moment.
 - **Weer terug naar Nederlandse btw** mag pas als je omzet een heel kalenderjaar € 10.000 of lager was, vanaf 1 januari daarna.
 
-De buitenlandse btw kun je aangeven via de Unieregeling van het eenloketsysteem, ook wel One Stop Shop of OSS. Je doet dan 1 melding per kwartaal voor alle EU-landen samen en betaalt in één keer. De melding moet binnen zijn op de laatste dag van de maand na het kwartaal. Je aanmelden doe je via Mijn Belastingdienst Zakelijk. Je gewone btw-aangifte voor je Nederlandse omzet blijft daarnaast bestaan.
+De buitenlandse btw kun je aangeven via de Unieregeling van het eenloketsysteem, ook wel One Stop Shop of OSS. Je doet dan 1 melding per kwartaal voor alle EU-landen samen en betaalt in één keer. De melding moet binnen zijn op de laatste dag van de maand na het kwartaal. Aanmelden doe je via Mijn Belastingdienst Zakelijk. Je gewone btw-aangifte voor je Nederlandse omzet blijft daarnaast bestaan.
 
 Voor je boekhouding betekent dit: je pakket moet per verkoop het juiste btw-tarief kunnen vastleggen, en je wilt per land kunnen zien wat je hebt verkocht. Hoe de gewone aangifte vanuit een pakket werkt, lees je in [btw-aangifte met een boekhoudprogramma](/btw-aangifte-boekhoudprogramma/). Een bedrag met en zonder btw uitrekenen doe je met [btw berekenen](/btw-berekenen/).
 
@@ -92,8 +92,8 @@ Verkoop je alleen via Mollie-betaallinks of Plug & Pay, dan komt MoneyMonk ook i
 ## Zo kies je
 
 1. **Kijk welk platform je gebruikt.** Shopify, WooCommerce, Lightspeed of bol? Zoek in de tabel welke pakketten daar een koppeling voor noemen.
-2. **Check wie de koppeling levert.** Loopt het via een partner, reken die kosten dan mee.
-3. **Tel je EU-omzet.** Verkoop je aan particulieren in andere EU-landen, houd de drempel van € 10.000 bij. Ga je erover, dan heb je btw-tarieven per land en een overzicht voor de OSS-melding nodig.
+2. **Check wie de koppeling levert.** Loopt die via een partner, reken die kosten dan mee.
+3. **Tel je EU-omzet.** Verkoop je aan particulieren in andere EU-landen, houd dan de drempel van € 10.000 bij. Ga je erover, dan heb je btw-tarieven per land en een overzicht voor de OSS-melding nodig.
 4. **Kijk naar je betaalprovider.** Komt je geld via Mollie binnen, dan scheelt een directe koppeling veel afletterwerk.
 5. **Probeer het met echte bestellingen.** Heeft het pakket een proefperiode, koppel dan je shop en kijk of de verkopen goed binnenkomen.
 

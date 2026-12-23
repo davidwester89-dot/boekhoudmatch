@@ -3,7 +3,7 @@ title: Btw-aangifte doen als zzp'er: stappenplan en deadline Q3
 seo_title: Btw-aangifte doen als zzp'er: stappenplan Q3 2026
 description: Zo doe je als zzp'er je btw-aangifte over Q3 2026: uiterlijk 31 oktober binnen, welke rubrieken je invult, hoe je betaalt en wat je doet bij een fout.
 date: 2026-10-15
-updated: 2026-11-24
+updated: 2026-12-23
 checked: 2026-10-15
 image: btw-aangifte-doen-zzp
 image_alt: Stappenplan btw-aangifte doen als zzp'er: omzet optellen, voorbelasting optellen, rubrieken 1a en 5b invullen, versturen en betalen vóór 31 oktober 2026
@@ -106,7 +106,7 @@ Had je dit kwartaal geen omzet? Dan doe je toch aangifte: een **nihilaangifte** 
 
 Een boekhoudprogramma houdt de btw per kwartaal voor je bij en zet de aangifte klaar. Bij het ene pakket dien je direct in, bij het andere neem je de bedragen over in Mijn Belastingdienst Zakelijk. Per aanbieder zie je hoe dat zit in onze gids [btw-aangifte vanuit je boekhoudprogramma](/btw-aangifte-boekhoudprogramma/) en in de [vergelijking van boekhoudprogramma's](/boekhoudprogramma-vergelijken/). Liever een kort advies? Doe de [boekhoudmatch](/boekhoudprogramma-kiezen/).
 
-Wil je vooruitkijken: e-facturatie en digitale btw-rapportage komen eraan. Lees daarover [de verplichte e-factuur in 2030](/blog/verplichte-e-factuur-2030/).
+Wil je vooruitkijken: e-facturatie en digitale btw-rapportage komen eraan. Lees daarover meer in [de verplichte e-factuur in 2030](/blog/verplichte-e-factuur-2030/).
 
 ## Veelgestelde vragen
 
