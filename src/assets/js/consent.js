@@ -126,6 +126,17 @@ if (consent.enabled) {
       fetch("https://klikteller.matchteller.workers.dev/", { method: "POST", body: body, keepalive: true, credentials: "omit", mode: "no-cors", headers: { "Content-Type": "text/plain" } }).catch(function () {});
     } catch (err) {}
   }
+  // Cookieloze bezoekteller (25-12): één telling per paginaweergave (site, pagina, soort bron, apparaattype). Geen cookies, geen IP, geen ID.
+  // Eigen bezoeken (?intern=1) en geautomatiseerde browsers tellen niet mee.
+  (function ktBezoek() {
+    try {
+      if (localStorage.getItem("bm_intern") === "1" || navigator.webdriver) return;
+      var w = window.innerWidth || 1200, grof = window.matchMedia && matchMedia("(pointer: coarse)").matches;
+      var app = w < 768 ? "mobiel" : (grof && w < 1280 ? "tablet" : "desktop");
+      var body = JSON.stringify({ s: "bm", p: location.pathname, b: ktBron, d: app });
+      fetch("https://klikteller.matchteller.workers.dev/bezoek", { method: "POST", body: body, keepalive: true, credentials: "omit", mode: "no-cors", headers: { "Content-Type": "text/plain" } }).catch(function () {});
+    } catch (err) {}
+  })();
   document.addEventListener('click', (e) => {
     // Knoppen naar de match buiten de uitslag (aanbieder- en blogpagina's, sticky knop): match_cta met cta_type. De uitslag op de matchpagina telt kiezen.js zelf.
     const m = e.target.closest('a[data-cta][href^="/boekhoudprogramma-kiezen/"]');
