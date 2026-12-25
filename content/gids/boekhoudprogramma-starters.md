@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma starters 2026: kortingen en tips
 description: Net begonnen als zzp'er? Welk boekhoudprogramma past, welke starterskortingen er zijn en wat je vanaf dag één bijhoudt. Met prijs, bron en datum.
 crumb: Boekhoudprogramma starters
 published: 2026-10-10
-updated: 2026-12-22
+updated: 2026-12-25
 vendors: eboekhouden, moneymonk, informer, rompslomp
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
@@ -32,7 +32,7 @@ Verwacht je een omzet onder de € 20.000 per jaar, kijk dan ook naar de kleineo
 Deze kortingen staan op de sites van de aanbieders. Let op de voorwaarden.
 
 - **e-Boekhouden**: starters 15 maanden gratis. Daarna ZZP voor {{p:eboekhouden/zzp}} per maand, met een grens van 240 boekingen per jaar.
-- **MoneyMonk**: MoneyMonk geeft je 15 maanden gratis als je onlangs bent ingeschreven bij de KVK. Daarna Basis ({{p:moneymonk/basis}}, tot € 20.000 omzet en 20 banktransacties per maand) of hoger.
+- **MoneyMonk**: 15 maanden gratis als je onlangs bent ingeschreven bij de KVK. Daarna Basis ({{p:moneymonk/basis}}, tot € 20.000 omzet en 20 banktransacties per maand) of hoger.
 - **Informer**: KVK-inschrijving maximaal 6 maanden oud? Dan 12 maanden gratis. ZZP Basis kost daarna {{p:informer/zzp-basis}} per maand.
 
 Een korting van 15 maanden is veel waard. Maar reken ook uit wat het pakket daarna kost bij jouw volume. Een pakket dat na de korting te klein is, moet je alsnog upgraden of verlaten.
