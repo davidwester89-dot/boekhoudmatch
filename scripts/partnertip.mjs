@@ -26,7 +26,7 @@ const T = {
   nettoBtw: ['netto', `Netto vult je btw-aangifte in terwijl je werkt. Jij controleert en dient in. Starter kost ${N}, met een automatische bankkoppeling.`],
   nettoBon: ['netto', `Bij Netto stuur je bonnen in via WhatsApp of e-mail. Starter kost ${N}, met een automatische bankkoppeling.`],
   nettoIb: ['netto', `Netto schat het hele jaar door hoeveel inkomstenbelasting je moet betalen. Starter kost ${N}, met een automatische bankkoppeling.`],
-  jorttIb: ['jortt', `Bij Jortt ZZP zit een gecontroleerde aangifte inkomstenbelasting in de prijs: ${JZ}, voor eenmanszaken.`],
+  jorttIb: ['jortt', `Jortt ZZP kost ${JZ}, met een automatische bankkoppeling en een gecontroleerde btw-aangifte en jaarafsluiting. Het pakket is voor eenmanszaken.`],
   jorttMkb: ['jortt', `Jortt MKB kost ${JM}, met onbeperkt facturen, een automatische bankkoppeling en de btw-aangifte.`],
   jorttVereniging: ['jortt', `Jortt verwijst verenigingen en stichtingen naar het pakket MKB. Dat kost ${JM}, met onbeperkt facturen en een automatische bankkoppeling.`],
   jorttShop: ['jortt', `Jortt koppelt met onder meer Shopify, WooCommerce en bol. Daarvoor heb je het pakket MKB nodig: ${JM}.`],
