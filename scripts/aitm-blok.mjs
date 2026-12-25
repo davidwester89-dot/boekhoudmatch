@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// AI Tool Match-blok (keuze Dave 7-12-2026, €300k-kaart): op de vijf pagina's met de meeste GSC-vertoningen (28 dagen tot 7-12)
-// staat één blok met een voorbeeld uit de praktijk en één knop naar aitoolmatch.nl. utm_source=bm laat de klikteller (site atm,
+// ToolMatch-blok (keuze Dave 7-12-2026, €300k-kaart): op de vijf pagina's met de meeste GSC-vertoningen (28 dagen tot 7-12)
+// staat één blok met een voorbeeld uit de praktijk en één knop naar toolmatch.nl. utm_source=bm laat de klikteller (site atm,
 // kolom bron = utm-bm) zien hoeveel bezoekers dit oplevert; meten op 20-12. Draait na de build: node scripts/aitm-blok.mjs dist
 // Plek: vóór de veelgestelde vragen, anders vóór de bronnen, anders onderaan vóór "Fout gezien?". Idempotent.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -13,7 +13,7 @@ const T = {
   "doel": "/gratis-ai-tool-proberen/",
   "kop": "Offertes en klantmails sneller met AI",
   "tekst": "Een AI-tool op maat zet je offertes, betalingsherinneringen en antwoorden op klantmails klaar, met jouw prijzen en in jouw toon. Jij controleert en verstuurt. Vaste prijs vanaf € 99 per maand, en je probeert eerst gratis een demo.",
-  "knop": "Probeer gratis een demo bij AI Tool Match"
+  "knop": "Probeer gratis een demo bij ToolMatch"
  }
 };
 export const AITM_PAGINAS = {
@@ -28,9 +28,9 @@ const slug = (pad) => pad.replace(/^\/|\/$/g, '').replace(/[^a-z0-9]+/gi, '-').t
 
 export function aitmBlok(pad) {
   const t = T[AITM_PAGINAS[pad]];
-  const url = `https://aitoolmatch.nl${t.doel}?utm_source=${BRON}&amp;utm_medium=zustersite&amp;utm_content=${slug(pad)}`;
+  const url = `https://toolmatch.nl${t.doel}?utm_source=${BRON}&amp;utm_medium=zustersite&amp;utm_content=${slug(pad)}`;
   return `<aside class="aitm" aria-labelledby="aitm-kop"><h2 id="aitm-kop">${t.kop}</h2><p>${t.tekst}</p>` +
-    `<a class="btn" href="${url}" target="_blank" rel="noopener" data-vendor="AI Tool Match" data-pos="aitm-blok" data-cta="aitm">${t.knop}</a></aside>\n`;
+    `<a class="btn" href="${url}" target="_blank" rel="noopener" data-vendor="ToolMatch" data-pos="aitm-blok" data-cta="aitm">${t.knop}</a></aside>\n`;
 }
 
 const CSS = '<style id="aitm-css">.aitm{margin:2rem 0;padding:1.25rem 1.4rem;border:1px solid rgba(127,127,127,.35);border-radius:12px}.aitm h2{margin-top:0}.aitm p{margin:.5rem 0 1rem}</style>';
@@ -60,5 +60,5 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (!existsSync(f)) throw new Error(`aitm-blok: ${f} bestaat niet`);
     writeFileSync(f, plaatsBlok(readFileSync(f, 'utf8'), pad));
   }
-  console.log(`AI Tool Match-blok op ${Object.keys(AITM_PAGINAS).length} pagina's`);
+  console.log(`ToolMatch-blok op ${Object.keys(AITM_PAGINAS).length} pagina's`);
 }

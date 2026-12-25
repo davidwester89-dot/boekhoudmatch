@@ -6,7 +6,7 @@ import { networkFor } from '../src/network.mjs';
 const VERWACHT = [
   ['https://shopmatch.nl/', 'Webshopplatform kiezen'],
   ['https://kassamatch.nl/', 'Kassasysteem kiezen'],
-  ['https://toolmatch.nl/', 'AI-tools kiezen'],
+  ['https://aitoolmatch.nl/', 'AI-tools kiezen'],
   ['https://matchcheck.nl/', 'Alle vergelijkers'],
 ];
 
