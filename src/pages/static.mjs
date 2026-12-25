@@ -349,7 +349,7 @@ const gaHtml = `
 <p>Je mag ons vragen welke gegevens we over je hebben, of die laten aanpassen of verwijderen. Mail ons daarvoor. Ben je het niet eens met hoe we met je gegevens omgaan, dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl/" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>`;
 
 // Datum van de laatste inhoudelijke wijziging van /privacy/ (los van SITE.updated): stempel, "Bijgewerkt op", dateModified en lastmod.
-export const PRIVACY_UPDATED = '2026-12-17'; // 17-12: Awin weg uit partnerlinks. // 3-12 stijlregel Google-cookies (L7)
+export const PRIVACY_UPDATED = '2026-12-25'; // 25-12: bezoekteller. // 17-12: Awin weg uit partnerlinks. // 3-12 stijlregel Google-cookies (L7)
 
 export const privacy = {
   path: '/privacy/',
@@ -377,7 +377,7 @@ ${GA_ID ? gaHtml : '<h2 id="cookies">Cookies</h2>\n<p>We plaatsen op dit moment 
 <p>De site draait op GitHub Pages (GitHub, Inc.). GitHub verwerkt technische gegevens zoals je IP-adres om de site te tonen en te beveiligen; zie de <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">privacyverklaring van GitHub</a>. Wij ontvangen via GitHub geen bezoekersgegevens.</p>
 <h2>Partnerlinks</h2>
 <p>Partnerlinks worden bij de knoppen vermeld. Klik je erop, dan ga je via het affiliatenetwerk Daisycon naar de aanbieder. Daisycon plaatst op zijn eigen domein een cookie en geeft een klik-ID door aan de aanbieder, om vast te leggen dat je via BoekhoudMatch kwam. Sluit je iets af, dan kunnen wij daardoor een vergoeding krijgen. Daisycon is zelf verantwoordelijk voor die gegevens; zie het <a href="https://daisycon.com/en/legal-information/privacy-policy/" rel="noopener">privacybeleid van Daisycon</a>. De partnerlink naar Netto gaat rechtstreeks naar nettoapp.nl met de code ref=boekhoudmatch in de link; Netto legt zelf vast dat je via BoekhoudMatch kwam.</p>
-<p><strong>Klikteller.</strong> Klik je op een link naar een aanbieder, dan tellen we die klik anoniem: alleen de datum, de pagina en de aanbieder. We zetten daarvoor niets in je browser en gebruiken geen IP-adres of ander kenmerk van jou, dus dit gebeurt ook zonder toestemming. Grond: gerechtvaardigd belang (artikel 6 lid 1 sub f AVG), namelijk weten welke vergelijkingen bezoekers echt verder helpen. De telling loopt via Cloudflare (Cloudflare, Inc. doet mee aan het EU-US Data Privacy Framework). Cloudflare ziet technisch je IP-adres om het verzoek af te handelen, maar wij ontvangen en bewaren het niet.</p>
+<p><strong>Klik- en bezoekteller.</strong> We tellen anoniem hoe vaak een pagina bekeken wordt en hoe vaak er op een link naar een aanbieder geklikt wordt: alleen het moment, de pagina, de aanbieder en de aangeklikte link, de soort bron (bijvoorbeeld Google), het soort apparaat en het land. We zetten daarvoor niets in je browser en gebruiken geen IP-adres of ander kenmerk van jou, dus dit gebeurt ook zonder toestemming. Grond: gerechtvaardigd belang (artikel 6 lid 1 sub f AVG), namelijk weten welke vergelijkingen bezoekers echt verder helpen. De telling loopt via Cloudflare (Cloudflare, Inc. doet mee aan het EU-US Data Privacy Framework). Cloudflare ziet technisch je IP-adres om het verzoek af te handelen, maar wij ontvangen en bewaren het niet.</p>
 <h2>Contact</h2>
 <p>Vragen? Mail naar <a href="mailto:${SITE.email}">${SITE.email}</a>.</p>
 <p>Bijgewerkt op ${fmtDate(PRIVACY_UPDATED)}.</p>

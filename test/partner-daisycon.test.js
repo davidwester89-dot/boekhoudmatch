@@ -60,11 +60,11 @@ test('over en privacy noemen Daisycon en Netto, geen Awin meer, geen "nu niet"',
 });
 
 test('privacy: eigen datum (PRIVACY_UPDATED) voor "Bijgewerkt op" en lastmod; SITE.updated ongewijzigd', () => {
-  assert.equal(PRIVACY_UPDATED, '2026-12-17'); // 17-12 Awin weg. 15-12 Netto-partnerzin. Eerder 3-12 stijlregel Google-cookies
+  assert.equal(PRIVACY_UPDATED, '2026-12-25'); // 25-12 bezoekteller. 17-12 Awin weg. 15-12 Netto-partnerzin. Eerder 3-12 stijlregel Google-cookies
   assert.equal(privacy.updated, PRIVACY_UPDATED);
   assert.equal(privacy.stamp.updated, PRIVACY_UPDATED);
   assert.equal(privacy.schema[0].dateModified, PRIVACY_UPDATED);
-  assert.match(privacy.body, /Bijgewerkt op 17 december 2026\./);
+  assert.match(privacy.body, /Bijgewerkt op 25 december 2026\./);
   assert.equal(SITE.updated, '2026-10-10');
   assert.match(readFileSync('src/pages/static.mjs', 'utf8'), /fmtDate\(PRIVACY_UPDATED\)/);
 });
