@@ -40,7 +40,7 @@ details.menu>*:last-child{margin-bottom:0}
 @media(max-width:374px){header.site .wrap{gap:8px}.logo{font-size:1.1rem;gap:8px}.logo svg{width:30px;height:30px}details.menu summary{width:48px;padding:0;justify-content:center}details.menu .menu-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 main{padding:20px 0 56px}
 .crumbs{font-size:1rem;color:var(--muted);margin:4px 0 10px}.crumbs a{color:var(--muted)}
-h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.2;letter-spacing:-.02em;color:var(--ink)}h3{font-weight:700}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.2;letter-spacing:-.02em;color:var(--ink)}h3{font-weight:700}h1,h2,h3{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:18 6 6}
 h1{font-size:clamp(1.85rem,5.2vw,2.75rem);margin:.15em 0 .35em}
 h2{font-size:clamp(1.3rem,3.4vw,1.6rem);margin:2.2em 0 .6em}h3{font-size:1.12rem;margin:1.3em 0 .4em}
 p{margin:0 0 1em}
