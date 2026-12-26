@@ -82,7 +82,7 @@ test('kiezen 2026-11-24 (Informer-bronlink in standaarduitslag); vergelijken 202
   assert.equal(kiezen.updated, '2026-12-22'); // 22-12 AEO: twee FAQ's. Eerder 17-12 Awin weg. // 15-12 Netto in partnerzin FAQ. Eerder partners eerst (2-12)
   assert.equal(kiezen.stamp.updated, '2026-12-22');
   assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebPage').dateModified, '2026-12-22');
-  assert.equal(vergelijken.updated, '2026-12-17'); // 17-12 e-Boekhouden geen partner meer. 15-12 Netto in partnerzin FAQ. Eerder 14-12 taalronde (FAQ volgorde). Eerder 11-12 vs-gids e-Boekhouden vs Jortt. Eerder: 8-12 link naar vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag 3-12
+  assert.equal(vergelijken.updated, '2026-12-26'); // 26-12 FAQ mkb. Eerder 17-12 e-Boekhouden geen partner meer. 15-12 Netto in partnerzin FAQ. Eerder 14-12 taalronde (FAQ volgorde). Eerder 11-12 vs-gids e-Boekhouden vs Jortt. Eerder: 8-12 link naar vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag 3-12
   const kSrc = readFileSync('src/pages/kiezen.mjs', 'utf8');
   const vSrc = readFileSync('src/pages/vergelijken.mjs', 'utf8');
   assert.match(kSrc, /affiliatenetwerk Daisycon, of rechtstreeks via het partnerprogramma van Netto/);
