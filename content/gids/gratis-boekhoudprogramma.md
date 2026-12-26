@@ -4,7 +4,7 @@ seo_title: Gratis boekhoudprogramma zzp 2026 (en de grenzen)
 description: Welke boekhoudprogramma's zijn gratis, en wat zijn de grenzen? Gratis pakketten, starterskortingen en proefperiodes op een rij, met bron en datum.
 crumb: Gratis boekhoudprogramma
 published: 2026-10-10
-updated: 2026-12-24
+updated: 2026-12-26
 vendors: tellow, rompslomp, jortt, netto, eboekhouden, moneymonk
 related:
 - Boekhoudprogramma voor starters | /boekhoudprogramma-starters/
@@ -33,7 +33,7 @@ Wat dat in de praktijk betekent:
 - **Netto Gratis** heeft 5 facturen per maand, offertes, uitgaven en bonnen, maar geen bankkoppeling. De btw-aangifte zie je alleen als voorproefje; de volledige aangifte zit in Starter ({{p:netto/starter}}), die je 30 dagen gratis kunt proberen. Lees [Netto vs Moneybird](/netto-vs-moneybird/).
 - **Jortt Starter** is bewust geen boekhouding: je kunt er facturen en offertes mee maken en uren bijhouden, maar geen btw-aangifte doen. Het is een factuurprogramma.
 
-Voor wie heel weinig facturen stuurt, kan een gratis pakket genoeg zijn. Voor een gewone zzp'er met elke maand een paar klanten is de grens snel bereikt.
+Voor wie heel weinig facturen stuurt, kan een gratis pakket genoeg zijn. Voor een gewone zzp'er met elke maand een paar klanten is de grens snel bereikt. Zoek je iets voor een stichting of vereniging? Zie [gratis boekhoudprogramma voor een stichting](/boekhoudprogramma-vereniging/).
 
 ## 2. Starterskortingen
 

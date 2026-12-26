@@ -1,10 +1,10 @@
 ---
 title: Boekhoudprogramma voor een vereniging of stichting (2026)
-seo_title: Boekhoudprogramma vereniging 2026: vergelijk de opties
-description: Penningmeester van een vereniging of stichting? Welke boekhoudprogramma's een verenigingspakket hebben, wat het kost en waar je op let. Met bron en datum.
+seo_title: Boekhoudprogramma vereniging of stichting: ook gratis
+description: Boekhoudprogramma voor je vereniging of stichting: gratis voor een ANBI bij Informer, vanaf € 9,50 per maand bij e-Boekhouden. Vergelijk de prijzen.
 crumb: Boekhoudprogramma vereniging
 published: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-26
 checked: 2026-12-01
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
@@ -18,6 +18,15 @@ sources:
 - Jortt: prijs | https://www.jortt.nl/prijs/
 ---
 Ben je penningmeester van een vereniging of stichting? Dan wil je contributie innen, leden bijhouden en de cijfers netjes klaarzetten voor de kascommissie en de ALV. Van de {{n:aanbieders}} aanbieders die we vergelijken, hebben e-Boekhouden.nl en Informer een eigen pakket voor verenigingen en stichtingen. Jortt noemt de vereniging en stichting en verwijst dan naar MKB.
+
+## Gratis boekhoudprogramma voor een stichting of vereniging
+
+Gratis kan in twee situaties:
+
+- **Je stichting heeft de ANBI-status:** dan is Informer Non-Profit Ambitie gratis. Normaal kost dat pakket € 23 per maand.
+- **Je vereniging of stichting is net opgericht:** dan boekhoud je bij e-Boekhouden.nl gratis tot 15 maanden na de inschrijving bij de KVK. Daarna betaal je vanaf € 9,50 per maand voor Boekhouden.
+
+Een kleine stichting zonder ANBI-status is dus na de startperiode het goedkoopst uit met e-Boekhouden.nl Boekhouden: € 9,50 × 12 = € 114 per jaar. Bij Informer kost Non-Profit Start € 15 × 12 = € 180 per jaar, met maximaal 30 bankbetalingen per maand.
 
 ## Wat heeft een vereniging nodig?
 
@@ -62,7 +71,7 @@ Een ANBI moet elk jaar de financiële cijfers publiceren in een vast format van 
 
 Jortt zegt gemaakt te zijn voor ondernemers van zzp'er tot bv, stichting en vereniging. Voor een stichting of andere rechtsvorm dan een eenmanszaak verwijst de prijspagina naar MKB ({{p:jortt/mkb}}, exclusief btw). Automatisch incasseren bij je leden zit in Plus. Een ledenadministratie of verenigingsprijs noemt Jortt niet.
 
-## Welke past bij jouw vereniging?
+## Welke past bij jouw vereniging of stichting?
 
 - **Veel leden en contributie per incasso:** kijk eerst naar e-Boekhouden.nl: dat heeft een ledenadministratie met contributie-incasso. Informer en Jortt noemen die niet op hun pagina.
 - **Stichting met ANBI-status:** Informer is dan gratis.
@@ -84,6 +93,10 @@ Bij e-Boekhouden.nl kost Boekhouden € 9,50 per maand en Boekhouden + Leden €
 ### Is er een gratis boekhoudprogramma voor een stichting?
 
 Informer is gratis voor stichtingen met de ANBI-status. Een nieuw opgerichte vereniging of stichting boekhoudt bij e-Boekhouden.nl gratis tot 15 maanden na de inschrijving bij de KVK.
+
+### Welke ledenadministratie past bij een stichting of vereniging?
+
+Bij e-Boekhouden.nl kost alleen Ledenadministratie € 8,50 per maand, met onbeperkt leden en contributie innen via incasso. Boekhouding en volledige ledenadministratie samen kosten € 18,00 per maand. Informer en Jortt noemen geen ledenadministratie.
 
 ### Kan de kascommissie meekijken?
 
