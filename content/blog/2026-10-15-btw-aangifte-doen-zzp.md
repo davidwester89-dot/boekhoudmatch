@@ -1,12 +1,12 @@
 ---
-title: Btw-aangifte doen als zzp'er: stappenplan en deadline Q3
-seo_title: Btw-aangifte doen als zzp'er: stappenplan Q3 2026
-description: Zo doe je als zzp'er je btw-aangifte over Q3 2026: uiterlijk 31 oktober binnen, welke rubrieken je invult, hoe je betaalt en wat je doet bij een fout.
+title: Btw-aangifte doen als zzp'er: stappenplan en deadline Q4
+seo_title: Btw-aangifte doen als zzp'er: stappenplan Q4 2026
+description: Zo doe je als zzp'er je btw-aangifte over Q4 2026: uiterlijk 31 januari binnen, welke rubrieken je invult, hoe je betaalt en wat je doet bij een fout.
 date: 2026-10-15
-updated: 2026-12-23
-checked: 2026-10-15
+updated: 2026-12-26
+checked: 2026-12-26
 image: btw-aangifte-doen-zzp
-image_alt: Stappenplan btw-aangifte doen als zzp'er: omzet optellen, voorbelasting optellen, rubrieken 1a en 5b invullen, versturen en betalen vóór 31 oktober 2026
+image_alt: Stappenplan btw-aangifte doen als zzp'er: omzet optellen, voorbelasting optellen, rubrieken 1a en 5b invullen, versturen en betalen vóór 31 januari 2027
 tools: /btw-berekenen/, /boekhoudprogramma-vergelijken/, /boekhoudprogramma-kiezen/
 sources:
 - Belastingdienst: Wanneer moeten mijn btw-aangifte en mijn betaling binnen zijn? | https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-aangifte-en-betaaldatums
@@ -16,9 +16,9 @@ sources:
 - Belastingdienst: Btw-aangifte doen en betalen | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/btw_aangifte_doen_en_betalen/
 - Ondernemersplein: Btw-aangifte doen | https://ondernemersplein.overheid.nl/geldzaken-en-belastingen/omzetbelasting-btw/btw-aangifte-doen/
 ---
-De meeste zzp'ers doen per kwartaal btw-aangifte. Je aangifte over het derde kwartaal van 2026 (juli tot en met september) moet uiterlijk **31 oktober 2026** binnen zijn, en je betaling ook. Hieronder staat hoe je dat in vijf stappen regelt.
+De meeste zzp'ers doen per kwartaal btw-aangifte. Je aangifte over het vierde kwartaal van 2026 (oktober tot en met december) moet uiterlijk **31 januari 2027** binnen zijn, en je betaling ook. Hieronder staat hoe je dat in vijf stappen regelt.
 
-> **Kort gezegd:** aangifte én betaling over Q3 moeten uiterlijk 31 oktober 2026 binnen zijn. Dat is een zaterdag, dus regel het eerder.
+> **Kort gezegd:** aangifte én betaling over Q4 moeten uiterlijk 31 januari 2027 binnen zijn. Dat is een zondag, dus regel het eerder.
 >
 > Je vult in Mijn Belastingdienst Zakelijk je omzet en btw in (rubriek 1a bij 21%) en trekt je voorbelasting af (rubriek 5b).
 >
@@ -30,17 +30,17 @@ De Belastingdienst geeft per tijdvak één datum waarop aangifte en betaling bin
 
 | Tijdvak | Aangifte en betaling binnen op |
 |---|---|
-| 3e kwartaal 2026 | 31 oktober 2026 |
 | 4e kwartaal 2026 | 31 januari 2027 |
-| Maand september 2026 | 31 oktober 2026 |
+| Maand december 2026 | 31 januari 2027 |
 | Jaaraangifte 2026 | 31 maart 2027 |
+| 1e kwartaal 2027 | 30 april 2027 |
 
 Let op twee dingen:
 
 - **De betaling telt op de dag dat het geld bij de Belastingdienst is bijgeschreven.** De Belastingdienst vraagt rekening te houden met enkele dagen verwerkingstijd van je bank.
-- **31 oktober 2026 valt op een zaterdag** en 31 januari 2027 op een zondag. Zorg dat je aangifte en betaling er ruim vóór het weekend zijn, bijvoorbeeld uiterlijk vrijdag 30 oktober.
+- **31 januari 2027 valt op een zondag.** Zorg dat je aangifte en betaling er vóór het weekend zijn, dus uiterlijk vrijdag 29 januari.
 
-Werk je met boekhoudsoftware, dan kun je de aangifte insturen vanaf de 24e van de laatste maand van het tijdvak. Voor Q3 was dat 24 september; je kunt nu dus al versturen.
+Werk je met boekhoudsoftware, dan kun je de aangifte insturen vanaf de 24e van de laatste maand van het tijdvak. Voor Q4 is dat 24 december. Verstuur je aangifte pas als het kwartaal voorbij is en al je facturen en bonnen tot en met 31 december erin staan.
 
 ## Wat heb je nodig?
 
@@ -110,9 +110,9 @@ Wil je vooruitkijken: e-facturatie en digitale btw-rapportage komen eraan. Lees 
 
 ## Veelgestelde vragen
 
-### Wanneer moet mijn btw-aangifte over het derde kwartaal binnen zijn?
+### Wanneer moet mijn btw-aangifte over het vierde kwartaal binnen zijn?
 
-Uiterlijk 31 oktober 2026, aangifte én betaling. Die dag is een zaterdag, dus regel het eerder.
+Uiterlijk 31 januari 2027, aangifte én betaling. Die dag is een zondag, dus regel het uiterlijk vrijdag 29 januari.
 
 ### Moet ik aangifte doen als ik geen omzet had?
 
