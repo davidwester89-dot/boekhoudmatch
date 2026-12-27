@@ -39,7 +39,7 @@ export const SITE = {
   lang: 'nl',
   showSlots: process.env.SHOW_SLOTS !== '0', // partnerplekken alleen zichtbaar in een lokale preview
   updated: '2026-10-10',
-  theme: '#b44d22',
+  theme: '#ffffff',
 };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -72,7 +72,7 @@ export const ICONS = {
 };
 
 const NAV = [
-  ['/boekhoudprogramma-kiezen/', 'Start de match', 'nav-cta'],
+  ['/boekhoudprogramma-kiezen/', 'Match'],
   ['/boekhoudprogramma-vergelijken/', 'Vergelijken'],
   ['/gidsen/', 'Gidsen'],
   ['/zzp-netto-inkomen/', 'Netto-inkomen'],
@@ -85,8 +85,12 @@ const NAV = [
 // Desktop: menu in de header. Mobiel (<900px): knop 'Menu' (details/summary, werkt zonder JavaScript) met alle links.
 const navLinks = (navPath) => NAV.map(([h, t, c]) => `<a href="${h}"${c ? ` class="${c}"` : ''}${navPath.startsWith(h) ? ' aria-current="page"' : ''}>${esc(t)}</a>`).join('');
 
-const CSS = readFileSync(new URL('./assets/css/style.css', import.meta.url), 'utf8')
+// style.css is de basis, apple.css (27-12-2026) legt de rustige stijl eroverheen, home.css staat alleen op de homepage.
+const leesCss = (...namen) => namen.map((n) => readFileSync(new URL(`./assets/css/${n}.css`, import.meta.url), 'utf8')).join('\n')
   .replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '').replace(/\s*([{};:,>])\s*/g, '$1').replace(/;}/g, '}');
+
+const CSS = leesCss('style', 'apple');
+const CSS_HOME = leesCss('home');
 
 export function slot(id, what) {
   if (!SITE.showSlots) return '';
@@ -132,8 +136,8 @@ ${p.article ? `<meta property="article:published_time" content="${p.article.date
 <meta name="theme-color" content="${SITE.theme}">
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="BoekhoudMatch blog" href="/blog/feed.xml">
-<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
-<style>${CSS}</style>
+<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<style>${CSS}${p.path === '/' ? CSS_HOME : ''}</style>
 ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`).join('\n')}
 </head>
 <body${bodyCls ? ` class="${bodyCls}"` : ''}${GA_ID ? ` data-ga="${GA_ID}"` : ''}>
@@ -142,13 +146,17 @@ ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(
 <header class="site"><div class="wrap">
 <a class="logo" href="/" aria-label="${SITE.name}, naar de homepage">${LOGO}<span>Boekhoud<b>Match</b></span></a>
 <nav class="main" aria-label="Hoofdmenu">${navLinks(navPath)}</nav>
+${p.path === '/boekhoudprogramma-kiezen/' ? '' : '<a class="btn kop-match" href="/boekhoudprogramma-kiezen/" data-cta="kop">Start de match</a>'}
 <details class="menu"><summary><span class="burger" aria-hidden="true"></span><span class="menu-txt">Menu</span></summary><nav aria-label="Hoofdmenu">${navLinks(navPath)}</nav></details>
 </div></header>
-<main id="inhoud"><div class="wrap">
+${p.full ? `<main id="inhoud" class="full">
+${p.body}
+${foutGezien(url)}
+</main>` : `<main id="inhoud"><div class="wrap">
 ${crumbs}
 ${withStamp(p.body, p.stamp).replace('{{related}}', relatedPosts(p.path))}
 ${foutGezien(url)}
-</div></main>
+</div></main>`}
 <footer class="site"><div class="wrap">
 <div class="cols">
 <div><a class="logo" href="/">${LOGO}<span>Boekhoud<b>Match</b></span></a><p>Eerlijke hulp bij boekhouding en belasting voor zzp'ers.</p></div>

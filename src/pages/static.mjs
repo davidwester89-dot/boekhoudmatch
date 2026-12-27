@@ -1,37 +1,17 @@
-import { SITE, GA_ID, esc, field, slot, sourceList, webApp, fmtDate, more, ORG, ICONS, FOUNDER, METHODE_LIJST, volgendeStap } from '../layout.mjs';
+import { SITE, GA_ID, esc, field, slot, sourceList, webApp, fmtDate, more, ORG, FOUNDER, METHODE_LIJST, volgendeStap } from '../layout.mjs';
 import { AUTEUR } from '../auteurs.mjs';
 import { SOURCES, IB2026, BTW, CHECKED } from '../lib/constants.js';
 import { PAKKETTEN, CHECKED as PCHECKED } from '../lib/pakketten.js';
-import { REDACTIE, vendorHref } from '../lib/aanbieders.js';
-import { match, VRAGEN, prijsLabel } from '../lib/match.js';
-import { situaties } from '../lib/situaties.mjs';
 import { btwVanExcl } from '../lib/btw.js';
 import { euro2 } from '../lib/format.js';
-import { HERO_ART } from '../hero-art.mjs';
-import { uitgaand, NOOT_HTML } from '../lib/partnerlinks.js';
-import { PTAG } from '../lib/weergave.mjs';
+import { homeBody, N_AANB, N_PAK } from '../home.mjs';
 
-// Knop per situatie (design-review 2-12-2026). Partnerlink: knop naar de aanbieder. Geen partnerlink: zelfde knop naar onze eigen
-// aanbiederpagina (merken in NEUTRALE_BRONNEN krijgen geen uitgaande CTA). Zelfde stijl voor iedereen; de keuze zelf leest dit nooit.
-function sitActie(a) {
-  const u = uitgaand(a), rev = vendorHref(a.id);
-  if (!u.partner) return `<span class="sit-act"><a class="btn" href="${rev}" data-pos="home_situatie">Bekijk ${esc(a.naam)}</a></span>`;
-  return `<span class="sit-act"><a class="btn" href="${esc(u.href)}" target="_blank" rel="${u.rel}" data-vendor="${esc(a.naam)}" data-pos="home_situatie" data-cta="visit">Bekijk ${esc(a.naam)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a><a class="sit-why" href="${rev}">Waarom deze?<span class="sr-only"> ${esc(a.naam)}</span></a></span>`;
-}
 // Uitkomst bij de standaardinvoer (€ 100 excl., 21%) al in de HTML, zodat er bij laden niets verspringt (zelfde opbouw als js/btw.js).
 const BTW0 = btwVanExcl(100, 0.21);
 const BTW0_ROWS = [['Exclusief btw', euro2(BTW0.excl)], ['Btw 21%', euro2(BTW0.btw)], ['Inclusief btw', euro2(BTW0.incl), 'total']].map(([l, v, c]) => `<tr${c ? ` class="${c}"` : ''}><td>${l}</td><td>${v}</td></tr>`).join('');
 
 const nl = (x, d = 2) => new Intl.NumberFormat('nl-NL', { minimumFractionDigits: d, maximumFractionDigits: d }).format(x);
 const pc = (x) => nl(x * 100, 2).replace(/,00$/, '') + '%';
-const tool = (href, icon, title) => `<a class="tool" href="${href}"><span class="ico">${ICONS[icon]}</span>${title}</a>`;
-
-const N_AANB = PAKKETTEN.length;
-const N_PAK = PAKKETTEN.reduce((n, a) => n + a.plannen.length, 0);
-const LAATSTE_CONTROLE = PAKKETTEN.map((a) => a.gecontroleerd || PCHECKED).sort()[0]; // oudste controledatum = eerlijkste claim
-export const STATS = { N_AANB, N_PAK, LAATSTE_CONTROLE };
-const e2 = (x) => '€ ' + x.toFixed(2).replace('.', ',');
-
 // Drie voorbeeldprofielen: de uitkomst komt uit dezelfde match-functie als de tool (bij elke build opnieuw berekend).
 export const VOORBEELDEN = [
   { id: 'starter', titel: 'Starter', wie: 'Eenmanszaak, tot 2 facturen en 5 bonnen per maand, budget tot € 10.', a: { rechtsvorm: 'eenmanszaak', facturen: 2, uitgaven: 5, btw: 'plichtig', bank: 'maakt-niet-uit', ib: 'zelf', extra: [], budget: 10 } },
@@ -39,141 +19,18 @@ export const VOORBEELDEN = [
   { id: 'groei', titel: 'Groeiende eenmanszaak', wie: 'Eenmanszaak, tot 25 facturen en 50 uitgaven per maand, met offertes, btw-aangifte, bankkoppeling en hulp bij de aangifte, budget tot € 50.', a: { rechtsvorm: 'eenmanszaak', facturen: 25, uitgaven: 50, btw: 'plichtig', bank: 'auto', ib: 'hulp', extra: ['offertes'], budget: 50 } },
 ];
 export const matchUrl = (a) => '/boekhoudprogramma-kiezen/?' + new URLSearchParams({ rechtsvorm: a.rechtsvorm, facturen: a.facturen, uitgaven: a.uitgaven, btw: a.btw, bank: a.bank, offertes: a.extra.includes('offertes') ? '1' : '0', uren: a.extra.includes('uren') ? '1' : '0', ib: a.ib, budget: a.budget === Infinity ? 'geen' : String(a.budget) }).toString();
-function voorbeeld(v) {
-  const top = match(PAKKETTEN, v.a).filter((r) => r.past).slice(0, 3);
-  return `<article class="card example"><h3>${esc(v.titel)}</h3><p class="sub">${esc(v.wie)}</p><ol class="top">${top.map((r) => `<li><strong>${esc(r.naam)} ${esc(r.planNaam)}</strong> <span class="price">${prijsLabel(r)}${r.toeslagen?.length ? ` <small>(incl. ${esc(r.toeslagen.join(', '))})</small>` : ''}</span></li>`).join('')}</ol><a href="${esc(matchUrl(v.a))}" rel="nofollow">Bekijk deze match →</a></article>`;
-}
-const logoImg = (a) => { const r = REDACTIE[a.id]; return r.logo ? `<img src="/logos/${r.logo}.webp" width="120" height="36" alt="${esc(a.naam)}" loading="lazy" decoding="async">` : `<span class="wordmark">${esc(r.kort)}</span>`; };
-export function logoTile(a, href) {
-  const r = REDACTIE[a.id];
-  const inner = r.logo ? `<img src="/logos/${r.logo}.webp" width="160" height="48" alt="${esc(a.naam)}" loading="lazy" decoding="async">` : `<span class="wordmark">${esc(r.kort)}</span>`;
-  return `<a class="logo-tile" href="${href}" title="${esc(a.naam)}">${inner}</a>`;
-}
-
-// Conversie-voorbeeld (design-review 2-12-2026). Kaarten per situatie en een overzichtstabel. Volgorde = vaste regel of prijs,
-// nooit partnerstatus. Partnerlink alleen waar goedgekeurd; anders dezelfde knop naar onze eigen aanbiederpagina.
-const btwJa = (p) => p.btwAangifte === 'direct' || p.btwAangifte === 'ja';
-const bankJa = (p) => p.bank === 'auto' || p.bank === 'auto-extra';
-function punten(p) {
-  const l = [];
-  if (p.ib === 'inclusief') l.push('Boekhouder doet je btw- en IB-aangifte');
-  if (btwJa(p) && p.ib !== 'inclusief') l.push('Btw-aangifte vanuit het pakket');
-  if (bankJa(p)) l.push('Automatische bankkoppeling');
-  if (p.uren === true) l.push('Urenregistratie');
-  l.push(p.facturen == null || p.facturen === Infinity ? 'Onbeperkt facturen' : `Tot ${p.facturen} facturen per maand`);
-  return l.slice(0, 3);
-}
-function knopVoor(a, pos) {
-  const u = uitgaand(a), rev = vendorHref(a.id), kort = REDACTIE[a.id].kort || a.naam;
-  if (!u.partner) return `<a class="btn" href="${rev}" data-pos="${pos}">Bekijk ${esc(kort)}</a>`;
-  return `<a class="btn" href="${esc(u.href)}" target="_blank" rel="${u.rel}" data-vendor="${esc(a.naam)}" data-pos="${pos}" data-cta="visit">Bekijk ${esc(kort)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opent in een nieuw tabblad)</span></a>`;
-}
-function pickCard(x) {
-  const { a, p, prijs } = x.top;
-  return `<article class="pick"><p class="pick-badge">${esc(x.titel)}</p>${uitgaand(a).partner ? PTAG : ''}<div class="pick-logo">${logoImg(a)}</div><h3 class="pick-name">${esc(a.naam)} ${esc(p.naam)}</h3><p class="pick-price">${p.opAanvraag ? '<b>Op aanvraag</b>' : `<b>${e2(prijs)}</b> p/m`}</p><ul class="pick-pts">${punten(p).map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p class="pick-rule">${esc(x.regel)}</p><div class="pick-act">${knopVoor(a, 'home_pick')}<a class="pick-why" href="${vendorHref(a.id)}">Waarom deze?<span class="sr-only"> ${esc(a.naam)}</span></a></div></article>`;
-}
-function overzichtTabel() {
-  // Per aanbieder het goedkoopste pakket waarmee je zelf boekhoudt én btw-aangifte doet; kolommen gaan over dát pakket.
-  const rijen = PAKKETTEN.map((a) => {
-    const kand = a.plannen.filter((p) => p.boekhouding !== false && !p.viaBoekhouder && btwJa(p)).sort((x, y) => x.prijs - y.prijs);
-    const p = kand[0] || [...a.plannen].sort((x, y) => x.prijs - y.prijs)[0];
-    return { a, p, vanaf: p.prijs, btw: btwJa(p), bank: bankJa(p), proef: REDACTIE[a.id].proef };
-  }).sort((x, y) => uitgaand(y.a).partner - uitgaand(x.a).partner || x.vanaf - y.vanaf || x.a.naam.localeCompare(y.a.naam, 'nl'));
-  const ja = '<span class="ok">Ja</span>', nee = '<span class="no">Nee</span>';
-  return `<div class="table-wrap ov-wrap"><table class="data ov"><thead><tr><th scope="col">Aanbieder</th><th scope="col">Instappakket met btw-aangifte</th><th scope="col">Bankkoppeling</th><th scope="col">Gratis proberen</th><th scope="col"><span class="sr-only">Naar aanbieder</span></th></tr></thead><tbody>
-${rijen.map((r) => `<tr><th scope="row"><a class="ov-logo" href="${vendorHref(r.a.id)}">${logoImg(r.a)}</a>${uitgaand(r.a).partner ? PTAG : ''}</th><td data-l="Vanaf (met btw-aangifte)"><b>${r.vanaf === 0 ? 'Gratis' : e2(r.vanaf) + ' p/m'}</b><span class="ov-plan">${esc(r.p.naam)}</span></td><td data-l="Bankkoppeling">${r.bank ? ja : nee}</td><td data-l="Gratis proberen">${Number(r.proef) > 0 ? `${r.proef} dagen` : '–'}</td><td class="ov-act">${knopVoor(r.a, 'home_tabel')}</td></tr>`).join('\n')}
-</tbody></table></div>${rijen.some((r) => uitgaand(r.a).partner) ? NOOT_HTML : ''}`;
-}
-
+// Homepage: opbouw en tekst in src/home.mjs.
+const HOME_UPD = '2026-12-27'; // nieuwe opbouw en stijl
 export const home = {
   path: '/',
   title: 'Boekhoudprogramma zzp: welk pakket past? | BoekhoudMatch',
   ogTitle: 'BoekhoudMatch: welk boekhoudprogramma past bij jouw zzp-bedrijf?',
   description: `Welk boekhoudprogramma past bij jouw zzp-bedrijf? 8 vragen, ${N_PAK} pakketten van ${N_AANB} aanbieders, met prijs, limiet en bron. Gratis, zonder account.`,
   og: 'home',
-  // 14-12 taalronde: situatieregel 'Beste instap' verduidelijkt (bodywijziging).
-  updated: '2026-12-14',
-  stamp: { updated: '2026-12-14' },
-  schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Boekhoudprogramma zzp: welk pakket past?', url: SITE.domain + '/', dateModified: '2026-12-14', inLanguage: 'nl-NL' }],
-  body: `
-<section class="hero sec">
-<div class="hero-txt">
-<p class="h1-brand">Boekhoud<b>Match</b>.nl</p>
-<h1 class="tagline">Boekhoudprogramma kiezen als zzp'er? Gewoon. Zonder gedoe.</h1>
-<p class="lead">Welk boekhoudprogramma past bij jouw zzp-bedrijf? Beantwoord 8 vragen en zie wat bij je past en wat het kost.</p>
-<div class="actions"><a class="btn" href="/boekhoudprogramma-kiezen/">Start de match</a><a class="btn ghost" href="/boekhoudprogramma-vergelijken/">Vergelijk alle ${N_PAK} pakketten</a></div>
-</div>
-<div class="hero-side">
-${HERO_ART}
-<div class="hero-q">
-<p class="hero-q-step">Vraag 1 van 8</p>
-<p class="hero-q-title" id="hq">Wat is je rechtsvorm?</p>
-<div class="hero-q-opts" role="group" aria-labelledby="hq">${VRAGEN.rechtsvorm.map(([v, l]) => `<a class="choice" href="/boekhoudprogramma-kiezen/?rechtsvorm=${v}" rel="nofollow">${esc(l)}<span aria-hidden="true">→</span></a>`).join('')}</div>
-<p class="hero-q-foot">Daarna nog 7 korte vragen. Gratis, zonder account.</p>
-</div>
-</div>
-<ul class="trustbar">
-<li>${ICONS.kalender}<span>Prijzen gecontroleerd op <time datetime="${LAATSTE_CONTROLE}">${fmtDate(LAATSTE_CONTROLE)}</time></span></li>
-<li>${ICONS.bron}<span>Bron bij elke prijs</span></li>
-<li>${ICONS.schild}<span>Match altijd onafhankelijk</span></li>
-<li>${ICONS.gratis}<span>Gratis, zonder account</span></li>
-</ul>
-</section>
-
-<section class="sec picks-sec" aria-labelledby="h-picks">
-<h2 id="h-picks">Beste keuze per situatie</h2>
-<p class="sub">Per situatie bepaalt een vaste regel op prijs en functies de keuze, uit de prijspagina's van de aanbieders.</p>
-<div class="picks">
-${[...situaties().filter((x) => x.top && uitgaand(x.top.a).partner), ...situaties().filter((x) => x.top && !uitgaand(x.top.a).partner)].map((x) => pickCard(x)).join('\n')}
-</div>${situaties().some((x) => x.top && uitgaand(x.top.a).partner) ? NOOT_HTML : ''}
-<p class="picks-more"><a href="/boekhoudprogramma-kiezen/">Jouw situatie is anders? Doe de match in 2 minuten →</a></p>
-<p>Wil je weten wat een pakket per maand kost? Bekijk bijvoorbeeld de <a href="/jortt/">Jortt kosten</a> per pakket. Heb je een bv? Lees dan welk <a href="/boekhoudprogramma-bv/">boekhoudpakket voor een bv</a> je nodig hebt.</p>
-</section>
-
-<div class="sec">
-<section class="logobar" aria-labelledby="h-aanb">
-<h2 id="h-aanb">Deze ${N_AANB} aanbieders vergelijken we</h2>
-<div class="logos">${[...PAKKETTEN].sort((x, y) => x.naam.localeCompare(y.naam, 'nl')).map((a) => logoTile(a, vendorHref(a.id))).join('')}</div>
-</section>
-</div>
-
-<section class="sec tint" aria-labelledby="h-overzicht">
-<h2 id="h-overzicht">Alle ${N_AANB} aanbieders in één oogopslag</h2>
-<p class="sub">Per aanbieder het goedkoopste pakket waarmee je zelf boekhoudt en btw-aangifte doet. Partners eerst, daarna op prijs. Prijzen van de aanbieder zelf, gecontroleerd op <time datetime="${LAATSTE_CONTROLE}">${fmtDate(LAATSTE_CONTROLE)}</time>.</p>
-${overzichtTabel()}
-<p><a href="/boekhoudprogramma-vergelijken/">Boekhoudpakketten vergelijken: alle ${N_PAK} met limieten en functies →</a></p>
-<a class="vid-teaser" href="/boekhoudprogramma-kiezen/"><img src="/video/boekhoudprogramma-kiezen-480-v2.webp" width="480" height="270" loading="lazy" decoding="async" alt="Stilstaand beeld uit de video: vraag 1 van de match, met een afspeelknop"><span><strong>Video: zo werkt de match in 1 minuut</strong><span>Bekijk hoe je met een paar vragen je boekhoudprogramma kiest →</span></span></a>
-</section>
-
-
-
-<section class="band method-band sec">
-<h2>Zo vergelijken we</h2>
-<ol class="steps">
-<li><strong>Prijs van de aanbieder zelf.</strong> We halen elke prijs van de prijspagina van de aanbieder en linken naar die bron.</li>
-<li><strong>Periodiek gecontroleerd.</strong> Bij elk pakket staat de datum van de laatste controle.</li>
-<li><strong>De match is eerlijk.</strong> Eerst wat past, dan je budget, dan de prijs. In overzichten staan partners bovenaan, met de tag Partner.</li>
-</ol>
-<p class="author">Door ${AUTEUR} · <a href="/boekhoudprogramma-kiezen/#methode">Hoe de match werkt</a></p>
-</section>
-
-<section class="sec tint">
-<h2>Rekentools voor zzp'ers</h2>
-<div class="toolrow">
-${tool('/zzp-netto-inkomen/', 'netto', 'Netto-inkomen')}
-${tool('/zzp-uurtarief/', 'uur', 'Uurtarief')}
-${tool('/btw-berekenen/', 'btw', 'Btw berekenen')}
-${tool('/offerte-factuur-maken/', 'factuur', 'Offerte en factuur')}
-</div>
-</section>
-
-<section class="sec">
-{{latest}}
-</section>
-
-<section class="sec band-sec">
-<div class="cta-band"><div><h2>Welk boekhoudprogramma past bij jou?</h2><p>8 korte vragen, gratis en zonder account.</p></div><a class="btn" href="/boekhoudprogramma-kiezen/" data-cta="home_band">Start de match</a></div>
-</section>`,
+  updated: HOME_UPD,
+  schema: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Boekhoudprogramma zzp: welk pakket past?', url: SITE.domain + '/', dateModified: HOME_UPD, inLanguage: 'nl-NL' }],
+  full: true, noCta: true, scripts: ['/js/home.js'],
+  body: homeBody({ bijgewerkt: HOME_UPD }),
   // Organization en WebSite staan op elke pagina (layout.mjs, siteGraph).
 };
 

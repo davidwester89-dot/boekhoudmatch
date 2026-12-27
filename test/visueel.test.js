@@ -23,17 +23,14 @@ test('quiz: budget "maakt niet uit" is budget=geen, nooit Infinity in een URL', 
   assert.doesNotMatch(home.body, /Infinity/);
 });
 
-test('homepage: volgorde hero (vraag 1), trustbar, situaties, logobalk, overzicht, methode, tools', () => {
-  // Conversie-design 2-12-2026: keuzes per situatie direct na de hero, daarna logobalk en overzichtstabel.
-  const idx = ['class="hero-q"', 'class="trustbar"', 'Beste keuze per situatie', 'class="logobar"', 'class="data ov"', 'Zo vergelijken we', 'class="toolrow"', '{{latest}}'].map((x) => home.body.indexOf(x));
-  idx.forEach((i) => assert.ok(i > 0));
+test('homepage: volgorde kop, match, situaties, prijs, netto, methode, rekentools, gidsen, ToolMatch, slot', () => {
+  // Apple-stijl 27-12-2026: de match staat op de homepage zelf, direct na de kop. Daarna de keuzes per situatie en de prijslijst met partners.
+  const idx = ['<h1', 'id="match"', 'id="keuzes"', 'id="prijs"', 'hs-terra" id="netto"', 'Zo vergelijken we', 'Zelf rekenen', '<h2>Gidsen', '{{latest}}', 'id="aitm-kop"', 'data-cta="home_band"'].map((x) => home.body.indexOf(x));
+  idx.forEach((i, k) => assert.ok(i > 0 || k === 0, `deel ${k} ontbreekt`));
   assert.deepEqual([...idx].sort((a, b) => a - b), idx);
-  assert.equal((home.body.match(/<li>/g) || []).length >= 4, true);
-  assert.equal((home.body.split('class="trustbar"')[1].split('</ul>')[0].match(/<li>/g) || []).length, 4);
-  assert.match(home.body, /Door \{\{AUTEUR\}\}/); assert.doesNotMatch(home.body, /Redactie/);
+  assert.match(home.body, /<p class="author">Door \{\{AUTEUR\}\}\. Bijgewerkt op <time datetime="2026-12-27">/); assert.doesNotMatch(home.body, /Redactie/);
   assert.doesNotMatch(home.body, /Dave|<img[^>]*(foto|portret)/i);
   assert.doesNotMatch(home.body, /★|sterren|\/10\b|#1/);
-  assert.match(home.body, /href="\/boekhoudprogramma-kiezen\/\?rechtsvorm=eenmanszaak"/);
 });
 
 test('aanbiederpagina: pakketkaarten met uitklapper, geen brede tabel', () => {
