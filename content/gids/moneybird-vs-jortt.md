@@ -4,7 +4,7 @@ seo_title: Moneybird vs Jortt 2026: prijs en verschillen
 description: Moneybird of Jortt? Prijzen, limieten, bankkoppeling, btw- en IB-aangifte naast elkaar, met de uitkomst van de match in drie situaties.
 crumb: Moneybird vs Jortt
 published: 2026-12-08
-updated: 2026-12-14
+updated: 2026-12-27
 vendors: moneybird, jortt
 related:
 - Moneybird: prijzen en pakketten | /moneybird/
@@ -65,7 +65,7 @@ Twijfel je, doe dan de match met je eigen aantallen. Die rekent alle {{n:pakkett
 
 Om te beginnen wel: Moneybird Start kost {{p:moneybird/start}} en Jortt ZZP {{p:jortt/zzp}}. Wil je je bank automatisch koppelen, dan is Jortt ZZP goedkoper, want bij Moneybird kan dat pas vanaf Groei ({{p:moneybird/groei}}).
 
-### Kan ik met Jortt een vof of bv boekhouden?
+### Kan ik met Jortt de boekhouding van een vof of bv doen?
 
 Ja, maar niet met Jortt ZZP. Dat pakket is alleen voor een eenmanszaak. Voor een vof of bv kies je Jortt MKB ({{p:jortt/mkb}}) of Plus ({{p:jortt/plus}}).
 
