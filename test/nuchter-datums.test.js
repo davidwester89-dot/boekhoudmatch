@@ -7,7 +7,7 @@ import { join } from 'node:path';
 // npm test draait bestanden parallel; een eigen bouwmap voorkomt races met ronde2.test.js.
 const fixture = mkdtempSync(join(tmpdir(), 'bm-nuchter-datums-'));
 after(() => rmSync(fixture, { recursive: true, force: true }));
-for (const file of ['build.mjs', 'package.json', 'src', 'content']) cpSync(file, join(fixture, file), { recursive: true });
+for (const file of ['build.mjs', 'package.json', 'src', 'content', 'scripts']) cpSync(file, join(fixture, file), { recursive: true });
 execSync('node build.mjs', { cwd: fixture, stdio: 'ignore', env: { ...process.env, BUILD_DATE: process.env.BUILD_DATE || '2026-11-24', PUSH_DATE: process.env.PUSH_DATE || '2026-11-24', SHOW_SLOTS: process.env.SHOW_SLOTS ?? '0' } });
 const dateFields = (h) => ({ visible: h.match(/(?:bijgewerkt|Updated)\s*(?:op\s*)?:?\s*<time[^>]*datetime="([^"]+)"/i)?.[1], ld: [...h.matchAll(/"dateModified"\s*:\s*"([^"]+)"/g)].map((m) => m[1]), og: [] });
 const readSitemap = (out) => new Map([...readFileSync(out+'/sitemap.xml','utf8').matchAll(/<loc>https?:\/\/[^/]+([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)].map((m)=>[m[1],m[2]]));

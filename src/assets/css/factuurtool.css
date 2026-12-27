@@ -1,0 +1,27 @@
+/* Factuurtool in de stijl van de site (alleen het bedieningsdeel; het A4-document zelf blijft zoals het is). build.mjs zet dit na de eigen stijl van de tool. */
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(/fonts/inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500 700;font-display:swap;src:url(/fonts/inter-600.woff2) format("woff2")}
+@media screen{
+body{background:#f5f5f7}
+.app-bar,.editor{font-family:Inter,system-ui,sans-serif;color:#1d1d1f}
+.app-bar{background:#fff;border-bottom:1px solid #d9d9de}
+.brand-mark{background:#b44d22;color:#fff;font-family:inherit;font-size:13px;font-weight:600;letter-spacing:0}
+.brand strong{font-weight:600}.brand span{color:#6e6e73;opacity:1}
+.seg{background:#f5f5f7}.seg button{color:#1d1d1f}.seg button.on{color:#1d1d1f;box-shadow:0 1px 4px rgba(0,0,0,.14)}
+.app-actions button,.btn,.btn-sm{border:0;border-radius:99px;background:#f8e6dd;color:#8f3812;font-weight:600;font-family:inherit}
+.app-actions button{padding:9px 17px}.app-actions .btn-gold{background:#b44d22;color:#fff}
+.btn-sm{padding:7px 13px}
+.editor{background:#f5f5f7;border-color:#d9d9de}
+.editor .card{border:0;border-radius:20px;padding:20px}
+.card h2{font-size:17px;letter-spacing:-.01em;text-transform:none;color:#1d1d1f;font-weight:600}
+.grid-2,.grid-3,label.fld{min-width:0}.grid-2>*,.grid-3>*{min-width:0}
+label.fld{color:#6e6e73}
+.editor input[type=text],.editor input[type=number],.editor input[type=date],.editor input[type=email],.editor select,.editor textarea{width:100%;min-width:0;border-color:#d2d2d7;border-radius:12px;padding:10px 12px;color:#1d1d1f;font-weight:400}
+.editor table.lines input,.editor table.lines select{padding:8px 7px;border-radius:10px}
+.editor input:focus,.editor select:focus,.editor textarea:focus{outline:3px solid #dc9778;outline-offset:1px;border-color:#b44d22}
+.chips button{border:0;background:#f5f5f7;color:#1d1d1f;padding:9px 14px}.chips button:hover{background:#f8e6dd}
+.check{color:#1d1d1f}.check input{accent-color:#b44d22}
+.totals-live{border:0;border-radius:16px;box-shadow:0 2px 24px rgba(0,0,0,.14)}
+.preview-pane{background:#e8e8ed}
+}
+@media screen and (max-width:1100px){.editor{border-bottom:1px solid #d9d9de}}

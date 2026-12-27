@@ -27,7 +27,7 @@ const dateModifieds = (html) => {
 
 test('elke pagina met lastmod = PUSH_DATE heeft dateModified = PUSH_DATE', () => {
   assert.match(PUSH, /^\d{4}-\d{2}-\d{2}$/, 'PUSH_DATE of BUILD_DATE ongeldig');
-  for (const file of ['build.mjs', 'package.json', 'src', 'content']) cpSync(file, join(fixture, file), { recursive: true });
+  for (const file of ['build.mjs', 'package.json', 'src', 'content', 'scripts']) cpSync(file, join(fixture, file), { recursive: true });
   execSync('node build.mjs', { cwd: fixture, stdio: 'ignore', env: { ...process.env, BUILD_DATE: PUSH, PUSH_DATE: PUSH, SHOW_SLOTS: process.env.SHOW_SLOTS ?? '0' } });
   const sm = readFileSync(join(fixture, 'dist/sitemap.xml'), 'utf8');
   const pages = [...sm.matchAll(/<loc>https:\/\/boekhoudmatch\.nl([^<]*)<\/loc><lastmod>([^<]*)<\/lastmod>/g)];

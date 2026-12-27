@@ -53,6 +53,7 @@ cpSync('src/assets/icons', OUT, { recursive: true });
 let ok = readFileSync('src/vendor/offerteklav.html', 'utf8');
 ok = ok.replace(/<link[^>]+fonts\.(googleapis|gstatic)\.com[^>]*>\s*/g, '');
 ok = ok.replace('<title>', '<meta name="robots" content="noindex">\n<title>');
+ok = ok.replace('</head>', () => `<style>${readFileSync('src/assets/css/factuurtool.css', 'utf8')}</style>\n</head>`);
 write(join(OUT, 'tools/offerteklaar.html'), ok);
 
 // Redirects voor oude URL's (niet in pages, dus ook niet in de sitemap)
@@ -61,7 +62,7 @@ for (const r of REDIRECTS) write(join(OUT, r.from, 'index.html'), redirectPage(r
 write(join(OUT, '.nojekyll'), '');
 write(join(OUT, 'site.webmanifest'), JSON.stringify({
   name: 'BoekhoudMatch', short_name: 'BoekhoudMatch', lang: 'nl', start_url: '/', display: 'standalone',
-  background_color: '#fbf6ef', theme_color: SITE.theme,
+  background_color: '#ffffff', theme_color: SITE.theme,
   icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }],
 }, null, 1));
 write(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\n# AI-zoekmachines en antwoordmachines zijn welkom\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nAllow: /\n\nSitemap: ${SITE.domain}/sitemap.xml\n`);
