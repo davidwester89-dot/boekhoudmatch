@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma vereniging of stichting: ook gratis
 description: Boekhoudprogramma voor je vereniging of stichting: gratis voor een ANBI bij Informer, vanaf € 9,50 per maand bij e-Boekhouden. Vergelijk de prijzen.
 crumb: Boekhoudprogramma vereniging
 published: 2026-12-02
-updated: 2026-12-26
+updated: 2026-12-27
 checked: 2026-12-01
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
@@ -96,7 +96,7 @@ Informer is gratis voor stichtingen met de ANBI-status. Een nieuw opgerichte ver
 
 ### Welke ledenadministratie past bij een stichting of vereniging?
 
-Bij e-Boekhouden.nl kost alleen Ledenadministratie € 8,50 per maand, met onbeperkt leden en contributie innen via incasso. Boekhouding en volledige ledenadministratie samen kosten € 18,00 per maand. Informer en Jortt noemen geen ledenadministratie.
+Bij e-Boekhouden.nl kost alleen Ledenadministratie € 8,50 per maand, met een onbeperkt aantal leden en contributie innen via incasso. Boekhouding en volledige ledenadministratie samen kosten € 18,00 per maand. Informer en Jortt noemen geen ledenadministratie.
 
 ### Kan de kascommissie meekijken?
 

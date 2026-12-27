@@ -3,7 +3,7 @@ title: Bewaarplicht administratie als zzp'er: wat bewaar je en hoe lang?
 seo_title: Bewaarplicht administratie zzp: wat en hoe lang bewaren?
 description: Hoe lang moet je als zzp'er je administratie bewaren? Wat valt onder de bewaarplicht van 7 of 10 jaar, mag je bonnen scannen en wat als je stopt?
 date: 2026-10-10
-updated: 2026-11-24
+updated: 2026-12-27
 checked: 2026-10-10
 image: bewaarplicht-administratie-zzp
 image_alt: Infographic bewaarplicht administratie zzp: basisgegevens en overige stukken 7 jaar bewaren, gegevens over onroerende zaken en One Stop Shop 10 jaar
@@ -33,7 +33,7 @@ De Belastingdienst wil je aangiften kunnen controleren. Je btw-aangifte en je aa
 
 Is je administratie niet volledig, of heb je die niet lang genoeg bewaard? Dan kan de Belastingdienst zelf je omzet en winst vaststellen en de belasting berekenen. Ben je het daar niet mee eens, dan moet jij bewijzen dat die berekening niet klopt. Dat heet **omkering van de bewijslast**.
 
-De Belastingdienst vraagt ook een goede administratie om gebruik te maken van regelingen zoals de kleineondernemersregeling of de investeringsaftrek.
+De Belastingdienst vraagt ook een goede administratie als je gebruik wilt maken van regelingen zoals de kleineondernemersregeling of de investeringsaftrek.
 
 ## Wat hoort er bij je administratie?
 
