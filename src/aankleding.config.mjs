@@ -2,7 +2,7 @@
 // Nieuwe pagina's en blogs krijgen vanzelf een beeld via de woorden in het adres; wil je iets anders, zet dan een regel bovenaan.
 const PAKKET = /^\/(moneybird|moneymonk|jortt|e-boekhouden|exact|informer|netto|rompslomp|silvasoft|snelstart|tellow)\/$/;
 export const REGELS = [
-  [/^\/$/, null],
+  [/^\/$/, null], [/^\/cortena\/$/, 'factuur'],
   [/^\/blog\/$/, 'blog'], [/^\/(gidsen|bronnen)\/$/, 'gidsen'], [/^\/contact\//, 'contact'], [/^\/(privacy|disclaimer|voorwaarden)\//, 'privacy'],
   [/^\/over\//, 'pakket'], [/boekhoudprogramma-kiezen/, 'pakket'], [/boekhoudprogramma-vergelijken/, 'vergelijken'], [/-vs-|alternatief/, 'versus'],
   [/salderen|belastingplan|schijnzelf/, 'jaar2027'], [/bankkoppeling|zakelijke-rekening/, 'bank'], [/peppol|e-factuur/, 'peppol'], [/webshop/, 'webshop'],
@@ -12,6 +12,7 @@ export const REGELS = [
 ];
 // Groot beeld halverwege een lang artikel (vóór het derde kopje).
 export const MIDDEN = [
+  [/^\/cortena\/$/, null],
   [/^\/(gidsen|bronnen|contact|privacy|disclaimer|over|blog\/$|boekhoudprogramma-(kiezen|vergelijken))/, null], [PAKKET, null],
   [/-vs-|alternatief|beste/, 'kosten'], [/bank|zakelijke-rekening/, 'factuur'], [/btw|kor-/, 'rekenen'], [/factuur/, 'bank'], [/peppol/, 'factuur'], [/webshop/, 'btw'],
   [/uren|uurtarief|inkomen|inkomstenbelasting|voorlopige|kia/, 'rekenen'], [/kost|gratis/, 'pakket'], [/overstap|vereniging|vof|-bv|eenmanszaak|starters/, 'bank'], [/^\//, 'factuur'],

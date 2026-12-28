@@ -60,17 +60,17 @@ test('over en privacy noemen Daisycon en Netto, geen Awin meer, geen "nu niet"',
 });
 
 test('privacy: eigen datum (PRIVACY_UPDATED) voor "Bijgewerkt op" en lastmod; SITE.updated ongewijzigd', () => {
-  assert.equal(PRIVACY_UPDATED, '2026-12-25'); // 25-12 bezoekteller. 17-12 Awin weg. 15-12 Netto-partnerzin. Eerder 3-12 stijlregel Google-cookies
+  assert.equal(PRIVACY_UPDATED, '2026-12-28'); // 28-12 Cortena-link. 25-12 bezoekteller. 17-12 Awin weg. 15-12 Netto-partnerzin. Eerder 3-12 stijlregel Google-cookies
   assert.equal(privacy.updated, PRIVACY_UPDATED);
   assert.equal(privacy.stamp.updated, PRIVACY_UPDATED);
   assert.equal(privacy.schema[0].dateModified, PRIVACY_UPDATED);
-  assert.match(privacy.body, /Bijgewerkt op 25 december 2026\./);
+  assert.match(privacy.body, /Bijgewerkt op 28 december 2026\./);
   assert.equal(SITE.updated, '2026-10-10');
   assert.match(readFileSync('src/pages/static.mjs', 'utf8'), /fmtDate\(PRIVACY_UPDATED\)/);
 });
 
 test('over: eigen datum (OVER_UPDATED) voor lastmod; SITE.updated ongewijzigd', () => {
-  assert.equal(OVER_UPDATED, '2026-12-17'); // 17-12 Awin weg. 15-12 Netto-partnerprogramma
+  assert.equal(OVER_UPDATED, '2026-12-28'); // 28-12 Cortena. 17-12 Awin weg. 15-12 Netto-partnerprogramma
   assert.equal(over.updated, OVER_UPDATED);
   assert.equal(SITE.updated, '2026-10-10');
 });
@@ -82,7 +82,7 @@ test('kiezen 2026-11-24 (Informer-bronlink in standaarduitslag); vergelijken 202
   assert.equal(kiezen.updated, '2026-12-22'); // 22-12 AEO: twee FAQ's. Eerder 17-12 Awin weg. // 15-12 Netto in partnerzin FAQ. Eerder partners eerst (2-12)
   assert.equal(kiezen.stamp.updated, '2026-12-22');
   assert.equal(kiezen.schema.find((s) => s['@type'] === 'WebPage').dateModified, '2026-12-22');
-  assert.equal(vergelijken.updated, '2026-12-26'); // 26-12 FAQ mkb. Eerder 17-12 e-Boekhouden geen partner meer. 15-12 Netto in partnerzin FAQ. Eerder 14-12 taalronde (FAQ volgorde). Eerder 11-12 vs-gids e-Boekhouden vs Jortt. Eerder: 8-12 link naar vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag 3-12
+  assert.equal(vergelijken.updated, '2026-12-28'); // 28-12 Cortena-blok. 26-12 FAQ mkb. Eerder 17-12 e-Boekhouden geen partner meer. 15-12 Netto in partnerzin FAQ. Eerder 14-12 taalronde (FAQ volgorde). Eerder 11-12 vs-gids e-Boekhouden vs Jortt. Eerder: 8-12 link naar vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag 3-12
   const kSrc = readFileSync('src/pages/kiezen.mjs', 'utf8');
   const vSrc = readFileSync('src/pages/vergelijken.mjs', 'utf8');
   assert.match(kSrc, /affiliatenetwerk Daisycon, of rechtstreeks via het partnerprogramma van Netto/);

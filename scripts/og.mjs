@@ -56,6 +56,7 @@ for (const f of existsSync('content/gids') ? readdirSync('content/gids').filter(
 const { PAKKETTEN } = await import('../src/lib/pakketten.js');
 const { REDACTIE } = await import('../src/lib/aanbieders.js');
 for (const a of PAKKETTEN) OG['vendor-' + REDACTIE[a.id].slug] = ['Prijzen 2026', `${REDACTIE[a.id].kort}: prijzen en pakketten`, 'Per pakket: prijs, limieten, btw-aangifte en bank'];
+OG['vendor-cortena'] = ['Factuurverwerking', 'Cortena: factuurverwerking automatiseren', 'Naast Exact Online, Twinfield en Business Central'];
 
 mkdirSync('src/assets/og', { recursive: true });
 let n = 0;

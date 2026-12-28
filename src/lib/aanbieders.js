@@ -86,7 +86,7 @@ export const REDACTIE = {
   },
   exact: {
     slug: 'exact', kort: 'Exact', logo: 'exact', proef: 30,
-    bijgewerkt: '2026-11-18',
+    bijgewerkt: '2026-12-28', // 28-12: verwijzing naar /cortena/. Eerder 18-11
     sterk: 'Reeleezee Slim Boekhouden: btw-aangifte direct indienen en onbeperkt facturen.',
     zwak: 'Offertes en urenregistratie staan niet bij deze boekhoudpakketten vermeld.',
     knelt: 'Slim Boekhouden Start: max. 10 facturen en 10 boekingen per maand',
