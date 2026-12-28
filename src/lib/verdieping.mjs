@@ -22,7 +22,7 @@ export const VERDIEPING = {
     // Deep-dive /jortt/ (zoekvraag 'jortt kosten'). Alles uit jortt.nl/prijs/, de abonnementen-FAQ, de prijswijziging-FAQ en jortt.nl/boekhouder/, gecontroleerd 29-10-2026, prijzen herberekend 10-11-2026. Welkomstactie/loonstroken-gratis/HR-bèta weggelaten: geen kalender-einddatum op de bron (L4, SC B3).
     // {{p:pakket}} = maandprijs, {{pj:pakket}} = prijs p/m bij jaarbetaling, {{pjj:pakket}} = 12 × prijs bij jaarbetaling, {{pmj:pakket}} = 12 × maandprijs (onze rekensom). Alles uit pakketten.js.
     // 8-12: link naar /moneybird-vs-jortt/ onderaan (nieuwe vs-gids) = bodywijziging, L7-lift.
-    bijgewerkt: '2026-12-22', // 22-12: AEO, FAQ 'Wat kost Jortt en wat zit er in welk pakket?' (GSC pos 9). 14-12: taalronde (tabelcel ZZP-richtlijn). Eerder 11-12: link naar /e-boekhouden-vs-jortt/
+    bijgewerkt: '2026-12-28', // 28-12: taalronde (wordt automatisch verlengd). 22-12: AEO, FAQ 'Wat kost Jortt en wat zit er in welk pakket?' (GSC pos 9). 14-12: taalronde (tabelcel ZZP-richtlijn). Eerder 11-12: link naar /e-boekhouden-vs-jortt/
     // Title ongewijzigd (SEO 29-10). Meta: exacte L4-vervangtekst SC B3 punt 5 (geen 30-dagen-actie). Bedragen via placeholders uit pakketten.js.
     title: 'Jortt kosten 2026: prijs per maand en jaar | BoekhoudMatch',
     description: 'Jortt ZZP kost {{p:zzp}} per maand of {{pj:zzp}} bij jaarbetaling (excl. btw). Bekijk pakketten, limieten, extra kosten en voorwaarden.',
@@ -68,7 +68,7 @@ export const VERDIEPING = {
     faq: [
       ['Wat kost Jortt en wat zit er in welk pakket?', 'Starter is gratis en alleen om te factureren. ZZP kost {{p:zzp}} per maand en is voor een eenmanszaak: boekhouding, één bankkoppeling, btw-aangifte en een gecontroleerde aangifte inkomstenbelasting. MKB ({{p:mkb}}) is er ook voor een vof of bv, met onbeperkt boekingen en banken. Plus ({{p:plus}}) voegt daar de KvK-jaarrekening aan toe. Prijzen zijn exclusief btw.'],
       ['Is Jortt gratis?', 'Deels. Jortt Starter is gratis, zonder tijdslimiet en zonder creditcard: je maakt er facturen en offertes mee, houdt uren en projecten bij en verstuurt en ontvangt e-facturen via Peppol. Boekhouden, een bankkoppeling en de btw-aangifte zitten niet in Starter. Daarvoor heb je ZZP (€ 21,95 per maand, exclusief btw), MKB of Plus nodig. Andere gratis opties staan bij <a href="/gratis-boekhoudprogramma/">gratis boekhoudprogramma</a>.'],
-      ['Kan ik Jortt per maand opzeggen?', 'Ja, een maandabonnement zeg je per maand op. Een jaarabonnement verlengt automatisch met twaalf maanden; wil je dat niet, geef het dan vóór de verlengdatum door.'],
+      ['Kan ik Jortt per maand opzeggen?', 'Ja, een maandabonnement zeg je per maand op. Een jaarabonnement wordt automatisch met twaalf maanden verlengd; wil je dat niet, geef het dan vóór de verlengdatum door.'],
       ['Wat kost Jortt voor bestaande klanten in 2027?', 'Vanaf 1 januari 2027 betaal je de gewone prijs: ZZP {{p:zzp}}, MKB {{p:mkb}} of Plus {{p:plus}} per maand (of {{pj:zzp}}, {{pj:mkb}} en {{pj:plus}} per maand bij jaarbetaling). Had je vóór 9 september 2026 al een betaald abonnement, dan betaal je tot en met 31 december 2026 nog je oude prijs (ZZP € 19,95, MKB € 24,95, Plus € 34,95 per maand); het verschil staat als korting op je factuur. Je hoeft daar niets voor te doen.'],
     ],
   },
