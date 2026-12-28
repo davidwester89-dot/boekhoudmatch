@@ -11,6 +11,8 @@ export const MONEYBIRD_DAISYCON = 'https://bdt9.net/c/?si=19080&li=1819984&wi=43
 // Netto (eigen partnerprogramma, nettoapp.nl): goedgekeurd 14-12-2026 (mail Sam), affiliatelink https://nettoapp.nl/?ref=boekhoudmatch.
 // Deeplink naar de prijspagina (ref-parameter werkt op elke pagina; kliks per link zichtbaar in het partnerportaal).
 export const NETTO_PARTNER = 'https://nettoapp.nl/nl/pricing?ref=boekhoudmatch';
+// Cortena (cortena.ai, factuurverwerking): partner sinds 28-12-2026. Geen boekhoudpakket, dus bewust niet in PARTNERLINKS, pakketten.js of de match; zie factuurverwerking.mjs.
+export const CORTENA_PARTNER = 'https://cortena.ai/nl/?utm_source=boekhoudmatch&utm_medium=vergelijking&utm_campaign=boekhoudmatch&utm_content=knop';
 export const PARTNERLINKS = {
   jortt: { url: JORTT_DAISYCON, netwerk: 'Daisycon' },
   moneybird: { url: MONEYBIRD_DAISYCON, netwerk: 'Daisycon' },

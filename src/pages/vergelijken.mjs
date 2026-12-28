@@ -3,6 +3,7 @@ import { PAKKETTEN } from '../lib/pakketten.js';
 import { REDACTIE, vendorHref } from '../lib/aanbieders.js';
 import { situaties } from '../lib/situaties.mjs';
 import { VS_GIDSEN } from '../lib/vsgidsen.mjs';
+import { CORTENA, cortenaKnop } from '../lib/factuurverwerking.mjs';
 import { e2, pp, UNK, BTW_L, yn, ibL, bankL, rvL, limieten, checked, vanaf, bronLinks, N_AANB, N_PAK, ALFA, VOLGORDE, isPartner, PTAG, logo, softwareSchema, btwNoot } from '../lib/weergave.mjs';
 
 const path = '/boekhoudprogramma-vergelijken/';
@@ -52,7 +53,7 @@ const goedkoopst = sit.find((s) => s.id === 'instap');
 const CDATA = PAKKETTEN.map((a) => [checked(a), a.naam]).sort((x, y) => x[0].localeCompare(y[0]));
 const C_OUD = CDATA[0][0], C_NIEUW = CDATA.at(-1)[0];
 // Laatste tekstwijziging van deze pagina (FAQ 'periodiek' i.p.v. 'Elke maand', techronde 19-11, push 23-11). Sitemapdatum = de nieuwste van tekst en prijscontrole.
-export const TEKST_UPDATED = '2026-12-26'; // 26-12: FAQ mkb (GSC pos 5-8). Eerder 17-12: e-Boekhouden geen partner meer (Awin stopt), FAQ zonder Awin. Eerder 15-12: FAQ noemt partnerprogramma Netto. Eerder 14-12: 14-12: taalronde (FAQ volgorde). Eerder 11-12: 11-12: link naar vs-gids e-Boekhouden vs Jortt. Eerder 8-12: 8-12: link naar nieuwe vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag (3-12)
+export const TEKST_UPDATED = '2026-12-28'; // 28-12: blok factuurverwerking (Cortena). Eerder 26-12: FAQ mkb (GSC pos 5-8). Eerder 17-12: e-Boekhouden geen partner meer (Awin stopt), FAQ zonder Awin. Eerder 15-12: FAQ noemt partnerprogramma Netto. Eerder 14-12: 14-12: taalronde (FAQ volgorde). Eerder 11-12: 11-12: link naar vs-gids e-Boekhouden vs Jortt. Eerder 8-12: 8-12: link naar nieuwe vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag (3-12)
 const C_LATER = CDATA.filter(([d]) => d === C_NIEUW).map(([, n]) => n);
 const controleTekst = C_OUD === C_NIEUW ? `De laatste controle was op ${fmtDate(C_NIEUW)}.` : `Alle prijzen zijn gecontroleerd op ${fmtDate(C_OUD)}; die van ${C_LATER.join(' en ')} opnieuw op ${fmtDate(C_NIEUW)}.`;
 const prijs = (a, p) => PAKKETTEN.find((x) => x.id === a).plannen.find((x) => x.id === p).prijs;
@@ -97,6 +98,15 @@ ${chk('bank', 'Automatische bankkoppeling')}${chk('btw', 'Btw-aangifte direct in
 ${VOLGORDE.map(kaart).join('\n')}
 </div>
 <p id="f-none" hidden>Geen aanbieder voldoet aan alle filters. Zet een filter uit.</p>
+
+<h2 id="factuurverwerking">Veel inkoopfacturen? Automatische factuurverwerking</h2>
+<p>Dit is geen boekhoudprogramma, maar software die ernaast draait. Handig voor een mkb-bedrijf met een eigen financeteam, niet nodig als zzp'er.</p>
+<article class="card vcard" id="cortena">
+<div class="vhead"><img src="/logos/${CORTENA.logo}.webp" width="160" height="48" alt="${esc(CORTENA.naam)}" loading="lazy" decoding="async"><div><h3><a href="${CORTENA.path}">${esc(CORTENA.naam)}</a> ${PTAG}</h3><p class="vprice"><strong>Prijs op aanvraag</strong></p></div></div>
+<dl class="vfacts"><dt>Wat het doet</dt><dd>Leest inkoopfacturen, zet grootboekrekening en btw-code klaar en laat ze goedkeuren.</dd><dt>Werkt met</dt><dd>${esc(CORTENA.koppelingen)}</dd><dt>Voor wie</dt><dd>Mkb, financeteams en accountantskantoren</dd></dl>
+${cortenaKnop('vergelijken_factuur')}
+<p class="vlinks"><a href="${CORTENA.path}">Alles over ${esc(CORTENA.naam)} →</a></p>
+</article>
 
 <h2 id="tabel">Alle pakketten in detail</h2>
 <p class="scrollhint">Schuif opzij voor alle kolommen →</p>

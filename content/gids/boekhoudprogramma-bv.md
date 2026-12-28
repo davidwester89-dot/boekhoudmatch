@@ -3,7 +3,7 @@ title: Boekhoudprogramma voor een bv (2026)
 seo_title: Boekhoudprogramma bv 2026: wat past? | BoekhoudMatch
 description: Welk boekhoudprogramma kun je met een bv gebruiken? Aanbieders die de bv noemen, prijzen, limieten en waar je op let met jaarrekening en btw.
 crumb: Boekhoudprogramma bv
-updated: 2026-12-22
+updated: 2026-12-28
 vendors: moneybird, jortt
 related:
 - Boekhoudprogramma voor een vof | /boekhoudprogramma-vof/
@@ -56,6 +56,10 @@ Veel bv's laten de jaarrekening en de aangifte vennootschapsbelasting door een b
 ### Meerdere gebruikers
 
 Werk je met een compagnon of met je boekhouder in hetzelfde pakket, let dan op het aantal gebruikers. Moneybird noemt 1 gebruiker bij Start en 5 bij Groei. Bij Exact Online Essentials staat 1 gebruiker. Bij de andere pakketten staat het aantal gebruikers niet op de prijspagina.
+
+### Veel inkoopfacturen
+
+Verwerkt je bv veel inkoopfacturen in Exact Online of Twinfield? Dan kun je naast je boekhoudprogramma software voor factuurverwerking gebruiken. [Cortena](/cortena/) leest de facturen, stelt de boeking voor en laat je team goedkeuren.
 
 ## Van eenmanszaak naar bv
 

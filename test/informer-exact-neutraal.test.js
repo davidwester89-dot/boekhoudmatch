@@ -55,7 +55,7 @@ test('Tellow, MoneyMonk, Rompslomp, Silvasoft: neutrale bronlink (2-12), URL = s
   assert.equal(bronLinkHtml('silvasoft'), '<a href="https://www.silvasoft.nl" rel="noopener">Bron: Silvasoft</a>');
 });
 
-test('aanbiederpagina Informer/Exact: bronlink zonder btn/sponsored/partnernoot; datums 18-11', () => {
+test('aanbiederpagina Informer/Exact: bronlink zonder btn/sponsored/partnernoot; datums 18-11 (Exact 28-12, Cortena-verwijzing)', () => {
   for (const id of ['informer', 'exact']) {
     const p = aanbiederPages.find((x) => x.path === `/${id}/`);
     const html = partnerNoten(layout(p));
@@ -73,11 +73,12 @@ test('aanbiederpagina Informer/Exact: bronlink zonder btn/sponsored/partnernoot;
     assert.equal(html.split(NOOT_HTML).length - 1, 0, id);
     assert.doesNotMatch(html, /<p class="pnoot">/);
 
-    assert.equal(p.updated, '2026-11-18');
-    assert.equal(p.stamp.updated, '2026-11-18');
+    const datum = id === 'exact' ? '2026-12-28' : '2026-11-18';
+    assert.equal(p.updated, datum);
+    assert.equal(p.stamp.updated, datum);
     assert.equal(p.stamp.checked, checked(byId[id]));
-    assert.notEqual(p.stamp.checked, '2026-11-18');
-    assert.equal(p.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, '2026-11-18');
+    assert.notEqual(p.stamp.checked, datum);
+    assert.equal(p.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, datum);
   }
 });
 

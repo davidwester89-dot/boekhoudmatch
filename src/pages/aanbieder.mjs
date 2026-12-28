@@ -100,6 +100,7 @@ ${t ? praktijkSectie(a, r, t) : ''}
 </div>
 ${mbRest}
 ${uitCta(a, r)}
+${a.id === 'exact' ? '<p>Verwerk je in Exact Online veel inkoopfacturen met een team? Lees hoe <a href="/cortena/">automatische factuurverwerking met Cortena</a> werkt.</p>' : ''}
 ${r.alternatief ? `<p>${vul(r.alternatief)}</p>` : ''}
 <h2 id="bronnen" class="bronregel">Bronnen</h2>
 <ul class="sources">${bronnen.map((b) => `<li><a href="${b.url}" rel="noopener" data-vendor="${esc(a.naam)}">${esc(b.titel)}</a></li>`).join('')}</ul>
