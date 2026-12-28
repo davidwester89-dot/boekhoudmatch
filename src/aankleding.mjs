@@ -20,12 +20,28 @@ function maat(bestand) {
   }
   return maten.get(bestand);
 }
+// Beeldsoorten: foto-<merk> = product van de fabrikant op wit (het wit valt weg tegen de achtergrond), scene-<merk> = sfeerfoto met ronde hoeken,
+// logo-<merk> = logo uit src/assets/logos op een wit vlak. Met een plus staan ze naast elkaar: 'scene-mypos+scene-sumup-solo'.
+const LOGOS = 'src/assets/logos';
+const logoVan = (merk) => [`${merk}.svg`, `${merk}.webp`].find((f) => existsSync(join(LOGOS, f)));
+const logo = (base, merk, eerst) => {
+  const f = logoVan(merk), d = readFileSync(join(LOGOS, f));
+  const [w, h] = f.endsWith('.svg') ? d.toString().match(/viewBox="([^"]+)"/)[1].trim().split(/[\s,]+/).slice(2).map((x) => Math.max(1, Math.round(x))) : maat(join('..', '..', 'logos', f));
+  return `<span class="logob"><img src="${base}/logos/${f}" width="${w}" height="${h}" alt="" ${eerst ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></span>`;
+};
 const beeld = (base, naam, { klas = '', eerst = false, klein = false } = {}) => {
+  if (naam.includes('+')) return `<span class="duo n${naam.split('+').length}">${naam.split('+').map((n) => beeld(base, n, { klas, eerst, klein })).join('')}</span>`;
+  if (naam.startsWith('logo-')) return logo(base, naam.slice(5), eerst);
+  const soort = /^(foto|scene)-/.exec(naam);
+  if (soort) klas = `${klas} ${soort[1]}`.trim();
   const f = `${naam}${klein ? '-k' : ''}.webp`, [w, h] = maat(f);
   return `<img${klas ? ` class="${klas}"` : ''} src="${base}/img/kop/${f}" width="${w}" height="${h}" alt="" ${eerst ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 };
 
-export const beeldVoor = (pad) => { const r = REGELS.find(([re]) => re.test(pad)); return r && r[1]; };
+export const bestaat = (naam) => naam.split('+').every((n) => (n.startsWith('logo-') ? !!logoVan(n.slice(5)) : existsSync(join(MAP, `${n}.webp`)) && existsSync(join(MAP, `${n}-k.webp`))));
+// Een regel mag ook een functie zijn (pad => naam). Bestaat de foto of het logo nog niet (nieuw merk), dan telt de volgende regel.
+const zoek = (regels, pad) => { for (const [re, n] of regels) if (re.test(pad)) { const naam = typeof n === 'function' ? n(pad) : n; if (naam === null || bestaat(naam)) return naam; } return null; };
+export const beeldVoor = (pad) => zoek(REGELS, pad);
 const klas = (attr) => (attr.match(/class="([^"]*)"/) || [, ''])[1].split(/\s+/);
 
 /** Elementen van het bovenste niveau in een stuk html: { tag, attr, van, tot }. */
@@ -70,11 +86,11 @@ export function kleedAan(html, pad, base = '') {
     return n && h.startsWith('/') ? `${t}${A}<span class="kaartb">${beeld(base, n, { klein: true })}</span>${Z}` : t;
   });
   // Halverwege een artikel: een groot beeld bij het onderwerp, vóór het derde kopje.
-  const m = MIDDEN.find(([re]) => re.test(pad));
-  if (m && m[1] && m[1] !== naam) {
+  const m = zoek(MIDDEN, pad);
+  if (m && m !== naam) {
     let n = 0; const kopjes = [...html.matchAll(/<h2\b/g)].map((x) => x.index), art = html.indexOf('<article'), einde = html.indexOf('</article>');
     const eigen = kopjes.filter((x) => art >= 0 && x > art && x < einde);
-    if (eigen.length >= 5) { n = eigen.slice(2, -1).find((x) => opTopniveau(html, art, x)); if (n) html = `${html.slice(0, n)}${A}<div class="middenb">${beeld(base, m[1])}</div>${Z}${html.slice(n)}`; }
+    if (eigen.length >= 5) { n = eigen.slice(2, -1).find((x) => opTopniveau(html, art, x)); if (n) html = `${html.slice(0, n)}${A}<div class="middenb${/\+/.test(m) ? ' twee' : /^scene-/.test(m) ? ' groot' : ''}">${beeld(base, m)}</div>${Z}${html.slice(n)}`; }
   }
   // Slotblok: staat er onderaan al een blok met een knop, dan krijgt dat een beeld. Anders komt er een blok bij.
   const s = SLOT.beeld && !(SLOT.overslaan && SLOT.overslaan.test(pad)) && SLOT.beeld(pad);
@@ -96,4 +112,3 @@ function opTopniveau(html, art, p) {
   }
   return d === 1;
 }
-export const bestaat = (naam) => existsSync(join(MAP, `${naam}.webp`)) && existsSync(join(MAP, `${naam}-k.webp`));

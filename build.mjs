@@ -2,6 +2,7 @@ import { subidsPerPagina } from './src/subid-per-pagina.mjs';
 import { nuchterDatum } from './src/nuchter-datums.mjs';
 import { vulAuteur } from './src/auteurs.mjs';
 import { kleedAan } from './src/aankleding.mjs';
+import { ICONEN } from './src/aankleding.config.mjs';
 import { mkdirSync, writeFileSync, readFileSync, cpSync, rmSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { layout, SITE, RELATED } from './src/layout.mjs';
@@ -49,6 +50,7 @@ cpSync('src/assets/fonts', join(OUT, 'fonts'), { recursive: true });
 cpSync('src/assets/logos', join(OUT, 'logos'), { recursive: true });
 cpSync('src/assets/video', join(OUT, 'video'), { recursive: true });
 if (existsSync('src/assets/img')) cpSync('src/assets/img', join(OUT, 'img'), { recursive: true });
+for (const f of ICONEN) cpSync(`scripts/merken/${f}`, join(OUT, 'img/merken', f)); // iconen in het gidsenoverzicht
 cpSync('src/assets/icons', OUT, { recursive: true });
 
 // Offerte- en factuurtool hergebruiken, zonder externe Google Fonts (privacy, geen derde partijen)
