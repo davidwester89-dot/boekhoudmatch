@@ -1,5 +1,5 @@
 // Alle officiële cijfers op één plek, met bron. Wijzig hier, nergens anders.
-// Peildatum controle: 8 oktober 2026.
+// Peildatum controle: 8 oktober 2026. De regels voor belastingjaar 2027 staan in ib.js (gecontroleerd 29-12-2026).
 
 export const CHECKED = '2026-10-08';
 
@@ -9,8 +9,20 @@ export const SOURCES = {
     url: 'https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/',
   },
   kortingen_2026: {
-    title: 'Belastingdienst – Voorlopige aanslag 2026: gebruikte tarieven en heffingskortingen',
+    title: 'Belastingdienst – Fiscale informatie 2026: heffingskortingen',
+    url: 'https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/heffingskortingen',
+  },
+  tarieven_2027: {
+    title: 'Belastingdienst – Voorlopige aanslag 2027: gebruikte tarieven en heffingskortingen',
     url: 'https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen',
+  },
+  aftrek_2027: {
+    title: 'Belastingdienst – Fiscale informatie 2027: zelfstandigenaftrek € 900, startersaftrek € 10, mkb-winstvrijstelling 12,7%',
+    url: 'https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/ondernemersaftrek_en_investeringsaftrek',
+  },
+  zvw_2027: {
+    title: 'Belastingdienst – Fiscale informatie 2027: bijdrage Zvw (5,02%, max € 82.543)',
+    url: 'https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/inkomensafhankelijke_bijdrage_zorgverzekeringswet',
   },
   arbeidsinkomen: {
     title: 'Belastingdienst – Arbeidsinkomen (winst vóór ondernemersaftrek en mkb-winstvrijstelling)',
@@ -25,7 +37,7 @@ export const SOURCES = {
     url: 'https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/inkomstenbelasting/veranderingen-inkomstenbelasting-2026/mkb-winstvrijstelling-2026',
   },
   tariefaanpassing_2026: {
-    title: 'Belastingdienst – Afbouw tarief aftrekposten bij hoog inkomen (11,94% in 2026)',
+    title: 'Belastingdienst – Afbouw tarief aftrekposten bij hoog inkomen (11,94% in 2026, 11,48% in 2027)',
     url: 'https://www.belastingdienst.nl/wps/wcm/connect/nl/aftrek-en-kortingen/content/afbouw-tarief-aftrekposten-bij-hoog-inkomen',
   },
   urencriterium: {
@@ -43,6 +55,14 @@ export const SOURCES = {
   minimumloon_2026: {
     title: 'Rijksoverheid – Bedragen minimumloon 2026 (€ 14,71 per 1-1-2026, € 14,99 per 1-7-2026, 21 jaar en ouder)',
     url: 'https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026',
+  },
+  minimumloon_2027: {
+    title: 'Rijksoverheid – Bedragen minimumloon 2027 (€ 15,29 per 1-1-2027, 21 jaar en ouder)',
+    url: 'https://www.rijksoverheid.nl/themas/werk/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027',
+  },
+  rechtsvermoeden_2027: {
+    title: 'Rijksoverheid – Rechtsvermoeden arbeidsovereenkomst op basis van uurtarief (€ 39 vanaf 1-1-2027)',
+    url: 'https://www.rijksoverheid.nl/themas/werk/zelfstandigen-zonder-personeel-zzp/rechtsvermoeden-arbeidsovereenkomst-op-basis-van-uurtarief',
   },
   kor: {
     title: 'Belastingdienst – Kleineondernemersregeling (KOR), omzetgrens € 20.000',

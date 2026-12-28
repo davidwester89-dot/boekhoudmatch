@@ -3,12 +3,13 @@ title: Belastingplan 2027: dit verandert er voor zzp'ers
 seo_title: Belastingplan 2027 voor zzp'ers: dit verandert er
 description: Aangenomen: lagere zelfstandigenaftrek, startersaftrek bijna weg, hogere tarieven en € 0,25 per kilometer: het Belastingplan 2027 voor zzp'ers.
 date: 2026-10-09
-updated: 2026-12-26
+updated: 2026-12-29
 tools: /zzp-netto-inkomen/, /zzp-uurtarief/, /boekhoudprogramma-kiezen/
 sources:
 - Rijksoverheid: Prinsjesdag, Belastingplan 2027 | https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/belastingplan
 - Bijstellingsregeling directe belastingen 2027 (Staatscourant 2026, 43889) | https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html
 - Gewijzigd voorstel van wet Belastingplan 2027 | https://www.eerstekamer.nl/behandeling/20261112/gewijzigd_voorstel_van_wet_2
+- Belastingdienst: Fiscale informatie 2027, bijdrage Zvw | https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2027/inkomensafhankelijke_bijdrage_zorgverzekeringswet
 - Memorie van toelichting Belastingplan 2027 (Kamerstuk 37 022, nr. 3) | https://www.eerstekamer.nl/behandeling/20260915/memorie_van_toelichting_55/document3/f=/vn0zihug3yui.pdf
 - Factsheetbundel Belastingplan 2027 | https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/factsheetbundel/aanbiedingsbrief-bijlage-factsheetbundel-belastingplan-2027.pdf
 - Ondernemersplein: zelfstandigenaftrek verder omlaag in 2027 | https://ondernemersplein.overheid.nl/wetswijzigingen/zelfstandigenaftrek-verder-omlaag-0/
@@ -56,8 +57,9 @@ De tarieven in de eerste twee schijven gaan iets omhoog, maar minder dan het kab
 | Arbeidskorting (max.) | € 5.685 | € 5.791 |
 | Zelfstandigenaftrek | € 1.200 | € 900 |
 | Mkb-winstvrijstelling | 12,70% | 12,70% |
+| Zvw-bijdrage | 4,85% tot € 79.409 | 5,02% tot € 82.543 |
 
-De heffingskortingen stijgen dus ook iets. Of je er per saldo op vooruitgaat of achteruitgaat, hangt af van je winst. Het percentage van de Zvw-bijdrage voor 2027 staat niet in het Belastingplan; dat wordt later apart vastgesteld.
+De heffingskortingen stijgen dus ook iets. Of je er per saldo op vooruitgaat of achteruitgaat, hangt af van je winst. Bij € 40.000 winst houd je in 2027 ongeveer € 15 per jaar minder over dan in 2026, bij € 60.000 winst ongeveer € 85 meer. Ben je starter, dan ga je er wel duidelijk op achteruit: bij € 45.000 winst scheelt het ongeveer € 900 per jaar. Met de [bruto-nettocalculator voor zzp'ers](/zzp-netto-inkomen/) zie je het voor jouw winst, voor 2026 en 2027.
 
 ## Kilometervergoeding: € 0,25 in plaats van € 0,23
 
@@ -74,7 +76,7 @@ Rijd je met je privéauto voor je bedrijf? Dan mag je per zakelijke kilometer ee
 
 ## Wat kun je nu al doen?
 
-1. **Reken je netto-inkomen en uurtarief opnieuw uit.** Een lagere aftrek en hogere tarieven betekenen dat je meer belasting betaalt over dezelfde winst. Misschien is het tijd om je tarief voor 2027 te verhogen.
+1. **Reken je netto-inkomen en uurtarief opnieuw uit.** Onze [uurtariefcalculator](/zzp-uurtarief/) rekent al met de regels van 2027. Viel je onder de startersaftrek, kijk dan of je tarief nog hoog genoeg is.
 2. **Zet iets meer opzij.** Reserveer een vast percentage van elke betaalde factuur (exclusief btw) voor de inkomstenbelasting en de Zvw.
 3. **Controleer je voorlopige aanslag 2027.** Klopt je verwachte winst niet meer, pas de aanslag dan aan in Mijn Belastingdienst. Hoe dat werkt en hoe je belastingrente voorkomt, lees je in [voorlopige aanslag als zzp'er: aanvragen en wijzigen](/blog/voorlopige-aanslag-zzp/).
 4. **Starter? Plan je investeringen.** Over 2026 kun je de startersaftrek nog gebruiken. Kijk ook of een investering die je toch al van plan was, nog in 2026 past. Overleg bij twijfel met een adviseur.

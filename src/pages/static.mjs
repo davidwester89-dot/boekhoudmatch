@@ -1,6 +1,7 @@
 import { SITE, GA_ID, esc, field, slot, sourceList, webApp, fmtDate, more, ORG, FOUNDER, METHODE_LIJST, volgendeStap } from '../layout.mjs';
 import { AUTEUR } from '../auteurs.mjs';
 import { SOURCES, IB2026, BTW, CHECKED } from '../lib/constants.js';
+import { cijferTabel } from './belastingjaar.mjs';
 import { PAKKETTEN, CHECKED as PCHECKED } from '../lib/pakketten.js';
 import { btwVanExcl } from '../lib/btw.js';
 import { euro2 } from '../lib/format.js';
@@ -20,7 +21,7 @@ export const VOORBEELDEN = [
 ];
 export const matchUrl = (a) => '/boekhoudprogramma-kiezen/?' + new URLSearchParams({ rechtsvorm: a.rechtsvorm, facturen: a.facturen, uitgaven: a.uitgaven, btw: a.btw, bank: a.bank, offertes: a.extra.includes('offertes') ? '1' : '0', uren: a.extra.includes('uren') ? '1' : '0', ib: a.ib, budget: a.budget === Infinity ? 'geen' : String(a.budget) }).toString();
 // Homepage: opbouw en tekst in src/home.mjs.
-const HOME_UPD = '2026-12-27'; // nieuwe opbouw en stijl
+const HOME_UPD = '2026-12-29'; // bon rekent met 2027. Eerder 27-12: nieuwe opbouw en stijl
 export const home = {
   path: '/',
   title: 'Boekhoudprogramma zzp: welk pakket past? | BoekhoudMatch',
@@ -93,12 +94,12 @@ ${slot('boekhoudsoftware', 'partnerlink boekhoudprogramma.')}
 
 export const bronnen = {
   path: '/bronnen/',
-  title: 'Bronnen en cijfers 2026 | BoekhoudMatch',
-  description: 'Alle bedragen en prijzen die onze tools gebruiken, met officiële bron en controledatum: inkomstenbelasting 2026, zelfstandigenaftrek, Zvw en btw.',
-  crumb: 'Bronnen en cijfers', updated: '2026-11-24',
-  stamp: { checked: [CHECKED, ...PAKKETTEN.map((a) => a.gecontroleerd || PCHECKED)].sort()[0], updated: '2026-11-24' },
+  title: 'Bronnen en cijfers 2027 | BoekhoudMatch',
+  description: 'Alle bedragen en prijzen die onze tools gebruiken, met officiële bron en controledatum: inkomstenbelasting 2027 en 2026, zelfstandigenaftrek, Zvw en btw.',
+  crumb: 'Bronnen en cijfers', updated: '2026-12-29',
+  stamp: { checked: [CHECKED, ...PAKKETTEN.map((a) => a.gecontroleerd || PCHECKED)].sort()[0], updated: '2026-12-29' },
   // CollectionPage i.p.v. WebPage: layout heeft al Organization+WebSite, geen tweede WebPage. SEO-les 19-11: lastmod-lift vereist dateModified.
-  schema: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Bronnen en cijfers', url: SITE.domain + '/bronnen/', dateModified: '2026-11-24', inLanguage: 'nl-NL' }],
+  schema: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Bronnen en cijfers', url: SITE.domain + '/bronnen/', dateModified: '2026-12-29', inLanguage: 'nl-NL' }],
   body: `
 <h1>Bronnen en cijfers</h1>
 <p class="lead">Alle cijfers en prijzen die onze tools gebruiken, met de bron.</p>
@@ -107,29 +108,20 @@ export const bronnen = {
 <div class="table-wrap"><table class="data"><thead><tr><th>Aanbieder</th><th>Bron</th><th>Btw</th><th>Gecontroleerd</th></tr></thead><tbody>
 ${PAKKETTEN.map((a) => `<tr><td>${esc(a.naam)}</td><td>${a.bronnen.map((b) => `<a href="${b.url}" rel="noopener">${esc(b.titel)}</a>`).join('<br>')}</td><td>${a.btwPrijzen === 'excl' ? 'excl. btw' : '<span class="unk">niet vermeld</span>'}</td><td>${fmtDate(a.gecontroleerd || PCHECKED)}</td></tr>`).join('')}
 </tbody></table></div>
-<h2>Inkomstenbelasting 2026</h2>
-<p>Voor wie jonger is dan de AOW-leeftijd.</p>
-<div class="table-wrap"><table class="data"><thead><tr><th>Onderdeel</th><th>Waarde</th></tr></thead><tbody>
-${IB2026.brackets.map((b, i) => `<tr><td>Schijf ${i + 1}${b.upTo === Infinity ? ` (boven € ${nl(IB2026.brackets[i - 1].upTo, 0)})` : ` (t/m € ${nl(b.upTo, 0)})`}</td><td class="n">${pc(b.rate)}</td></tr>`).join('')}
-<tr><td>Algemene heffingskorting (max; afbouw ${pc(IB2026.ahk.rate)} vanaf € ${nl(IB2026.ahk.start, 0)})</td><td class="n">€ ${nl(IB2026.ahk.max, 0)}</td></tr>
-<tr><td>Arbeidskorting (max)</td><td class="n">€ ${nl(5685, 0)}</td></tr>
-<tr><td>Zelfstandigenaftrek (urencriterium ${nl(IB2026.urencriterium, 0)} uur)</td><td class="n">€ ${nl(IB2026.zelfstandigenaftrek, 0)}</td></tr>
-<tr><td>Startersaftrek</td><td class="n">€ ${nl(IB2026.startersaftrek, 0)}</td></tr>
-<tr><td>Mkb-winstvrijstelling</td><td class="n">${pc(IB2026.mkbRate)}</td></tr>
-<tr><td>Tariefaanpassing aftrekposten</td><td class="n">${pc(IB2026.tariefAanpassing)}</td></tr>
-<tr><td>Bijdrage Zvw ondernemer (tot € ${nl(IB2026.zvwMax, 0)})</td><td class="n">${pc(IB2026.zvwRate)}</td></tr>
-</tbody></table></div>
-${sourceList(['box1_2026', 'kortingen_2026', 'arbeidsinkomen', 'zelfstandigenaftrek_2026', 'mkb_2026', 'tariefaanpassing_2026', 'zvw_2026', 'urencriterium'], SOURCES)}
+<h2>Inkomstenbelasting 2027 en 2026</h2>
+<p>Voor wie jonger is dan de AOW-leeftijd. Urencriterium in beide jaren: ${nl(IB2026.urencriterium, 0)} uur.</p>
+${cijferTabel()}
+${sourceList(['tarieven_2027', 'aftrek_2027', 'zvw_2027', 'box1_2026', 'kortingen_2026', 'arbeidsinkomen', 'zelfstandigenaftrek_2026', 'mkb_2026', 'tariefaanpassing_2026', 'zvw_2026', 'urencriterium'], SOURCES)}
 <h2>Btw</h2>
 ${sourceList(['btw', 'kor'], SOURCES)}
-<h2>Minimumloon 2026</h2>
+<h2>Minimumloon 2027 en 2026</h2>
 <p>Voor de veelgestelde vragen bij de <a href="/zzp-uurtarief/">uurtarief-tool</a>. Het minimumloon geldt voor werknemers, niet voor zzp'ers.</p>
-${sourceList(['minimumloon_2026'], SOURCES)}
+${sourceList(['minimumloon_2027', 'minimumloon_2026', 'rechtsvermoeden_2027'], SOURCES)}
 <h2>Bankkoppelingen per bank</h2>
 <p>Voor de gids <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling in je boekhoudprogramma</a>.</p>
 <ul class="sources"><li><a href="https://kennisplein.snelstart.nl/klanten/s/article/de-nieuwe-generatie-bankkoppeling-via-psd2" rel="noopener">SnelStart Kennisplein – Een bankkoppeling maken</a></li><li><a href="https://kennisplein.snelstart.nl/klanten/s/article/een-uitgebreide-bankkoppeling-maken" rel="noopener">SnelStart Kennisplein – Een standaard of een uitgebreide bankkoppeling</a></li><li><a href="https://helpcenter.moneybird.nl/nl/articles/208068-bankkoppeling-via-ponto" rel="noopener">Moneybird Kennisbank – Bankkoppeling via Ponto</a></li><li><a href="https://helpcenter.moneybird.nl/nl/articles/208119-bankkoppeling-rabobank" rel="noopener">Moneybird Kennisbank – Bankkoppeling Rabobank</a></li></ul>
 <h2>Wijzigingen</h2>
-<ul><li>24 november 2026: Silvasoft-bronnen voor de proefperiode toegevoegd (home en gratis uitproberen).</li><li>19 oktober 2026: minimumloon 2026 (Rijksoverheid) en bankkoppelingen per bank (SnelStart, Moneybird) als bron toegevoegd.</li><li>11 oktober 2026: Informer MKB Basis aangepast naar € 34 p/m, zoals op informer.nl/prijzen staat.</li><li>10 oktober 2026: de energietools (einde salderen en thuisbatterij) en hun bronnen verwijderd; ze vielen buiten het zzp-thema.</li><li>10 oktober 2026: MoneyMonk toegevoegd (prijzen van moneymonk.nl). Alle prijzen opnieuw gecontroleerd; geen wijzigingen.</li><li>10 oktober 2026: Silvasoft toegevoegd als 9e aanbieder (prijzen en functies van silvasoft.nl).</li><li>9 oktober 2026: nieuw design en blog.</li><li>8 oktober 2026: eerste versie. Rompslomp: tarieven per 1 november 2026.</li></ul>`,
+<ul><li>29 december 2026: belastingregels, minimumloon en Zvw-bijdrage voor 2027 toegevoegd.</li><li>24 november 2026: Silvasoft-bronnen voor de proefperiode toegevoegd (home en gratis uitproberen).</li><li>19 oktober 2026: minimumloon 2026 (Rijksoverheid) en bankkoppelingen per bank (SnelStart, Moneybird) als bron toegevoegd.</li><li>11 oktober 2026: Informer MKB Basis aangepast naar € 34 p/m, zoals op informer.nl/prijzen staat.</li><li>10 oktober 2026: de energietools (einde salderen en thuisbatterij) en hun bronnen verwijderd; ze vielen buiten het zzp-thema.</li><li>10 oktober 2026: MoneyMonk toegevoegd (prijzen van moneymonk.nl). Alle prijzen opnieuw gecontroleerd; geen wijzigingen.</li><li>10 oktober 2026: Silvasoft toegevoegd als 9e aanbieder (prijzen en functies van silvasoft.nl).</li><li>9 oktober 2026: nieuw design en blog.</li><li>8 oktober 2026: eerste versie. Rompslomp: tarieven per 1 november 2026.</li></ul>`,
 };
 
 // Datum van de laatste inhoudelijke wijziging van /over/ (los van SITE.updated): lastmod in de sitemap.
@@ -251,7 +243,7 @@ export const disclaimer = {
 <div class="prose">
 <p class="lead">Onze tools en artikelen geven een indicatie. Ze zijn geen persoonlijk financieel, fiscaal of juridisch advies.</p>
 <ul>
-<li>We houden bedragen zo actueel en juist mogelijk, maar fouten zijn niet uitgesloten. Bedragen voor 2027 zijn deels nog voorstellen.</li>
+<li>We houden bedragen zo actueel en juist mogelijk, maar fouten zijn niet uitgesloten.</li>
 <li>Je eigen situatie (partner, ander inkomen, toeslagen, eigen woning) kan tot een andere uitkomst leiden.</li>
 <li>Logo's en merknamen zijn eigendom van de betreffende aanbieders. We gebruiken alleen logo's uit hun eigen beeldbank of van hun eigen site, om aan te geven welk pakket we bespreken.</li>
 <li>Prijzen van boekhoudprogramma's komen van de sites van de aanbieders op de vermelde datum. De informatie bij de aanbieder is leidend.</li>
