@@ -140,3 +140,30 @@ h1+.grid,h1+noscript+.grid,h1+form{margin-top:24px}
 main p,main li,main dd,main td{overflow-wrap:break-word}
 @media(max-width:374px){main p,main li,main dd{hyphens:auto;-webkit-hyphens:auto}}
 @media(hover:hover) and (min-width:900px){footer.site li a{padding:6px 0}}
+/* aankleding van de subpagina's (28-12-2026): kop met beeld, beeld op kaarten en een slotblok. Html: src/aankleding.mjs */
+.kopb{--rand:20px;--uit:var(--rand);width:100vw;margin:-28px 0 clamp(28px,4vw,48px) calc(-1*var(--uit));padding:14px var(--rand) 30px;background:#f5f5f7}
+.kopb-in{max-width:1016px}
+main .kopb h1{font-size:clamp(1.78rem,3.9vw,2.85rem);margin:.25em 0 .4em}
+.kopb .lead{margin-bottom:0}.kopb-t>:last-child{margin-bottom:0}
+.kopb-b{display:grid;place-items:center;margin-top:22px}.kopb-b img{display:block;width:auto;max-width:100%;height:auto;max-height:210px}
+@media(min-width:900px){
+  .kopb{--rand:max(32px,50vw - 508px);padding-top:22px;padding-bottom:44px}
+  .kopb-in{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:0 56px;align-items:center;min-height:340px}
+  .kopb-b{margin:0}.kopb-b img{max-height:380px}
+}
+.kopb .card,.kopb .ecta,.kopb .cta{background:#fff}
+.kaartb{display:grid;place-items:center;height:150px;margin:-4px 0 16px}.kaartb img{display:block;width:auto;max-width:100%;height:auto;max-height:150px}
+@media(min-width:641px){.postlist a.card:has(>.kaartb){position:relative;padding-left:292px;min-height:190px}.postlist a.card>.kaartb{position:absolute;left:26px;top:20px;bottom:20px;width:240px;height:auto;margin:0}}
+.middenb{display:grid;place-items:center;margin:2.6em 0 0;padding:26px;background:#f5f5f7;border-radius:28px}.middenb img{display:block;width:auto;max-width:min(100%,460px);height:auto;max-height:330px}
+:is(.slotb.slotb,.cta:has(>.slotb-b)){position:relative;display:block;background:#f5f5f7;border:0;border-radius:28px;padding:30px 24px;margin:clamp(44px,6vw,72px) 0 28px}
+.slotb-b{display:grid;place-items:center;margin-bottom:18px}.slotb-b img{display:block;width:auto;max-width:100%;height:auto;max-height:190px}
+:is(.slotb.slotb,.cta:has(>.slotb-b))>:is(h2,h3),.slotb-kop{font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:600;letter-spacing:-.03em;line-height:1.12;text-wrap:balance;margin:0 0 .5em;color:var(--ink)}
+:is(.slotb.slotb,.cta:has(>.slotb-b))>p{max-width:34em}:is(.slotb.slotb,.cta:has(>.slotb-b))>:last-child{margin-bottom:0}
+@media(min-width:760px){:is(.slotb.slotb,.cta:has(>.slotb-b)){padding:52px 44% 52px 48px;min-height:290px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.slotb-b{position:absolute;right:28px;top:24px;bottom:24px;width:38%;margin:0}.slotb-b img{max-height:260px}}
+@media print{.kopb-b,.kaartb,.middenb,.slotb-b{display:none}}
+/* artikelen staan hier in een smallere kolom: de kop loopt wel over de volle breedte */
+main .kopb{margin-top:-22px}
+main .wrap:has(>.article,>article,>.prose) .kopb{--uit:max(20px,50vw - 390px)}
+@media(min-width:900px){main .wrap:has(>.article,>article,>.prose) .kopb{--uit:max(32px,50vw - 378px)}}
+/* gidsenoverzicht: klein beeld voor elke gids */
+.gidslijst li>a:has(>.lijstb){gap:18px;min-height:84px}.lijstb{flex:none;display:grid;place-items:center;width:84px;height:64px}.lijstb img{display:block;width:auto;max-width:100%;height:auto;max-height:64px}
