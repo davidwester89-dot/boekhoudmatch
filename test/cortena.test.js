@@ -40,3 +40,9 @@ test('Cortena: titel, omschrijving, beelden en links ernaartoe', () => {
   for (const b of [vergelijken.body, aanbiederPages.find((p) => p.path === '/exact/').body, readFileSync('content/gids/boekhoudprogramma-bv.md', 'utf8')]) assert.match(b, /\/cortena\//);
   assert.match(cortena.body, /geen boekhoudprogramma/);
 });
+
+test('Cortena: staat buiten het filter van de vergelijking (geen data-vanaf, dus het script mag hem niet lezen)', () => {
+  assert.match(readFileSync('src/assets/js/vergelijken.js', 'utf8'), /querySelectorAll\('#vcards \.vcard'\)/);
+  const lijst = vergelijken.body.slice(vergelijken.body.indexOf('id="vcards"'), vergelijken.body.indexOf('id="f-none"'));
+  assert.doesNotMatch(lijst, /cortena/i);
+});

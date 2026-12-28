@@ -5,7 +5,7 @@ noindexMetParams();
 const form = document.getElementById('filters');
 const euro = (x) => '€ ' + x.toFixed(2).replace('.', ',');
 const rows = [...document.querySelectorAll('table.compare tbody tr')];
-const cards = [...document.querySelectorAll('.vcard')];
+const cards = [...document.querySelectorAll('#vcards .vcard')];
 const orig = new Map(cards.map((c) => [c, c.querySelector('[data-vanaf]').textContent]));
 const ids = new Set((new URLSearchParams(location.search).get('aanbieders') || '').split(',').filter((id) => cards.some((c) => c.dataset.v === id)));
 if (ids.size) {
