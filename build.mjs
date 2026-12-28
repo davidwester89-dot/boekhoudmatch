@@ -1,6 +1,7 @@
 import { subidsPerPagina } from './src/subid-per-pagina.mjs';
 import { nuchterDatum } from './src/nuchter-datums.mjs';
 import { vulAuteur } from './src/auteurs.mjs';
+import { kleedAan } from './src/aankleding.mjs';
 import { mkdirSync, writeFileSync, readFileSync, cpSync, rmSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { layout, SITE, RELATED } from './src/layout.mjs';
@@ -19,7 +20,7 @@ import { REDIRECTS, redirectPage } from './src/redirects.mjs';
 const OUT = 'dist';
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
-const write = (p, s) => { mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, vulAuteur(p, s)); };
+const write = (p, s) => { mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, p.endsWith('.html') ? kleedAan(vulAuteur(p, s), p.slice(OUT.length).replace(/\\/g, '/').replace(/index\.html$/, '')) : vulAuteur(p, s)); };
 
 // Blog: content/blog/*.md → /blog/<slug>/ (nieuwste eerst). Posts met een datum in de toekomst worden overgeslagen.
 const today = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);
