@@ -1,10 +1,13 @@
 // Welk beeld hoort bij welke pagina (zie aankleding.mjs). De eerste regel die past, telt. Beelden: src/assets/img/kop/<naam>.webp en <naam>-k.webp.
 // Nieuwe pagina's en blogs krijgen vanzelf een beeld via de woorden in het adres; wil je iets anders, zet dan een regel bovenaan.
 const PAKKET = /^\/(moneybird|moneymonk|jortt|e-boekhouden|exact|informer|netto|rompslomp|silvasoft|snelstart|tellow)\/$/;
+import { existsSync } from 'node:fs';
+// A vs B: de logo's van de twee pakketten naast elkaar (src/assets/logos/<naam>.webp); ontbreekt een logo, dan telt de volgende regel.
+const paar = (pad) => pad.split('/').filter(Boolean).at(-1).split('-vs-').map((m) => `logo-${m}`).join('+');
 export const REGELS = [
   [/^\/$/, null], [/^\/cortena\/$/, 'factuur'],
   [/^\/blog\/$/, 'blog'], [/^\/(gidsen|bronnen)\/$/, 'gidsen'], [/^\/contact\//, 'contact'], [/^\/(privacy|disclaimer|voorwaarden)\//, 'privacy'],
-  [/^\/over\//, 'pakket'], [/boekhoudprogramma-kiezen/, 'pakket'], [/boekhoudprogramma-vergelijken/, 'vergelijken'], [/-vs-|alternatief/, 'versus'],
+  [/^\/over\//, 'pakket'], [/boekhoudprogramma-kiezen/, 'pakket'], [/boekhoudprogramma-vergelijken/, 'vergelijken'], [/-vs-/, paar], [/-vs-|alternatief/, 'versus'],
   [/salderen|belastingplan|schijnzelf/, 'jaar2027'], [/bankkoppeling|zakelijke-rekening/, 'bank'], [/peppol|e-factuur/, 'peppol'], [/webshop/, 'webshop'],
   [/bewaarplicht/, 'ordners'], [/btw|kor-/, 'btw'], [/voorschotfactuur|factuur/, 'factuur'], [/uren|uurtarief/, 'uren'], [/overstap/, 'overstap'],
   [/inkomen|inkomstenbelasting|voorlopige|kia/, 'inkomen'], [/kost|gratis|prijs/, 'kosten'], [/terugverdien/, 'rekenen'],
@@ -25,7 +28,13 @@ export const SLOT = {
     : { kop: 'Welk boekhoudprogramma past bij jou?', zin: 'Acht korte vragen, gratis en zonder account. Je ziet meteen welk pakket past en wat het kost.', knop: `<a class="btn" href="${base}/boekhoudprogramma-kiezen/" data-cta="slot_match">Doe de match</a>` }),
 };
 export const KAART_OVERSLAAN = /^$/; // pagina's waar kaarten geen beeld krijgen
-// Gidsenoverzicht: een klein beeld voor elke gids in de lijst.
+// Gidsenoverzicht: een klein beeld voor elke gids in de lijst; bij A vs B de twee iconen uit scripts/merken (het hele logo is daar te klein). build.mjs kopieert ICONEN.
+export const ICONEN = new Set();
+const iconen = (naam) => {
+  const f = naam.split('+').map((n) => `${n.slice(5).replace(/-/g, '')}.png`);
+  if (!naam.includes('+') || !f.every((x) => existsSync(`scripts/merken/${x}`))) return '';
+  return `<span class="duo n2">${f.map((x) => { ICONEN.add(x); return `<span class="logob"><img src="/img/merken/${x}" width="64" height="64" alt="" loading="lazy" decoding="async"></span>`; }).join('')}</span>`;
+};
 export const EIGEN = {
-  na: (html, pad, beeld, beeldVoor) => (pad !== '/gidsen/' ? html : html.replace(/<li><a href="(\/[^"]+)">(?=<strong>)/g, (t, h) => { const n = beeldVoor(h); return n ? `${t}<!--a--><span class="lijstb">${beeld(n, { klein: true })}</span><!--/a-->` : t; })),
+  na: (html, pad, beeld, beeldVoor) => (pad !== '/gidsen/' ? html : html.replace(/<li><a href="(\/[^"]+)">(?=<strong>)/g, (t, h) => { const n = beeldVoor(h); return n ? `${t}<!--a--><span class="lijstb">${iconen(n) || beeld(n, { klein: true })}</span><!--/a-->` : t; })),
 };
