@@ -86,7 +86,7 @@ ${prijslijst(START)}
 
 <section class="hs hs-terra" id="netto"><div class="wrap">
 <div class="bon-uitleg"><h2>En wat houd je zelf over?</h2>
-<p class="intro">Schuif naar je winst. De bon rekent met de belastingregels van 2026.</p>
+<p class="intro">Schuif naar je winst. De bon rekent met de belastingregels van 2027.</p>
 <div class="schuif"><label for="winst">Winst per jaar</label><output for="winst" id="winst-uit">${bon.winst}</output><input type="range" id="winst" min="10000" max="120000" step="1000" value="${WINST}" style="--v:${((WINST - 10000) / 110000 * 100).toFixed(1)}%"></div>
 <p class="actions"><a class="btn licht" href="/zzp-netto-inkomen/">Reken met jouw cijfers</a><a class="meer" href="/zzp-uurtarief/">Bereken je uurtarief</a></p></div>
 <div class="printer" id="printer"><div class="gleuf"></div><div class="baan"><div class="bon">

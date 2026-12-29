@@ -35,12 +35,12 @@ test('Match-knop boven en onder op elke aanbiederpagina en blogpost (data-cta ma
   assert.match(post.body, /data-cta="match_top"[\s\S]*<p>tekst<\/p>[\s\S]*data-cta="match_bottom"/);
 });
 
-test('Uurtarief: title <= 60 met tarief en uurloon; FAQ minimumuurloon 2026 (Rijksoverheid) en tarief bepalen', () => {
+test('Uurtarief: title <= 60 met tarief en uurloon; FAQ minimumuurloon 2027 (Rijksoverheid) en tarief bepalen', () => {
   assert.ok(uurtarief.title.length <= 60);
   assert.match(uurtarief.title, /tarief en uurloon/);
   const names = uurtarief.schema.find((s) => s['@type'] === 'FAQPage').mainEntity.map((q) => q.name);
-  assert.ok(names.includes('Wat is het minimumuurloon in 2026?') && names.includes('Hoe bepaal je je zzp-tarief?'));
-  assert.match(uurtarief.body, /€ 14,71 bruto per uur vanaf 1 januari 2026, en € 14,99 bruto per uur vanaf 1 juli 2026/);
+  assert.ok(names.includes('Wat is het minimumuurloon in 2027?') && names.includes('Hoe bepaal je je zzp-tarief?'));
+  assert.match(uurtarief.body, /€ 15,29 bruto per uur vanaf 1 januari 2027/);
 });
 
 test('Interne links: Jortt kosten en boekhoudpakket voor een bv precies één keer op home en vergelijken', () => {

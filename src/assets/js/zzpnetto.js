@@ -1,10 +1,12 @@
 import { bindForm, setText, rows } from './form.js';
 import { zzpNetto } from './lib/zzp.js';
-import { euro, pct } from './lib/format.js';
+import { euro, pct, getal } from './lib/format.js';
+import { ibJaar } from './lib/ib.js';
 
 bindForm(document.getElementById('form'), (v) => {
+  const P = ibJaar(v.jaar);
   const winst = (v.omzet || 0) - (v.kosten || 0);
-  const r = zzpNetto({ winst, urencriterium: v.uren, starter: v.starter, inkomensvoorzieningen: v.voorz });
+  const r = zzpNetto({ winst, urencriterium: v.uren, starter: v.starter, inkomensvoorzieningen: v.voorz }, P);
   setText('out-netto', euro(r.nettoPerMaand));
   const omzet = v.omzet || 0;
   setText('out-reserve', winst > 0
@@ -25,7 +27,7 @@ bindForm(document.getElementById('form'), (v) => {
     ['Algemene heffingskorting', '− ' + euro(r.algemeneHeffingskorting)],
     ['Arbeidskorting', '− ' + euro(r.arbeidskorting)],
     ['Te betalen inkomstenbelasting', euro(r.inkomstenbelasting)],
-    ['Zvw-bijdrage (4,85%)', euro(r.zvw)],
+    [`Zvw-bijdrage (${getal(P.zvwRate * 100, 2)}%)`, euro(r.zvw)],
     ['Netto per jaar' + (r.inkomensvoorzieningen ? ' (na AOV/lijfrente)' : ''), euro(r.nettoNaVoorzieningen), 'total'],
   );
   rows(document.getElementById('out-table'), list);

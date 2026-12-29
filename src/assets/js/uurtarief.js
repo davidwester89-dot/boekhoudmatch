@@ -1,9 +1,10 @@
 import { bindForm, setText, rows } from './form.js';
 import { uurtarief, uurtariefVanuitSalaris } from './lib/zzp.js';
 import { euro, euro2, getal } from './lib/format.js';
+import { ibJaar } from './lib/ib.js';
 
 bindForm(document.getElementById('form'), (v) => {
-  const sal = v.modus === 'salaris';
+  const sal = v.modus === 'salaris', P = ibJaar(v.jaar);
   document.getElementById('m-netto').hidden = sal;
   document.getElementById('m-salaris').hidden = !sal;
   const common = {
@@ -11,8 +12,8 @@ bindForm(document.getElementById('form'), (v) => {
     werkweken: v.weken || 0, urenPerWeek: v.uren || 0, declarabelPct: (v.declarabel || 0) / 100, starter: v.starter,
   };
   const r = sal
-    ? uurtariefVanuitSalaris({ ...common, brutoMaand: v.brutoMaand || 0, vakantiegeldPct: (v.vakantiegeld || 0) / 100, dertiendeMaand: v.dertiende, pensioenWerknemerPct: (v.pensioenWn || 0) / 100 })
-    : uurtarief({ ...common, doelNettoMaand: v.doelNetto || 0 });
+    ? uurtariefVanuitSalaris({ ...common, brutoMaand: v.brutoMaand || 0, vakantiegeldPct: (v.vakantiegeld || 0) / 100, dertiendeMaand: v.dertiende, pensioenWerknemerPct: (v.pensioenWn || 0) / 100 }, P)
+    : uurtarief({ ...common, doelNettoMaand: v.doelNetto || 0 }, P);
   setText('out-tarief', Number.isFinite(r.uurtariefExBtw) ? euro2(r.uurtariefExBtw) + ' per uur' : '–');
   setText('out-sub', Number.isFinite(r.uurtariefExBtw) ? `Inclusief 21% btw: ${euro2(r.uurtariefInclBtw)} per uur. Over ${getal(r.declarabeleUren)} declarabele uren per jaar.` : 'Vul je uren in.');
   const al = document.getElementById('out-alert');

@@ -9,6 +9,7 @@ import { uitgaand } from '../src/lib/partnerlinks.js';
 import { AANTALLEN, pakketBij, volgordeBij } from '../src/lib/prijsbij.js';
 import { bonRegels } from '../src/lib/bon.js';
 import { zzpNetto } from '../src/lib/zzp.js';
+import { IB2027 } from '../src/lib/ib.js';
 import { layout } from '../src/layout.mjs';
 
 const lees = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
@@ -69,7 +70,7 @@ test('match op de homepage: volgorde komt uit match.js en kijkt niet naar partne
 test('bon: zelfde rekenregels als de netto-inkomentool', () => {
   const cijfer = (t) => Number(t.replace(/[^\d]/g, ''));
   for (const w of [10000, 45000, 120000]) {
-    const b = bonRegels(w), r = zzpNetto({ winst: w, urencriterium: true, starter: false });
+    const b = bonRegels(w), r = zzpNetto({ winst: w, urencriterium: true, starter: false }, IB2027);
     assert.equal(cijfer(b.netto), Math.round(r.netto)); assert.equal(cijfer(b.maand), Math.round(r.netto / 12));
     assert.ok(Math.abs(cijfer(b.winst) - cijfer(b.ib) - cijfer(b.zvw) - cijfer(b.netto)) <= 1, `optelling bij ${w}`);
   }
