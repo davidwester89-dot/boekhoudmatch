@@ -5,7 +5,7 @@ import { SITE, esc, faqSchema } from '../layout.mjs';
 import { CORTENA, cortenaKnop } from '../lib/factuurverwerking.mjs';
 import { PTAG } from '../lib/weergave.mjs';
 
-const UPDATED = '2026-12-28';
+const UPDATED = '2026-12-29';
 const faq = [
   ['Is Cortena een boekhoudprogramma?', 'Nee. Cortena verwerkt facturen en werkt naast je boekhoudprogramma. Je boekhouding, btw-aangifte en jaarcijfers blijven in bijvoorbeeld Exact Online of Twinfield.'],
   ['Wat kost Cortena?', 'Er staat geen prijs op de site. Je krijgt een offerte op basis van je aantal facturen per maand, het aantal bedrijven en de software die je gebruikt. Volgens Cortena heb je die binnen een werkdag na een gesprek van 30 minuten.'],
@@ -39,13 +39,13 @@ ${cortenaKnop('cortena_top')}
 <li><strong>Twinfield:</strong> Cortena maakt eerst een voorlopige boeking in het inkoopdagboek. Na goedkeuring wordt dezelfde boeking definitief.</li>
 <li><strong>Business Central:</strong> goedgekeurde inkoop- en verkoopfacturen gaan klaar om te boeken naar Business Central.</li>
 </ul>
-<p>Heb je meer bedrijven, dan verwerk je ze samen in Cortena, elk met een eigen rekeningschema en eigen regels. Zoek je nog een boekhoudprogramma? Bekijk dan <a href="/exact/">Exact: prijzen en pakketten</a> of <a href="/boekhoudprogramma-bv/">boekhoudprogramma's voor een bv</a>.</p>
+<p>Heb je meerdere bedrijven, dan verwerk je ze samen in Cortena, elk met een eigen rekeningschema en eigen regels. Zoek je nog een boekhoudprogramma? Bekijk dan <a href="/exact/">Exact: prijzen en pakketten</a> of <a href="/boekhoudprogramma-bv/">boekhoudprogramma's voor een bv</a>.</p>
 
 <h2>Een voorbeeld</h2>
 <p>Stel, je bedrijf krijgt 400 inkoopfacturen per maand en twee mensen verwerken die in Exact Online. Kost elke factuur 4 minuten overtypen en rondsturen, dan is dat bijna 27 uur per maand. Gaat dat met een voorstel dat je alleen controleert naar 1 minuut, dan blijft er bijna 7 uur over. Reken dit na met je eigen aantallen voordat je een offerte vergelijkt.</p>
 
 <div class="grid cards two">
-<div class="card"><h2 class="h3">Voor wie wel</h2><ul><li>Je verwerkt elke maand veel inkoopfacturen.</li><li>Meer mensen moeten facturen goedkeuren.</li><li>Je hebt meer bedrijven of administraties.</li></ul></div>
+<div class="card"><h2 class="h3">Voor wie wel</h2><ul><li>Je verwerkt elke maand veel inkoopfacturen.</li><li>Meerdere mensen moeten facturen goedkeuren.</li><li>Je hebt meerdere bedrijven of administraties.</li></ul></div>
 <div class="card"><h2 class="h3">Voor wie niet</h2><ul><li>Je bent zzp'er met een paar facturen per maand.</li><li>Je zoekt een boekhoudprogramma met btw-aangifte.</li><li>Je wilt vooraf een vaste prijs zien.</li></ul></div>
 </div>
 
