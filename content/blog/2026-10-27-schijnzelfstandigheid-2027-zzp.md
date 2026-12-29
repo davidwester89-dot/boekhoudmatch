@@ -67,7 +67,7 @@ Werk je voor particulieren, dan geldt het rechtsvermoeden niet. Dat staat in de 
 
 ### Waarom staat er € 36 in de wet?
 
-In de wet zoals die is aangenomen staat € 36 per uur. Dat bedrag stijgt mee met het wettelijk minimumloon. De minister heeft het daarom in een aparte regeling aangepast: € 38 op 31 december 2026 en € 39 vanaf 1 januari 2027. Kom je ergens nog € 36 of € 38 tegen, dan is dat een ouder bedrag.
+In de wet zoals die is aangenomen, staat € 36 per uur. Dat bedrag stijgt mee met het wettelijk minimumloon. De minister heeft het daarom in een aparte regeling aangepast: € 38 op 31 december 2026 en € 39 vanaf 1 januari 2027. Kom je ergens nog € 36 of € 38 tegen, dan is dat een ouder bedrag.
 
 ### 39 euro per uur als zzp'er: ben je daarboven veilig?
 

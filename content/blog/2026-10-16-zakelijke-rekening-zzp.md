@@ -3,7 +3,7 @@ title: Zakelijke rekening zzp: verplicht of niet?
 seo_title: Zakelijke rekening zzp: verplicht of niet?
 description: Is een zakelijke rekening verplicht als zzp'er? Per rechtsvorm uitgelegd volgens KVK, plus wat je nodig hebt om er een te openen.
 date: 2026-10-16
-updated: 2026-12-26
+updated: 2026-12-29
 checked: 2026-10-16
 image: zakelijke-rekening-zzp
 image_alt: Schema zakelijke rekening per rechtsvorm: bij een eenmanszaak of vof meestal niet verplicht maar handig, bij een bv of nv in de praktijk wel nodig
@@ -56,7 +56,7 @@ Welke het beste past, lees je in [bankkoppeling in je boekhoudprogramma: wel of 
 
 ## Wat heb je nodig om een zakelijke rekening te openen?
 
-Je hebt meestal eerst een KVK-nummer nodig, dus schrijf je bedrijf in voordat je een rekening aanvraagt. KVK noemt dat een bank vaak vraagt om:
+Je hebt meestal eerst een KVK-nummer nodig, dus schrijf je bedrijf in voordat je een rekening aanvraagt. Volgens KVK vraagt een bank vaak om:
 
 1. Een geldig identiteitsbewijs.
 2. Je KVK-nummer.
