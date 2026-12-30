@@ -160,7 +160,7 @@ export const PAKKETTEN = [
     ],
   },
   {
-    id: 'moneymonk', naam: 'MoneyMonk', site: 'https://www.moneymonk.nl', gecontroleerd: '2026-10-10',
+    id: 'moneymonk', naam: 'MoneyMonk', site: 'https://www.moneymonk.nl', gecontroleerd: '2026-12-30',
     bronnen: [
       { url: 'https://www.moneymonk.nl/prijzen', titel: 'MoneyMonk – Prijzen' },
       { url: 'https://www.moneymonk.nl/starterskorting', titel: 'MoneyMonk – Starterskorting' },
@@ -169,7 +169,7 @@ export const PAKKETTEN = [
       { url: 'https://www.moneymonk.nl/boekhouden/urenregistratie', titel: 'MoneyMonk – Urenregistratie' },
       { url: 'https://www.moneymonk.nl/boekhouden/offerte-maken', titel: 'MoneyMonk – Offerte maken' },
     ],
-    btwPrijzen: null, // prijspagina vermeldt niet of prijzen excl. of incl. btw zijn
+    btwPrijzen: 'excl', // prijspagina: "Alle prijzen zijn exclusief btw" (30-12-2026)
     rechtsvormen: null, eigenRekening: false, partner: null,
     actie: null,
     noot: 'Limieten gaan over verwerkte banktransacties per maand en omzet per jaar. Gratis PSD2-bankkoppeling voor al je bankrekeningen in elk pakket. Btw-aangifte doe je vanuit de software; voor de IB-aangifte maakt het pakket een balans en winst-en-verliesrekening die je overneemt. Functies staan op de functiepagina’s, niet per pakket.',

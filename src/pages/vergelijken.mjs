@@ -54,8 +54,8 @@ const CDATA = PAKKETTEN.map((a) => [checked(a), a.naam]).sort((x, y) => x[0].loc
 const C_OUD = CDATA[0][0], C_NIEUW = CDATA.at(-1)[0];
 // Laatste tekstwijziging van deze pagina (FAQ 'periodiek' i.p.v. 'Elke maand', techronde 19-11, push 23-11). Sitemapdatum = de nieuwste van tekst en prijscontrole.
 export const TEKST_UPDATED = '2026-12-28'; // 28-12: blok factuurverwerking (Cortena). Eerder 26-12: FAQ mkb (GSC pos 5-8). Eerder 17-12: e-Boekhouden geen partner meer (Awin stopt), FAQ zonder Awin. Eerder 15-12: FAQ noemt partnerprogramma Netto. Eerder 14-12: 14-12: taalronde (FAQ volgorde). Eerder 11-12: 11-12: link naar vs-gids e-Boekhouden vs Jortt. Eerder 8-12: 8-12: link naar nieuwe vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag (3-12)
-const C_LATER = CDATA.filter(([d]) => d === C_NIEUW).map(([, n]) => n);
-const controleTekst = C_OUD === C_NIEUW ? `De laatste controle was op ${fmtDate(C_NIEUW)}.` : `Alle prijzen zijn gecontroleerd op ${fmtDate(C_OUD)}; die van ${C_LATER.join(' en ')} opnieuw op ${fmtDate(C_NIEUW)}.`;
+const C_LATER = CDATA.filter(([d]) => d > C_OUD).map(([, n]) => n);
+const controleTekst = C_OUD === C_NIEUW ? `De laatste controle was op ${fmtDate(C_NIEUW)}.` : `De meeste prijzen zijn gecontroleerd op ${fmtDate(C_OUD)}. Die van ${new Intl.ListFormat('nl').format(C_LATER)} controleerden we later, het laatst op ${fmtDate(C_NIEUW)}.`;
 const prijs = (a, p) => PAKKETTEN.find((x) => x.id === a).plannen.find((x) => x.id === p).prijs;
 const faq = [
   ['Wat is het goedkoopste boekhoudprogramma voor zzp\'ers?', `Gratis en heel goedkope pakketten, zoals Tellow Gratis, Rompslomp Starter en Moneybird Compact, hebben strenge limieten. Voor btw-aangifte en 5 facturen en 5 uitgaven per maand is ${goedkoopst.top.a.naam} ${goedkoopst.top.p.naam} (${e2(goedkoopst.top.prijs)} p/m) het goedkoopst. Stuur je maar af en toe een factuur? Dan is onze gratis <a href="/offerte-factuur-maken/">factuurtool</a> misschien genoeg.`],

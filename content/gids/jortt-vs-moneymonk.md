@@ -4,7 +4,7 @@ seo_title: Jortt vs MoneyMonk 2026: prijs en limiet | BoekhoudMatch
 description: Jortt of MoneyMonk? Prijzen, limieten, btw-aangifte, bankkoppeling en hulp bij de IB-aangifte naast elkaar, met de uitkomst van de match. Met bron.
 crumb: Jortt vs MoneyMonk
 published: 2026-10-10
-updated: 2026-12-17
+updated: 2026-12-30
 vendors: jortt, moneymonk
 related:
 - Jortt: prijzen en pakketten | /jortt/
@@ -46,7 +46,7 @@ Allebei noemen ze urenregistratie en offertes. Bij Jortt zitten die ook in het g
 
 ## Rechtsvorm en btw op de prijs
 
-Jortt ZZP is alleen voor een eenmanszaak; MKB en Plus noemen ook vof en bv. MoneyMonk noemt geen rechtsvormen; bij ons staat dat als “niet vermeld”. Jortt noemt prijzen exclusief btw. Bij MoneyMonk staat niet op de prijspagina of de prijzen in- of exclusief btw zijn.
+Jortt ZZP is alleen voor een eenmanszaak; MKB en Plus noemen ook vof en bv. MoneyMonk noemt geen rechtsvormen; bij ons staat dat als “niet vermeld”. Allebei noemen ze prijzen exclusief btw.
 
 ## Acties
 

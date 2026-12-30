@@ -59,6 +59,12 @@ test('prijslijst: goedkoopste pakket dat het aantal aankan; nooit gratis factuur
   assert.deepEqual(r.map((x) => x.naam), ['D', 'A', 'C', 'B']);
 });
 
+test('prijslijst: n facturen en n bonnen is 2n banktransacties, voor elke aanbieder gelijk (30-12)', () => {
+  const plan = (id, n) => pakketBij(PAKKETTEN.find((a) => a.id === id), n)?.id;
+  assert.deepEqual([10, 25, 100].map((n) => plan('moneymonk', n)), ['basis', 'pro', 'ultra']);
+  assert.deepEqual([10, 25, 100].map((n) => plan('moneybird', n)), ['start', 'groei', 'compleet']);
+});
+
 test('match op de homepage: volgorde komt uit match.js en kijkt niet naar partnerschap', () => {
   const js = lees('src/assets/js/home.js');
   assert.match(js, /import \{[^}]*\} from '\.\/lib\/match\.js'/);
