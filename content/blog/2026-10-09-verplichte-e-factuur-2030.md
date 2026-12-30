@@ -3,7 +3,7 @@ title: Verplichte e-factuur vanaf 2030: wat betekent het voor zzp'ers?
 seo_title: Verplichte e-factuur 2030: wat zzp'ers moeten weten
 description: Het kabinet wil e-facturatie voor zakelijke klanten verplichten vanaf 1 juli 2030. Wat is een e-factuur, voor wie geldt het en wat kun je nu al doen?
 date: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-30
 tools: /boekhoudprogramma-kiezen/, /boekhoudprogramma-vergelijken/, /offerte-factuur-maken/, /btw-berekenen/
 sources:
 - Rijksoverheid: Kabinet kiest voor invoering e-facturatie en rapportage voor bedrijven (11 september 2026) | https://www.rijksoverheid.nl/actueel/nieuws/2026/09/11/kabinet-kiest-voor-invoering-e-facturatie-en-rapportage-voor-bedrijven
@@ -12,10 +12,11 @@ sources:
 - Ondernemersplein: E-factureren aan de overheid | https://ondernemersplein.overheid.nl/wetten-en-regels/een-e-factuur-versturen-naar-de-overheid/
 - Belastingdienst: kleineondernemersregeling (KOR) | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/
 - Belastingdienst: uiterste aangifte- en betaaldatums btw | https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-aangifte-en-betaaldatums
+- Tweede Kamer: kabinetsreactie en internetconsultatie elektronisch factureren (ViDA) | https://www.tweedekamer.nl/downloads/document?id=2026D59170
 ---
 Stuur je je facturen nu als pdf per mail? Dan verandert er de komende jaren waarschijnlijk iets. Op 11 september 2026 maakte het kabinet bekend dat het e-facturatie voor zakelijke klanten wil verplichten, ook voor facturen binnen Nederland. In dit artikel lees je wat dat betekent, voor wie het geldt en wat je nu al kunt doen.
 
-> **Let op: dit is een voornemen, nog geen wet.** Het kabinet werkt het wetsvoorstel nog uit. Dit najaar volgt een internetconsultatie en het voorstel gaat naar verwachting vóór de zomer van 2027 naar de Tweede Kamer. Details kunnen dus nog veranderen.
+> **Let op: dit is een voornemen, nog geen wet.** Het kabinet werkt het wetsvoorstel nog uit. De internetconsultatie liep tot en met 16 december 2026. Het voorstel gaat naar verwachting na de zomer van 2027 naar de Tweede Kamer. Details kunnen dus nog veranderen.
 
 ## Wat is een e-factuur?
 
@@ -60,16 +61,16 @@ De Belastingdienst gaat met veel bedrijfsgegevens werken. Het kabinet noemt veil
 
 ## Wat kun je nu al doen?
 
-Je hoeft vandaag nog niets te veranderen. Maar een paar dingen nu regelen, scheelt straks stress:
+Je hoeft vandaag nog niets te veranderen. Maar een paar dingen nu regelen scheelt straks stress:
 
 1. **Check je boekhoudprogramma.** Kan het e-facturen maken en ontvangen, en is het aangesloten op Peppol (of staat dat op de planning)? Vaak heb je geen nieuw pakket nodig. In onze [vergelijking](/boekhoudprogramma-vergelijken/) zie je wat de pakketten kosten.
 2. **Factureer vanuit één systeem.** Maak je facturen nu nog in Word of Excel? Overstappen naar een boekhoudprogramma maakt de stap naar e-facturen later klein.
 3. **Houd je klantgegevens op orde.** Juiste bedrijfsnamen, adressen, KVK- en btw-nummers maken automatische verwerking makkelijker.
 4. **Zit je rond de KOR-grens?** Houd je omzet in de gaten. Ga je over de € 20.000, dan ga je btw rekenen en val je ook onder de e-factuurplicht.
-5. **Volg de internetconsultatie.** Dit najaar kun je reageren op het conceptwetsvoorstel. Wij werken dit artikel bij zodra er meer bekend is.
+5. **Volg het wetsvoorstel.** De internetconsultatie is op 16 december 2026 gesloten. Wij werken dit artikel bij zodra er meer bekend is.
 
-## Ondertussen: btw-aangifte over het derde kwartaal
+## Ondertussen: btw-aangifte over het vierde kwartaal
 
-Doe je per kwartaal btw-aangifte? De aangifte en betaling over juli tot en met september 2026 moeten uiterlijk **31 oktober 2026** binnen zijn bij de Belastingdienst. Let op: het geld moet dan ook echt op de rekening van de Belastingdienst staan. Wil je snel een btw-bedrag checken, gebruik dan onze [btw-calculator](/btw-berekenen/). Hoe je de aangifte invult en betaalt, lees je in [btw-aangifte doen als zzp'er: stappenplan en deadline Q3](/blog/btw-aangifte-doen-zzp/).
+Doe je per kwartaal btw-aangifte? De aangifte en betaling over oktober tot en met december 2026 moeten uiterlijk **31 januari 2027** binnen zijn bij de Belastingdienst. Dat is een zondag, dus betaal uiterlijk vrijdag 29 januari. Let op: het geld moet dan ook echt op de rekening van de Belastingdienst staan. Wil je snel een btw-bedrag checken, gebruik dan onze [btw-calculator](/btw-berekenen/). Hoe je de aangifte invult en betaalt, lees je in [btw-aangifte doen als zzp'er: stappenplan en deadline Q4](/blog/btw-aangifte-doen-zzp/).
 
 Twijfel je welk boekhoudprogramma bij je past, ook met het oog op e-facturen? Doe de [boekhoudmatch](/boekhoudprogramma-kiezen/): 8 vragen, met echte prijzen.
