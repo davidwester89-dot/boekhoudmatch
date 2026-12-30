@@ -1,6 +1,6 @@
 ---
-title: Boekhoudprogramma voor een vof (2026)
-seo_title: Boekhoudprogramma vof 2026: wat past? | BoekhoudMatch
+title: Boekhoudprogramma voor een vof (2027)
+seo_title: Boekhoudprogramma vof 2027: wat past? | BoekhoudMatch
 description: Een boekhoudprogramma voor je vof? Welke aanbieders de vof noemen, wat het kost en waar je op let met twee of meer vennoten. Met prijs, bron en datum.
 crumb: Boekhoudprogramma vof
 published: 2026-10-10

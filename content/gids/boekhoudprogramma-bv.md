@@ -1,9 +1,9 @@
 ---
-title: Boekhoudprogramma voor een bv (2026)
-seo_title: Boekhoudprogramma bv 2026: wat past? | BoekhoudMatch
+title: Boekhoudprogramma voor een bv (2027)
+seo_title: Boekhoudprogramma bv 2027: wat past? | BoekhoudMatch
 description: Welk boekhoudprogramma kun je met een bv gebruiken? Aanbieders die de bv noemen, prijzen, limieten en waar je op let met jaarrekening en btw.
 crumb: Boekhoudprogramma bv
-updated: 2026-12-28
+updated: 2026-12-30
 vendors: moneybird, jortt
 related:
 - Boekhoudprogramma voor een vof | /boekhoudprogramma-vof/

@@ -1,10 +1,10 @@
 ---
-title: Boekhoudprogramma voor een eenmanszaak (2026)
-seo_title: Boekhoudprogramma eenmanszaak 2026 | BoekhoudMatch
+title: Boekhoudprogramma voor een eenmanszaak (2027)
+seo_title: Boekhoudprogramma eenmanszaak 2027 | BoekhoudMatch
 description: Welk boekhoudprogramma past bij je eenmanszaak? Alle pakketten voor een eenmanszaak met prijs, limiet en bron, en waar je op let bij btw, bank en IB.
 crumb: Boekhoudprogramma eenmanszaak
 published: 2026-10-10
-updated: 2026-12-14
+updated: 2026-12-30
 vendors: eboekhouden, moneybird, jortt, moneymonk
 related:
 - Beste boekhoudprogramma voor zzp'ers | /beste-boekhoudprogramma-zzp/

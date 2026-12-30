@@ -127,7 +127,7 @@ ${faqHtml(faq)}
 `;
 
 export default {
-  path, title: 'Boekhoudpakket zzp vergelijken 2026 | BoekhoudMatch', og: 'vergelijken', ogTitle: 'Boekhoudprogramma\'s vergelijken 2026',
+  path, title: 'Boekhoudpakket zzp vergelijken 2027 | BoekhoudMatch', og: 'vergelijken', ogTitle: 'Boekhoudprogramma\'s vergelijken 2026',
   description: `Vergelijk ${N_PAK} pakketten van ${N_AANB} boekhoudprogramma's op prijs, limieten, btw-aangifte en bankkoppeling. Filter op je situatie. Met bron en datum.`,
   crumb: 'Boekhoudprogramma vergelijken', body, scripts: ['/js/vergelijken.js'], updated: [C_NIEUW, TEKST_UPDATED].sort().at(-1), stamp: { checked: PAKKETTEN.map(checked).sort()[0], updated: [C_NIEUW, TEKST_UPDATED].sort().at(-1) },
   schema: [faqSchema(faq), {
