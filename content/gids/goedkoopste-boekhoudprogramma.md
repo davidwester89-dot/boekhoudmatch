@@ -3,7 +3,7 @@ title: Goedkoopste boekhoudprogramma voor zzp'ers (2026)
 seo_title: Goedkoopste boekhoudprogramma zzp 2026 | BoekhoudMatch
 description: Wat is het goedkoopste boekhoudprogramma? Het goedkoopste pakket van 10 aanbieders op prijs, met de limieten erbij. Prijzen van de aanbieders zelf.
 crumb: Goedkoopste boekhoudprogramma
-updated: 2026-12-06
+updated: 2026-12-30
 published: 2026-10-16
 vendors: moneybird, rompslomp, moneymonk, snelstart, eboekhouden, tellow, silvasoft, informer, exact, jortt
 related:
@@ -30,7 +30,7 @@ Van laag naar hoog, per maand bij maandbetaling:
 9. Exact Reeleezee Slim Boekhouden Start: {{p:exact/slim-start}}. Max. 10 facturen en 10 uitgaven per maand.
 10. Jortt ZZP: {{p:jortt/zzp}}. Tot 250 boekingen per maand (richtlijn).
 
-Let op: Moneybird, MoneyMonk en e-Boekhouden vermelden niet of hun prijzen inclusief of exclusief btw zijn. De andere aanbieders noemen prijzen exclusief btw. Voor Rompslomp gebruiken we de tarieven die vanaf 1 november 2026 gelden.
+Let op: Moneybird en e-Boekhouden vermelden niet of hun prijzen inclusief of exclusief btw zijn. De andere aanbieders noemen prijzen exclusief btw. Voor Rompslomp gebruiken we de tarieven die vanaf 1 november 2026 gelden.
 
 ## Helemaal gratis
 
@@ -60,4 +60,4 @@ Alleen als je heel weinig facturen stuurt. Tellow Gratis heeft een grens van 3 f
 
 ### Zijn de prijzen inclusief btw?
 
-De meeste aanbieders noemen prijzen exclusief btw. Moneybird, MoneyMonk en e-Boekhouden vermelden niet of hun prijzen inclusief of exclusief btw zijn.
+De meeste aanbieders noemen prijzen exclusief btw. Moneybird en e-Boekhouden vermelden niet of hun prijzen inclusief of exclusief btw zijn.

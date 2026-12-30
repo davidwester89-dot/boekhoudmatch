@@ -34,8 +34,8 @@ test('situatieblokken: zelfde uitkomst met of zonder partners (commissie telt ni
   for (const s of situaties()) assert.ok(s.top, s.id);
 });
 
-test('MoneyMonk: prijzen van moneymonk.nl/prijzen (10-10-2026)', () => {
+test('MoneyMonk: prijzen van moneymonk.nl/prijzen (30-12-2026)', () => {
   const m = PAKKETTEN.find((a) => a.id === 'moneymonk');
   assert.deepEqual(m.plannen.map((p) => [p.id, p.prijs, p.transacties]), [['basis', 9, 20], ['pro', 32.5, 50], ['ultra', 37.5, Infinity]]);
-  assert.equal(m.btwPrijzen, null);
+  assert.equal(m.btwPrijzen, 'excl');
 });

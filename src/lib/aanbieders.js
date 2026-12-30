@@ -40,12 +40,12 @@ export const REDACTIE = {
   },
   moneymonk: {
     slug: 'moneymonk', kort: 'MoneyMonk', logo: 'moneymonk', proef: 30,
-    bijgewerkt: '2026-12-01',
+    bijgewerkt: '2026-12-30',
     sterk: 'Gratis PSD2-bankkoppeling voor al je bankrekeningen, in elk pakket.',
     zwak: 'Elk pakket heeft een omzetgrens; Basis is tot € 20.000 omzet per jaar.',
     knelt: 'Basis: max. 20 banktransacties per maand en tot € 20.000 omzet per jaar',
     wel: ['Je hebt een kleine omzet en weinig banktransacties (Basis).', 'Je wilt uren registreren en offertes maken; die functies staan op de site.', 'Je start net: MoneyMonk geeft starters 15 maanden gratis.'],
-    niet: ['Je omzet is hoger dan € 20.000 en je wilt weinig betalen: Pro kost na 3 maanden € 32,50.', 'Je wilt weten of de prijzen in- of exclusief btw zijn: niet vermeld op de prijspagina.'],
+    niet: ['Je omzet is hoger dan € 20.000 en je wilt weinig betalen: Pro kost na 3 maanden € 32,50.', 'Je verwerkt meer dan 50 banktransacties per maand en wilt weinig betalen: dan heb je Ultra nodig (€ 37,50).'],
   },
   rompslomp: {
     slug: 'rompslomp', kort: 'Rompslomp', logo: 'rompslomp', proef: null,

@@ -56,7 +56,7 @@ test('Vergelijken: controledatum = echte laatste controle uit de data, ook in FA
   const faq = vergelijken.schema.find((s) => s['@type'] === 'FAQPage');
   const a = faq.mainEntity.find((q) => q.name === 'Hoe vaak worden de prijzen gecontroleerd?').acceptedAnswer.text;
   assert.doesNotMatch(a, /laatste controle was op 10 oktober 2026/);
-  assert.match(a, /11 december 2026/); // 11-12-2026: Netto gecontroleerd (eerder 11 oktober: Informer en Exact)
+  assert.match(a, /Netto en MoneyMonk controleerden we later, het laatst op 30 december 2026/); // 30-12-2026: MoneyMonk; 11-12: Netto (eerder 11 oktober: Informer en Exact)
 });
 
 test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankgids; controle en Jortt blijven', () => {

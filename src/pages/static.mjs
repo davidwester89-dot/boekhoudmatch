@@ -21,7 +21,7 @@ export const VOORBEELDEN = [
 ];
 export const matchUrl = (a) => '/boekhoudprogramma-kiezen/?' + new URLSearchParams({ rechtsvorm: a.rechtsvorm, facturen: a.facturen, uitgaven: a.uitgaven, btw: a.btw, bank: a.bank, offertes: a.extra.includes('offertes') ? '1' : '0', uren: a.extra.includes('uren') ? '1' : '0', ib: a.ib, budget: a.budget === Infinity ? 'geen' : String(a.budget) }).toString();
 // Homepage: opbouw en tekst in src/home.mjs.
-const HOME_UPD = '2026-12-29'; // bon rekent met 2027. Eerder 27-12: nieuwe opbouw en stijl
+const HOME_UPD = '2026-12-30'; // 30-12: prijslijst telt alleen facturen en bonnen. 29-12: bon rekent met 2027. Eerder 27-12: nieuwe opbouw en stijl
 export const home = {
   path: '/',
   title: 'Boekhoudprogramma zzp: welk pakket past? | BoekhoudMatch',

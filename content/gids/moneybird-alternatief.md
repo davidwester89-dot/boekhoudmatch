@@ -44,7 +44,7 @@ Op alfabet, met de grens die vaak knelt:
 - **Rompslomp Basic** ({{p:rompslomp/basic}}): automatische bankkoppeling vanaf Basic en btw-aangifte direct versturen. Basic heeft een grens van 10 facturen en 10 uitgaven per maand.
 - **Tellow Basis** ({{p:tellow/basis}}): automatische bankkoppeling en onbeperkt factureren. Bij Gratis en Basis dien je de btw-aangifte zelf in; vanaf Plus ({{p:tellow/plus}}) kan dat direct.
 
-Prijzen per maand bij maandbetaling. Moneybird, e-Boekhouden.nl en MoneyMonk vermelden niet of hun prijs inclusief of exclusief btw is; de andere aanbieders noemen prijzen exclusief btw.
+Prijzen per maand bij maandbetaling. Moneybird en e-Boekhouden.nl vermelden niet of hun prijs inclusief of exclusief btw is; de andere aanbieders noemen prijzen exclusief btw.
 
 ## Welk alternatief past bij jou?
 

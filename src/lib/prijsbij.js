@@ -1,14 +1,14 @@
 // Homepage: goedkoopste pakket per aanbieder bij een aantal facturen per maand (en evenveel bonnen).
-// Zelfde volumeschatting als de match. Draait in de build én in de browser, zodat de cijfers altijd gelijk zijn.
-import { volumes } from './match.js';
-
+// Telt alleen facturen en bonnen, elk met één banktransactie, precies zoals het er op de homepage bij staat. De match telt 3 vaste transacties extra (btw, privé, bankkosten).
+// Draait in de build én in de browser, zodat de cijfers altijd gelijk zijn.
 export const AANTALLEN = [2, 5, 10, 25, 100];
 const btwJa = (p) => p.btwAangifte === 'direct' || p.btwAangifte === 'ja';
 export const e2 = (x) => `€\u00a0${x.toFixed(2).replace('.', ',')}`;
 
 /** Goedkoopste pakket waarmee je zelf boekhoudt én btw-aangifte doet, en dat dit aantal aankan. */
 export function pakketBij(aanbieder, n) {
-  const v = volumes({ facturen: n, uitgaven: n });
+  const transacties = 2 * n;
+  const v = { facturen: n, uitgaven: n, transacties, boekingenMaand: 2 * n + transacties, boekingenJaar: 12 * (2 * n + transacties) };
   const ruim = (p) => ['facturen', 'uitgaven', 'transacties', 'boekingenMaand', 'boekingenJaar'].every((k) => (p[k] ?? Infinity) >= v[k]);
   return aanbieder.plannen
     .filter((p) => p.boekhouding !== false && !p.viaBoekhouder && !p.opAanvraag && !p.perFactuur && btwJa(p) && ruim(p))
