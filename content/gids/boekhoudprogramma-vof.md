@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma vof 2026: wat past? | BoekhoudMatch
 description: Een boekhoudprogramma voor je vof? Welke aanbieders de vof noemen, wat het kost en waar je op let met twee of meer vennoten. Met prijs, bron en datum.
 crumb: Boekhoudprogramma vof
 published: 2026-10-10
-updated: 2026-12-22
+updated: 2026-12-30
 vendors: moneybird, jortt
 related:
 - Boekhoudprogramma voor een bv | /boekhoudprogramma-bv/
@@ -16,7 +16,7 @@ sources:
 - Belastingdienst: kleineondernemersregeling (KOR) | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/
 - Belastingdienst: hoelang moet u gegevens bewaren? | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/ondernemen/administratie/hoelang-moet-u-gegevens-bewaren
 ---
-Werk je samen met één of meer vennoten in een vof, dan heb je één administratie voor het hele bedrijf. Ieder doet daarna wel zijn eigen aangifte inkomstenbelasting over zijn deel van de winst. Dat stelt andere eisen aan je boekhoudprogramma dan een eenmanszaak: je wilt met meer mensen kunnen inloggen, en het pakket moet de vof als rechtsvorm ondersteunen.
+Werk je samen met één of meer vennoten in een vof, dan heb je één administratie voor het hele bedrijf. Ieder doet daarna wel zijn eigen aangifte inkomstenbelasting over zijn deel van de winst. Dat stelt andere eisen aan je boekhoudprogramma dan een eenmanszaak: je wilt met meerdere mensen kunnen inloggen, en het pakket moet de vof als rechtsvorm ondersteunen.
 
 ## Welke aanbieders noemen de vof?
 
