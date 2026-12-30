@@ -1,10 +1,10 @@
 ---
-title: Boekhoudprogramma voor starters (2026)
-seo_title: Boekhoudprogramma starters 2026: kortingen en tips
+title: Boekhoudprogramma voor starters (2027)
+seo_title: Boekhoudprogramma starters 2027: kortingen en tips
 description: Net begonnen als zzp'er? Welk boekhoudprogramma past, welke starterskortingen er zijn en wat je vanaf dag één bijhoudt. Met prijs, bron en datum.
 crumb: Boekhoudprogramma starters
 published: 2026-10-10
-updated: 2026-12-25
+updated: 2026-12-30
 vendors: eboekhouden, moneymonk, informer, rompslomp
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
