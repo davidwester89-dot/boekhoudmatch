@@ -3,7 +3,7 @@ title: Boekhoudprogramma met Peppol: welke pakketten kunnen het?
 seo_title: Boekhoudprogramma met Peppol: welke pakketten kunnen het?
 description: Welk boekhoudprogramma verstuurt en ontvangt e-facturen via Peppol? Per pakket wat het kan, of het extra kost en welke gratis versies het hebben.
 date: 2026-10-20
-updated: 2026-11-24
+updated: 2026-12-31
 checked: 2026-10-23
 image: boekhoudprogramma-peppol
 image_alt: Schema van een e-factuur via Peppol: je boekhoudprogramma stuurt de factuur over het Peppol-netwerk rechtstreeks naar het boekhoudprogramma van je klant, zonder pdf in de mailbox
@@ -50,7 +50,7 @@ Peppol is een internationaal netwerk waarover boekhoudprogramma's facturen recht
 
 Heb je het nu al nodig? Alleen als je levert aan de Rijksoverheid. Die eist al een e-factuur. Andere overheden, zoals gemeenten, vragen er soms om.
 
-Voor facturen aan bedrijven is het nog geen plicht. Het kabinet **wil** e-facturatie tussen bedrijven verplichten vanaf 1 juli 2030. Dat is een voornemen: het conceptwetsvoorstel gaat dit najaar in internetconsultatie, en het wetsvoorstel naar verwachting vóór de zomer van 2027 naar de Tweede Kamer. Zit je in de kleineondernemersregeling (KOR), dan ben je volgens het plan vrijgesteld. Alles over dat plan lees je in [verplichte e-factuur vanaf 2030](/blog/verplichte-e-factuur-2030/).
+Voor facturen aan bedrijven is het nog geen plicht. Het kabinet **wil** e-facturatie tussen bedrijven verplichten vanaf 1 juli 2030. Dat is een voornemen: de internetconsultatie liep tot en met 16 december 2026, en het wetsvoorstel gaat naar verwachting na de zomer van 2027 naar de Tweede Kamer. Zit je in de kleineondernemersregeling (KOR), dan ben je volgens het plan vrijgesteld. Alles over dat plan lees je in [verplichte e-factuur vanaf 2030](/blog/verplichte-e-factuur-2030/).
 
 ## Per pakket: versturen en ontvangen via Peppol
 
@@ -113,7 +113,7 @@ Stuur je alleen af en toe een gewone factuur? Dan kun je ook onze gratis [factuu
 
 1. **Moet je ook ontvangen?** Krijg je e-facturen van leveranciers, kies dan een pakket dat ook ontvangt. Bij MoneyMonk staat alleen versturen vermeld.
 2. **Hoeveel e-facturen per maand?** Bij Rompslomp betaal je per e-factuur. Bij de andere pakketten met Peppol zit het in de prijs.
-3. **Wat heb je nodig naast Peppol?** Bankkoppeling, btw-aangifte, uren of meer gebruikers. Peppol alleen is zelden de reden om voor een pakket te kiezen.
+3. **Wat heb je nodig naast Peppol?** Bankkoppeling, btw-aangifte, uren of meerdere gebruikers. Peppol alleen is zelden de reden om voor een pakket te kiezen.
 4. **Zit je pakket nog niet op Peppol?** Geen paniek. Volgens de plannen is het pas vanaf juli 2030 verplicht. Je kunt afwachten of je pakket het toevoegt, of overstappen. Hoe dat gaat, lees je in [overstappen van boekhoudprogramma](/overstappen-boekhoudprogramma/).
 5. **Houd je gegevens op orde.** Je Peppol-adres hangt aan je KVK- of btw-nummer. Een tikfout betekent dat je factuur niet aankomt.
 
