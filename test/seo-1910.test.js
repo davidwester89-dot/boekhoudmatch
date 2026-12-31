@@ -56,19 +56,19 @@ test('Vergelijken: controledatum = echte laatste controle uit de data, ook in FA
   const faq = vergelijken.schema.find((s) => s['@type'] === 'FAQPage');
   const a = faq.mainEntity.find((q) => q.name === 'Hoe vaak worden de prijzen gecontroleerd?').acceptedAnswer.text;
   assert.doesNotMatch(a, /laatste controle was op 10 oktober 2026/);
-  assert.match(a, /Netto en MoneyMonk controleerden we later, het laatst op 30 december 2026/); // 30-12-2026: MoneyMonk; 11-12: Netto (eerder 11 oktober: Informer en Exact)
+  assert.match(a, /Netto, MoneyMonk, Informer en Exact \(Reeleezee \/ Online\) controleerden we later, het laatst op 1 januari 2027/); // 1-1-2027: Informer en Exact. 30-12-2026: MoneyMonk; 11-12: Netto (eerder 11 oktober: Informer en Exact)
 });
 
 test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankgids; controle en Jortt blijven', () => {
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
-  assert.equal(mb.title, 'Moneybird kosten 2026: prijs per maand | BoekhoudMatch'); // 21-12 zoekvolume: 'moneybird kosten' vooraan
+  assert.equal(mb.title, 'Moneybird kosten 2027: prijs per maand | BoekhoudMatch'); // 21-12 zoekvolume: 'moneybird kosten' vooraan
   assert.ok(mb.title.length <= 60 && mb.description.length >= 70 && mb.description.length <= 155);
   assert.match(mb.description, /Geen gratis pakket/);
   assert.doesNotMatch(mb.title + mb.description, /niet meer gratis/);
   assert.match(mb.description, /Moneybird kost € 4,00 tot € 49,00 per maand; btw niet vermeld/);
   assert.doesNotMatch(mb.description, /excl\. btw|incl\. btw/);
-  assert.equal(mb.updated, '2026-12-22'); // taalronde 22-12; 21-12 SEO op zoekvolume (H1, FAQ). Eerder 11-12 link naar vs-gids Netto vs Moneybird
-  assert.equal(mb.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, '2026-12-22');
+  assert.equal(mb.updated, '2027-01-01'); // 1-1 jaarwissel; taalronde 22-12; 21-12 SEO op zoekvolume (H1, FAQ). Eerder 11-12 link naar vs-gids Netto vs Moneybird
+  assert.equal(mb.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, '2027-01-01');
   assert.match(mb.body, /href="\/bankkoppeling-boekhoudprogramma\/">bankkoppeling in je boekhoudprogramma<\/a>/);
   assert.equal(mb.stamp.checked, '2026-10-10');
   assert.match(mb.body, /<h2>Is Moneybird nog gratis\?<\/h2>[\s\S]*<h2>In het kort<\/h2>/);
@@ -79,17 +79,17 @@ test('SEO 7-11: Moneybird zegt geen gratis pakket; SnelStart linkt naar de bankg
   assert.doesNotMatch(faq.mainEntity[0].acceptedAnswer.text, /<[a-z]/);
 
   const ss = aanbiederPages.find((x) => x.path === '/snelstart/');
-  assert.equal(ss.title, 'SnelStart kosten 2026: prijs per maand | BoekhoudMatch');
+  assert.equal(ss.title, 'SnelStart kosten 2027: prijs per maand | BoekhoudMatch');
   assert.equal((ss.body.match(/href="\/bankkoppeling-boekhoudprogramma\/">bankkoppeling per pakket<\/a>/g) || []).length, 1);
   assert.match(ss.title + ss.description, /Wat kost SnelStart/);
-  assert.equal(ss.updated, '2026-11-12');
-  assert.equal(ss.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, '2026-11-12');
+  assert.equal(ss.updated, '2027-01-01');
+  assert.equal(ss.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, '2027-01-01');
   assert.equal(ss.stamp.checked, checked(PAKKETTEN.find((a) => a.id === 'snelstart')));
 
   for (const slug of ['silvasoft', 'rompslomp', 'tellow', 'exact', 'informer']) {
     const p = aanbiederPages.find((x) => x.path === `/${slug}/`);
     const kort = { silvasoft: 'Silvasoft', rompslomp: 'Rompslomp', tellow: 'Tellow', exact: 'Exact', informer: 'Informer' }[slug];
-    assert.equal(p.title, `${kort} prijzen 2026: kosten per pakket | BoekhoudMatch`);
+    assert.equal(p.title, `${kort} prijzen 2027: kosten per pakket | BoekhoudMatch`);
     assert.doesNotMatch(p.body, /bankkoppeling per pakket/);
     assert.doesNotMatch(p.body, /niet meer gratis/);
   }
@@ -109,27 +109,22 @@ test('SEO 7-11: bankgids en Rompslomp vs Tellow, prijzen uit de bestaande data',
   assert.equal(bank.stamp.updated, revisieDatum('/bankkoppeling-boekhoudprogramma/', '2026-11-24'));
 
   const vs = pages.find((p) => p.path === '/rompslomp-vs-tellow/');
-  assert.equal(vs.title, 'Rompslomp vs Tellow: tarieven 2026 | BoekhoudMatch');
+  assert.equal(vs.title, 'Rompslomp vs Tellow: tarieven 2027 | BoekhoudMatch');
   assert.match(vs.title, /Rompslomp vs Tellow/);
   assert.ok(vs.title.length <= 60 && vs.description.length >= 70 && vs.description.length <= 155, `${vs.title.length} / ${vs.description.length}`);
   assert.match(vs.description, /betaald vanaf € 8,95/);
   assert.match(vs.description, /€ 12,99/);
   assert.match(vs.description, /gratis pakket/);
-  assert.match(vs.body, /betaalde pakket Rompslomp Puur Factuur € 8,95 per maand, exclusief btw\. Voor Rompslomp gaat het om de voor 1 november 2026 aangekondigde tarieven\./);
-  const aankondiging = (vs.body.match(/[^.]*aangekondigde tarieven\./) || [''])[0];
-  assert.match(aankondiging, /Rompslomp/);
-  assert.doesNotMatch(aankondiging, /Tellow/);
-  assert.match(vs.body, /Tellow Basis is in die gegevens € 12,99 per maand, exclusief btw\./);
-  assert.match(vs.body, /niet opnieuw gecontroleerd/);
+  assert.match(vs.body, /Op 1 januari 2027 kost het betaalde pakket Rompslomp Puur Factuur € 8,95 per maand, exclusief btw\. Tellow Basis kost € 12,99 per maand, ook exclusief btw\./); // prijzen nagekeken 1-1-2027
   assert.doesNotMatch(vs.body, /omdat je die na 1 november betaalt/);
   const h2 = [...vs.body.matchAll(/<h2 id="[^"]+">([^<]+)<\/h2>/g)].map((m) => m[1]);
-  assert.equal(h2[0], 'Rompslomp en Tellow tarieven 2026: wat krijg je voor je geld?');
+  assert.equal(h2[0], 'Rompslomp en Tellow tarieven 2027: wat krijg je voor je geld?');
   assert.equal(h2[1], 'Gratis: Starter tegen Gratis');
   assert.equal(vs.schema.find((s) => s['@type'] === 'Article').datePublished, '2026-10-26');
   assert.equal(vs.schema.find((s) => s['@type'] === 'Article').dateModified, revisieDatum('/rompslomp-vs-tellow/', '2026-11-08'));
   assert.equal(vs.updated, revisieDatum('/rompslomp-vs-tellow/', '2026-11-08'));
   assert.equal(vs.stamp.updated, revisieDatum('/rompslomp-vs-tellow/', '2026-11-08'));
-  assert.equal(vs.stamp.checked, '2026-10-26');
+  assert.equal(vs.stamp.checked, '2027-01-01');
 });
 
 // Vastgelegd uit main 7de0026af46609b051eb3ca54f8235b9d495917c.
@@ -195,7 +190,7 @@ test('SEO-herstel: /gidsen/ lastmod, zichtbare datum en dateModified blijven de 
   const gidsen = gidsPages();
   const hub = gidsHub(gidsen);
   const nieuwsteKind = gidsen.map((p) => p.updated).filter(Boolean).sort().at(-1);
-  assert.equal(nieuwsteKind, '2026-12-31'); // taalronde 31-12 (kor, overstappen). Eerder taalronde 30-12 (vof). Eerder Cortena-verwijzing in bv-gids 28-12. Eerder taalronde 27-12 (vereniging, moneybird-vs-jortt). Eerder zoekwoordronde 26-12 (vereniging, gratis; hub blijft 11-12). Eerder taalronde 25-12 (boekhoudprogramma-starters). Eerder taalronde 24-12 (gratis-boekhoudprogramma). Eerder 22-12: AEO-FAQ in drie gidsen (hub blijft 11-12). Eerder 18-12: FAQ in vier gidsen (AEO-nachtrun, hub blijft 11-12). Eerder 17-12: FAQ in vijf gidsen, XXL AEO-ronde (hub blijft 11-12). Eerder 14-12: taalronde in vier gidsen (hub blijft 11-12). Eerder 11-12: nieuwe gids e-boekhouden-vs-jortt. Eerder: 8-12: nieuwe gids moneybird-vs-jortt (hub eigen lift, nieuwe gids in de lijst). Eerder 6-12: 6-12: CTA + FAQ in vier geldgidsen (hub blijft 2-12). Eerder 3-12: 3-12: Tellow Compleet op aanvraag in 4 gidsen (hub blijft 2-12). Eerder: gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
+  assert.equal(nieuwsteKind, '2027-01-01'); // jaarwissel 1-1. taalronde 31-12 (kor, overstappen). Eerder taalronde 30-12 (vof). Eerder Cortena-verwijzing in bv-gids 28-12. Eerder taalronde 27-12 (vereniging, moneybird-vs-jortt). Eerder zoekwoordronde 26-12 (vereniging, gratis; hub blijft 11-12). Eerder taalronde 25-12 (boekhoudprogramma-starters). Eerder taalronde 24-12 (gratis-boekhoudprogramma). Eerder 22-12: AEO-FAQ in drie gidsen (hub blijft 11-12). Eerder 18-12: FAQ in vier gidsen (AEO-nachtrun, hub blijft 11-12). Eerder 17-12: FAQ in vijf gidsen, XXL AEO-ronde (hub blijft 11-12). Eerder 14-12: taalronde in vier gidsen (hub blijft 11-12). Eerder 11-12: nieuwe gids e-boekhouden-vs-jortt. Eerder: 8-12: nieuwe gids moneybird-vs-jortt (hub eigen lift, nieuwe gids in de lijst). Eerder 6-12: 6-12: CTA + FAQ in vier geldgidsen (hub blijft 2-12). Eerder 3-12: 3-12: Tellow Compleet op aanvraag in 4 gidsen (hub blijft 2-12). Eerder: gids vereniging (push 2-12) + inlinks gratis/vof; hub krijgt eigen lift (nieuwe gids in de lijst)
   assert.equal(hub.updated, '2026-12-11');
   assert.equal(hub.stamp.updated, '2026-12-11');
   assert.equal(hub.schema.find((s) => s['@type'] === 'CollectionPage').dateModified, '2026-12-11');

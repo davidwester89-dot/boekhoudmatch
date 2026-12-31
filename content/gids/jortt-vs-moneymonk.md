@@ -1,10 +1,10 @@
 ---
-title: Jortt vs MoneyMonk: prijzen en verschillen (2026)
-seo_title: Jortt vs MoneyMonk 2026: prijs en limiet | BoekhoudMatch
+title: Jortt vs MoneyMonk: prijzen en verschillen (2027)
+seo_title: Jortt vs MoneyMonk 2027: prijs en limiet | BoekhoudMatch
 description: Jortt of MoneyMonk? Prijzen, limieten, btw-aangifte, bankkoppeling en hulp bij de IB-aangifte naast elkaar, met de uitkomst van de match. Met bron.
 crumb: Jortt vs MoneyMonk
 published: 2026-10-10
-updated: 2026-12-30
+updated: 2027-01-01
 vendors: jortt, moneymonk
 related:
 - Jortt: prijzen en pakketten | /jortt/

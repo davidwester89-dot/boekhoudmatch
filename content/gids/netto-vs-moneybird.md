@@ -1,10 +1,10 @@
 ---
-title: Netto vs Moneybird: prijzen en verschillen (2026)
-seo_title: Netto vs Moneybird 2026: prijs, bank en btw
+title: Netto vs Moneybird: prijzen en verschillen (2027)
+seo_title: Netto vs Moneybird 2027: prijs, bank en btw
 description: Netto of Moneybird? Netto Starter kost € 14,95 met bankkoppeling en 150 betalingen per maand. Prijzen, limieten, btw en bank naast elkaar.
 crumb: Netto vs Moneybird
 published: 2026-12-11
-updated: 2026-12-11
+updated: 2027-01-01
 vendors: netto, moneybird
 related:
 - Netto: prijzen en pakketten | /netto/

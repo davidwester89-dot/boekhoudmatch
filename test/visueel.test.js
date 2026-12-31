@@ -28,7 +28,7 @@ test('homepage: volgorde kop, match, situaties, prijs, netto, methode, rekentool
   const idx = ['<h1', 'id="match"', 'id="keuzes"', 'id="prijs"', 'hs-terra" id="netto"', 'Zo vergelijken we', 'Zelf rekenen', '<h2>Gidsen', '{{latest}}', 'id="aitm-kop"', 'data-cta="home_band"'].map((x) => home.body.indexOf(x));
   idx.forEach((i, k) => assert.ok(i > 0 || k === 0, `deel ${k} ontbreekt`));
   assert.deepEqual([...idx].sort((a, b) => a - b), idx);
-  assert.match(home.body, /<p class="author">Door \{\{AUTEUR\}\}\. Bijgewerkt op <time datetime="2026-12-30">/); assert.doesNotMatch(home.body, /Redactie/);
+  assert.match(home.body, /<p class="author">Door \{\{AUTEUR\}\}\. Bijgewerkt op <time datetime="2027-01-01">/); assert.doesNotMatch(home.body, /Redactie/);
   assert.doesNotMatch(home.body, /Dave|<img[^>]*(foto|portret)/i);
   assert.doesNotMatch(home.body, /★|sterren|\/10\b|#1/);
 });

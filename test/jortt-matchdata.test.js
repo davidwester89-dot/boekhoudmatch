@@ -1,3 +1,4 @@
+import { metPrijzen2026 } from './prijzen-2026-helper.mjs';
 import { revisieDatum } from './nuchter-datums-helper.mjs';
 // Jortt ZZP 250 boekingen = richtlijn (vlag boekingenRichtlijn).
 // L4 (SC B3): Jortt.actie = null; welkomstactie/loonstroken-gratis/HR-bèta hebben op jortt.nl/prijs/ geen kalender-einddatum (nagelezen 10-11-2026).
@@ -30,7 +31,7 @@ function alleCombinaties(pakketten) {
 }
 
 test('6480 match()-combinaties zonder extra\'s: dezelfde uitslag als parent 9ede387 (alleen redentekst mag verschillen)', () => {
-  const uit = alleCombinaties(PAKKETTEN);
+  const uit = alleCombinaties(metPrijzen2026(PAKKETTEN)); // prijzen van 2026: alleen de regels vastleggen
   assert.equal(uit.length, 6480);
   // sha256 van dezelfde normalisatie, berekend op 258caf1 (= ebf0f9d) met /workspace/tmp/bm-matchsnap/snap.mjs.
   // Verandert dit bewust (prijzen of matchregels), dan opnieuw vastleggen na SC- en MM-OK.

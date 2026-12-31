@@ -4,7 +4,7 @@ seo_title: Moneybird alternatief 2027: opties met bankkoppeling
 description: Zoek je een alternatief voor Moneybird? Welke boekhoudprogramma's goedkoper zijn, waar de limieten zitten en wie een automatische bankkoppeling heeft.
 crumb: Moneybird alternatief
 published: 2026-12-02
-updated: 2026-12-30
+updated: 2027-01-01
 vendors: moneybird, eboekhouden, jortt, moneymonk, netto, rompslomp, tellow
 related:
 - Moneybird: prijzen en pakketten | /moneybird/

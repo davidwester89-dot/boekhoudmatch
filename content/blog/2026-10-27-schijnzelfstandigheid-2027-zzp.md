@@ -1,17 +1,17 @@
 ---
 title: Schijnzelfstandigheid zzp 2027: boetes, de € 39-grens en wat er verandert
 seo_title: Schijnzelfstandigheid zzp 2027: boetes en de € 39-grens
-description: Schijnzelfstandigheid als zzp'er: welke boetes nu al kunnen, wat er op 1 januari 2027 verandert en wat het rechtsvermoeden onder € 39 per uur betekent.
+description: Schijnzelfstandigheid als zzp'er: welke boetes nu al kunnen, wat er in 2027 geldt en wat het rechtsvermoeden onder € 39 per uur betekent.
 date: 2026-10-27
-updated: 2026-12-29
-checked: 2026-10-27
-image: schijnzelfstandigheid-zzp-2026
-image_alt: Tijdlijn schijnzelfstandigheid: naheffen vanaf 1 januari 2025, vergrijpboetes vanaf 2026, rechtsvermoeden op 31 december 2026, verzuimboetes vanaf 2027
+updated: 2027-01-01
+checked: 2027-01-01
+image: schijnzelfstandigheid-zzp-2027
+image_alt: Tijdlijn schijnzelfstandigheid: naheffen vanaf 1 januari 2025, vergrijpboetes vanaf 2026, rechtsvermoeden op 31 december 2026, grens € 39 en nog geen verzuimboetes in 2027
 tools: /zzp-uurtarief/, /zzp-netto-inkomen/, /boekhoudprogramma-kiezen/
 sources:
 - Belastingdienst: Arbeidsrelaties en handhaving door de Belastingdienst | https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/handhaving
 - Belastingdienst: Handleiding bedrijfsbezoeken en boekenonderzoeken arbeidsrelaties 2026 | https://open.overheid.nl/documenten/8f512700-7c5d-4825-aa45-ce1edfa6a6da/file
-- Rijksoverheid: Kamerbrief over verlenging zachte landing handhaving schijnzelfstandigheid | https://www.rijksoverheid.nl/documenten/kamerstukken/2025/12/19/gedeeltelijke-verlenging-zachte-landing-handhaving-schijnzelfstandigheid
+- Tweede Kamer: Kamerbrief uitvoering motie-Ergin over handhaving op schijnzelfstandigheid (december 2026) | https://www.tweedekamer.nl/downloads/document?id=2026D67745
 - Eerste Kamer: Wet invoering rechtsvermoeden van arbeidsovereenkomst op basis van uurtarief (36.783) | https://www.eerstekamer.nl/wetsvoorstel/36783_wet_invoering
 - Staatsblad 2026, 158: Wet rechtsvermoeden van arbeidsovereenkomst op basis van een uurtarief | https://zoek.officielebekendmakingen.nl/stb-2026-158.html
 - Staatsblad 2026, 207: Besluit inwerkingtreding rechtsvermoeden | https://zoek.officielebekendmakingen.nl/stb-2026-207.html
@@ -23,13 +23,13 @@ sources:
 - Internetconsultatie: Concept memorie van toelichting Zelfstandigenwet, § 11.1 Inwerkingtreding (pdf) | https://www.internetconsultatie.nl/verduidelijkingzelfstandigenwet/document/16199
 - Belastingdienst: Wanneer is sprake van loondienst? | https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/wanneer-is-sprake-van-loondienst
 ---
-Schijnzelfstandigheid is in 2026 voor zzp'ers geen ver-van-je-bed-show meer. Je werkt als zelfstandige, maar in de praktijk lijkt het op loondienst. De Belastingdienst handhaaft daar sinds 2025 weer op, en de regels worden in stappen strenger. Op 1 januari 2027 vervalt het laatste stukje 'zachte landing'. En op 31 december 2026 gaat een nieuwe regel in voor zzp'ers met een laag uurtarief. Vanaf 1 januari 2027 ligt de grens op € 39 per uur.
+Schijnzelfstandigheid is in 2027 voor zzp'ers geen ver-van-je-bed-show meer. Je werkt als zelfstandige, maar in de praktijk lijkt het op loondienst. De Belastingdienst handhaaft daar sinds 2025 weer op. En sinds 31 december 2026 geldt een nieuwe regel voor zzp'ers met een laag uurtarief. In 2027 ligt de grens op € 39 per uur.
 
-Hier lees je wat er nu al geldt, wat er verandert en wat je zelf kunt doen.
+Hier lees je wat er nu geldt, wat er nog komt en wat je zelf kunt doen.
 
-> **Kort gezegd:** de Belastingdienst kan sinds 2026 vergrijpboetes opleggen, en vanaf 1 januari 2027 ook verzuimboetes. Werk je voor minder dan € 39 per uur, dan kun je je vanaf 1 januari 2027 beroepen op een arbeidsovereenkomst. De regel gaat één dag eerder in, op 31 december 2026, en dan is de grens nog € 38.
+> **Kort gezegd:** de Belastingdienst kan naheffen en sinds 2026 ook vergrijpboetes opleggen. Verzuimboetes komen er in 2027 nog niet. Werk je voor minder dan € 39 per uur, dan kun je je beroepen op een arbeidsovereenkomst.
 
-## Handhaving schijnzelfstandigheid in 2026: wat geldt nu?
+## Handhaving schijnzelfstandigheid in 2027: wat geldt nu?
 
 Tot 1 januari 2025 gold een handhavingsmoratorium. De Belastingdienst gaf toen vooral aanwijzingen. Sinds 2025 gelden weer de normale regels. Stelt de Belastingdienst schijnzelfstandigheid vast, dan kan hij direct correctieverplichtingen en naheffingsaanslagen loonheffingen opleggen.
 
@@ -37,27 +37,28 @@ Die controle vindt plaats bij de opdrachtgever. Toch raakt het jou ook. De Belas
 
 Naheffen kan met terugwerkende kracht, maar in principe niet verder terug dan 1 januari 2025. Was er sprake van kwaadwillendheid, of is een eerdere aanwijzing van de Belastingdienst niet opgevolgd? Dan kan dat tot 5 jaar terug.
 
-## Boete schijnzelfstandigheid 2026: vergrijpboetes kunnen al
+## Boete schijnzelfstandigheid 2027: wel vergrijpboetes, geen verzuimboetes
 
 In 2025 legde de Belastingdienst nog geen boetes op voor schijnzelfstandigheid. Sinds 1 januari 2026 kunnen er wel weer vergrijpboetes komen. Dat zijn boetes bij opzet of grove schuld. Dat geldt voor zowel opdrachtgevers als werkenden.
 
-Verzuimboetes legt de Belastingdienst in 2026 nog niet op. Daarnaast begint de Belastingdienst in 2026 in principe met een bedrijfsbezoek: een gesprek met de opdrachtgever over hoe die zelfstandigen inhuurt. Bij concrete risicosignalen, zoals evidente schijnzelfstandigheid, kan hij ook direct een boekenonderzoek starten.
+Verzuimboetes legt de Belastingdienst nog niet op. Dat zijn boetes waarvoor geen opzet of grove schuld nodig is.
 
 ## Wat verandert er op 1 januari 2027?
 
-Het kabinet heeft in december 2025 aan de Tweede Kamer geschreven dat de laatste onderdelen van de zachte landing vanaf 1 januari 2027 vervallen. Dat betekent:
+Eerst zouden verzuimboetes vanaf 1 januari 2027 weer mogelijk zijn. De Tweede Kamer vroeg in december 2026 om uitstel, en het kabinet voert dat uit. Dat betekent:
 
-- **verzuimboetes** zijn dan ook weer mogelijk;
-- de Belastingdienst begint **niet meer standaard met een bedrijfsbezoek**, maar kiest zelf welk instrument hij inzet.
+- er komen **geen verzuimboetes** tot de Zelfstandigenwet ingaat;
+- naheffingen en **vergrijpboetes** blijven wel mogelijk;
+- na de zomer van 2027 kijkt het kabinet of deze afspraak zo blijft.
 
 ## Rechtsvermoeden uurtarief zzp: wat betekent de € 39-grens?
 
-Naast de handhaving door de Belastingdienst komt er een nieuwe regel in het arbeidsrecht: het rechtsvermoeden van een arbeidsovereenkomst op basis van een uurtarief. Dit is Wet 36.783.
+Naast de handhaving door de Belastingdienst is er een nieuwe regel in het arbeidsrecht: het rechtsvermoeden van een arbeidsovereenkomst op basis van een uurtarief. Dit is Wet 36.783.
 
 - De Tweede Kamer nam de wet aan op 21 april 2026, de Eerste Kamer op 16 juni 2026.
 - De wet staat in het Staatsblad (2026, 158).
-- Volgens het koninklijk besluit van 13 juli 2026 (Staatsblad 2026, 207) gaat de wet in op **31 december 2026**.
-- De grens is die dag **€ 38 per uur** en vanaf 1 januari 2027 **€ 39 per uur**. Dat staat in de Staatscourant van 16 december 2026.
+- Volgens het koninklijk besluit van 13 juli 2026 (Staatsblad 2026, 207) is de wet ingegaan op **31 december 2026**.
+- De grens was die dag **€ 38 per uur** en is sinds 1 januari 2027 **€ 39 per uur**. Dat staat in de Staatscourant van 16 december 2026.
 
 ### Hoe werkt het rechtsvermoeden van 39 euro?
 
@@ -79,7 +80,7 @@ De wet heette eerst 'Verduidelijking beoordeling arbeidsrelaties en rechtsvermoe
 
 In plaats daarvan werkt het kabinet aan een **Zelfstandigenwet**. Dit is nog een voorstel. Het concept stond tot en met 29 oktober 2026 in internetconsultatie; die is gesloten. Het kabinet mikt op 1 januari 2028, als de uitvoering dat toelaat. In het concept staan twee toetsen. De ene kijkt naar jou als ondernemer, bijvoorbeeld een KVK-inschrijving, een btw-nummer, een aparte zakelijke rekening en minstens 3 opdrachtgevers in het lopende en het vorige jaar samen. De andere kijkt naar je vrijheid binnen een opdracht. De criteria kunnen nog veranderen.
 
-Ook fiscaal verandert er volgend jaar het nodige. Dat lees je in [Belastingplan 2027 voor zzp'ers](/blog/belastingplan-2027-zzp/).
+Ook fiscaal is er in 2027 het nodige veranderd. Dat lees je in [Belastingplan 2027 voor zzp'ers](/blog/belastingplan-2027-zzp/).
 
 ## Wat moet je nu doen?
 
@@ -97,7 +98,7 @@ De controle loopt via de loonheffingen van je opdrachtgever. Vergrijpboetes, bij
 
 ### Geldt het rechtsvermoeden al?
 
-Het rechtsvermoeden geldt vanaf 31 december 2026. Die dag is de grens € 38 per uur, vanaf 1 januari 2027 is dat € 39.
+Ja. Het rechtsvermoeden geldt sinds 31 december 2026. De grens is in 2027 € 39 per uur.
 
 ### Moet ik mijn tarief verhogen naar € 39?
 

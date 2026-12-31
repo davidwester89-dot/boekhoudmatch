@@ -24,7 +24,7 @@ export const VERDIEPING = {
     // 8-12: link naar /moneybird-vs-jortt/ onderaan (nieuwe vs-gids) = bodywijziging, L7-lift.
     bijgewerkt: '2026-12-28', // 28-12: taalronde (wordt automatisch verlengd). 22-12: AEO, FAQ 'Wat kost Jortt en wat zit er in welk pakket?' (GSC pos 9). 14-12: taalronde (tabelcel ZZP-richtlijn). Eerder 11-12: link naar /e-boekhouden-vs-jortt/
     // Title ongewijzigd (SEO 29-10). Meta: exacte L4-vervangtekst SC B3 punt 5 (geen 30-dagen-actie). Bedragen via placeholders uit pakketten.js.
-    title: 'Jortt kosten 2026: prijs per maand en jaar | BoekhoudMatch',
+    title: 'Jortt kosten 2027: prijs per maand en jaar | BoekhoudMatch',
     description: 'Jortt ZZP kost {{p:zzp}} per maand of {{pj:zzp}} bij jaarbetaling (excl. btw). Bekijk pakketten, limieten, extra kosten en voorwaarden.',
     bronnen: [
       { url: 'https://www.jortt.nl/uitleg/faq/prijswijziging-jortt/', titel: 'Jortt – Prijswijziging jortt' },
@@ -77,7 +77,7 @@ export const VERDIEPING = {
     // Abonnementsbedragen via placeholders uit pakketten.js. Extra kosten staan letterlijk op dezelfde pagina (niet in pakketten.js).
     bijgewerkt: '2026-11-12',
     // Title en meta van de SEO-specialist (30-10). og:title = title.
-    title: 'SnelStart kosten 2026: prijs per maand | BoekhoudMatch',
+    title: 'SnelStart kosten 2027: prijs per maand | BoekhoudMatch',
     description: 'Wat kost SnelStart per maand? Van {{p:inorde}} (inOrde, via een boekhouder) tot {{p:inzicht}} (inZicht). Prijs per pakket, btw-aangifte en extra kosten op een rij.',
     verdieping: [
       ['Wat kost SnelStart per maand?', `<p>SnelStart toont een prijs per maand per pakket. "Alle prijzen zijn exclusief btw."</p>

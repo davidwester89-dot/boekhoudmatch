@@ -48,8 +48,10 @@ function praktijkSectie(a, r, t) {
 }
 const ul = (l) => `<ul>${l.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 
+// Jaartal in titel en H1 van elke aanbiederpagina: bij de jaarwissel samen ophogen.
+const JAAR_TITEL_UPDATED = '2027-01-01';
 export const aanbiederPages = PAKKETTEN.map((a) => {
-  const r = { ...REDACTIE[a.id], ...(VERDIEPING[a.id] || {}) }, v = vanaf(a), t = praktijktest(a.id), c = checked(a), mod = [c, t && t.datum, r.bijgewerkt].filter(Boolean).sort().at(-1), path = `/${r.slug}/`;
+  const r = { ...REDACTIE[a.id], ...(VERDIEPING[a.id] || {}) }, v = vanaf(a), t = praktijktest(a.id), c = checked(a), mod = [c, t && t.datum, r.bijgewerkt, JAAR_TITEL_UPDATED].filter(Boolean).sort().at(-1), path = `/${r.slug}/`;
   const prijzen = a.plannen.filter((p) => !p.opAanvraag).map((p) => p.prijs).filter((x) => x > 0);
   const pl = (id) => { const x = a.plannen.find((q) => q.id === id); if (!x) throw new Error(`Onbekend pakket ${a.id}/${id}`); return x; };
   // Placeholders met prijzen uit pakketten.js: p = per maand, pj = p/m bij jaarbetaling, pjj = 12 × pj, pmj = 12 × p (onze rekensom), verschil = pmj − pjj. Op de cent (L3).
@@ -77,7 +79,7 @@ export const aanbiederPages = PAKKETTEN.map((a) => {
   const naGratis = a.id === 'moneybird' ? `<p>Zoek je een pakket zonder maandprijs, kijk dan bij <a href="/gratis-boekhoudprogramma/">gratis boekhoudprogramma</a>. Je externe bank koppelen kan vanaf Groei (${e2(pl('groei').prijs)} per maand; ${btwNoot(a)}). De stappen staan bij <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling per pakket</a>.</p>` : '';
   const naTabel = a.id === 'snelstart' ? `\n<p>Elk SnelStart-pakket in deze lijst heeft een bankkoppeling. De stappen voor de Rabobank staan bij <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling per pakket</a>.</p>` : '';
   const body = `
-<h1>${a.id === 'moneybird' ? 'Moneybird kosten: prijzen en pakketten (2026)' : `${esc(a.naam)}: prijzen en pakketten (2026)`}</h1>
+<h1>${a.id === 'moneybird' ? 'Moneybird kosten: prijzen en pakketten (2027)' : `${esc(a.naam)}: prijzen en pakketten (2027)`}</h1>
 <p class="lead">${esc(r.kort)} heeft ${a.plannen.length} pakketten${prijzen.length ? `, van ${e2(Math.min(...prijzen))} tot ${e2(Math.max(...prijzen))} per maand` : ''}.</p>
 <p class="post-meta">Door ${AUTEUR} · <a href="/boekhoudprogramma-kiezen/#methode">Hoe we vergelijken</a></p>
 ${matchCta('top', { tekst: `Past ${r.kort} bij jou? Doe de match`, href: `/boekhoudprogramma-kiezen/?aanbieder=${a.id}`, sub: '' })}
@@ -108,13 +110,13 @@ ${vsVoor(r.slug).map((g) => `<p>Twijfel je tussen ${esc(r.kort)} en ${esc(g.ande
 <p>${vsVoor(r.slug).length ? 'Nog twijfels?' : `Twijfel je tussen ${esc(r.kort)} en een ander pakket?`} <a href="/boekhoudprogramma-kiezen/">Doe de match</a> of bekijk de <a href="/boekhoudprogramma-vergelijken/">vergelijking</a>.</p>
 ${matchCta('bottom', { tekst: `Twijfel je over ${r.kort}? Doe de match` })}
 {{related}}`;
-  const titelStandaard = `${r.kort} prijzen 2026: kosten per pakket | BoekhoudMatch`; // max. 60 tekens, anders korter
-  const titel = a.id === 'moneybird' ? 'Moneybird kosten 2026: prijs per maand | BoekhoudMatch' : (r.title || titelStandaard);
+  const titelStandaard = `${r.kort} prijzen 2027: kosten per pakket | BoekhoudMatch`; // max. 60 tekens, anders korter
+  const titel = a.id === 'moneybird' ? 'Moneybird kosten 2027: prijs per maand | BoekhoudMatch' : (r.title || titelStandaard);
   const description = a.id === 'moneybird'
     ? `Moneybird kost ${e2(pl('compact').prijs)} tot ${e2(pl('compleet').prijs)} per maand; ${btwNoot(a)}. Geen gratis pakket, wel 60 dagen proberen. Alle abonnementen naast elkaar.`
     : (r.description ? vul(r.description) : `${r.kort}: ${a.plannen.length} pakketten, ${v.prijs === 0 ? 'ook een gratis pakket' : `vanaf ${e2(v.prijs)} p/m`}. Prijs, limieten, btw-aangifte en bankkoppeling per pakket, gecontroleerd op ${fmtDate(c)}.`);
   return {
-    path, title: a.id === 'moneybird' || titel.length <= 60 ? titel : `${r.kort} prijzen 2026 | BoekhoudMatch`, ogTitle: a.id === 'moneybird' ? `${a.naam}: prijzen en pakketten` : (r.title || `${a.naam}: prijzen en pakketten`), og: existsSync(`src/assets/og/vendor-${r.slug}.png`) ? `vendor-${r.slug}` : 'vergelijken',
+    path, title: a.id === 'moneybird' || titel.length <= 60 ? titel : `${r.kort} prijzen 2027 | BoekhoudMatch`, ogTitle: a.id === 'moneybird' ? `${a.naam}: prijzen en pakketten` : (r.title || `${a.naam}: prijzen en pakketten`), og: existsSync(`src/assets/og/vendor-${r.slug}.png`) ? `vendor-${r.slug}` : 'vergelijken',
     description,
     crumb: r.kort, parents: [['/boekhoudprogramma-vergelijken/', 'Vergelijken']], navPath: '/boekhoudprogramma-vergelijken/', updated: mod, stamp: { checked: c, updated: mod },
     body, schema: [softwareSchema(a, SITE.domain + path, mod), ...(faq.length ? [faqSchema(faq)] : [])],

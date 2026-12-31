@@ -43,16 +43,16 @@ test('SnelStart deep-dive: geen placeholders/dollars, partnerlinks en CTA ongewi
   for (const href of ['/boekhoudprogramma-kiezen/', '/boekhoudprogramma-vergelijken/', '/goedkoopste-boekhoudprogramma/', '/bankkoppeling-boekhoudprogramma/']) assert.ok(p.body.includes(`href="${href}`), href);
 });
 
-test('SnelStart deep-dive: FAQPage-schema zonder HTML, datums 2026-11-12', () => {
+test('SnelStart deep-dive: FAQPage-schema zonder HTML, datums 2027-01-01', () => {
   const faq = p.schema.find((s) => s['@type'] === 'FAQPage');
   assert.deepEqual(faq.mainEntity.map((q) => q.name), ['Kun je SnelStart gratis proberen?', 'Betaal je SnelStart per maand of per jaar?', 'Kan ik SnelStart zonder boekhouder gebruiken?']);
   for (const q of faq.mainEntity) assert.doesNotMatch(q.acceptedAnswer.text, /\{\{|<[a-z]/);
-  assert.equal(p.updated, '2026-11-12');
-  assert.equal(p.schema[0].mainEntityOfPage.dateModified, '2026-11-12');
+  assert.equal(p.updated, '2027-01-01');
+  assert.equal(p.schema[0].mainEntityOfPage.dateModified, '2027-01-01');
 });
 
 test('SnelStart: title en meta van SEO (30-10), placeholders {{p:inorde}}/{{p:inzicht}} gerenderd', () => {
-  const title = 'SnelStart kosten 2026: prijs per maand | BoekhoudMatch';
+  const title = 'SnelStart kosten 2027: prijs per maand | BoekhoudMatch';
   assert.equal(p.title, title);
   assert.equal(p.ogTitle, title);
   assert.equal(p.description, `Wat kost SnelStart per maand? Van ${eur(pl('inorde').prijs)} (inOrde, via een boekhouder) tot ${eur(pl('inzicht').prijs)} (inZicht). Prijs per pakket, btw-aangifte en extra kosten op een rij.`);
@@ -66,7 +66,7 @@ test('Controlegroep E6 ongemoeid: geen verdieping of eigen title', () => {
   for (const slug of ['silvasoft', 'rompslomp', 'tellow', 'exact', 'informer']) {
     const x = aanbiederPages.find((y) => y.path === `/${slug}/`);
     assert.doesNotMatch(x.body, /Veelgestelde vragen over/, slug);
-    assert.match(x.title, /prijzen 2026/, slug);
+    assert.match(x.title, /prijzen 2027/, slug);
   }
 });
 
@@ -83,7 +83,7 @@ test('SnelStart pakketten.js (MM 30-10): inStap offertes, actie, controledatum',
   // Prijzen niet opnieuw volledig gecontroleerd; alleen instap.offertes en proefduur live nagelezen 10-11-2026. checked blijft CHECKED (2026-10-10).
   assert.equal(ss.gecontroleerd, undefined);
   assert.equal(p.stamp.checked, '2026-10-10');
-  assert.equal(p.stamp.updated, "2026-11-12");
+  assert.equal(p.stamp.updated, "2027-01-01");
 });
 
 test('Trendbreuk E6: met offertes gewenst krijgt SnelStart inStap de offertebonus', () => {

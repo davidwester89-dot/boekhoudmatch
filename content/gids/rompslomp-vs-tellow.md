@@ -1,24 +1,24 @@
 ---
-title: Rompslomp vs Tellow: prijzen en verschillen (2026)
-seo_title: Rompslomp vs Tellow: tarieven 2026 | BoekhoudMatch
-description: Rompslomp vs Tellow: betaald vanaf € 8,95 (Rompslomp) en € 12,99 (Tellow) per maand excl. btw. Stand 26 oktober 2026; er is ook een gratis pakket.
+title: Rompslomp vs Tellow: prijzen en verschillen (2027)
+seo_title: Rompslomp vs Tellow: tarieven 2027 | BoekhoudMatch
+description: Rompslomp vs Tellow: betaald vanaf € 8,95 (Rompslomp) en € 12,99 (Tellow) per maand excl. btw. Stand 1 januari 2027; er is ook een gratis pakket.
 crumb: Rompslomp vs Tellow
 published: 2026-10-26
-updated: 2026-12-17
-checked: 2026-10-26
+updated: 2027-01-01
+checked: 2027-01-01
 vendors: rompslomp, tellow
 related:
 - Rompslomp: prijzen en pakketten | /rompslomp/
 - Tellow: prijzen en pakketten | /tellow/
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
 ---
-In onze gegevens van 26 oktober 2026 is het betaalde pakket Rompslomp Puur Factuur {{p:rompslomp/puur}} per maand, exclusief btw. Voor Rompslomp gaat het om de voor 1 november 2026 aangekondigde tarieven. Tellow Basis is in die gegevens {{p:tellow/basis}} per maand, exclusief btw. Na die datum is de prijspagina niet opnieuw gecontroleerd. Tot 1 november stonden voor Rompslomp: Puur Factuur € 7,95, Basic € 13,50, Professional € 26,50 en Master € 39,50.
+Op 1 januari 2027 kost het betaalde pakket Rompslomp Puur Factuur {{p:rompslomp/puur}} per maand, exclusief btw. Tellow Basis kost {{p:tellow/basis}} per maand, ook exclusief btw. Rompslomp werd per 1 november 2026 duurder. Tot die tijd betaalde je voor Puur Factuur € 7,95, Basic € 13,50, Professional € 26,50 en Master € 39,50.
 
 Rompslomp en Tellow hebben allebei een gratis pakket. De limieten en wat er per pakket in zit, verschillen. Hieronder de feiten naast elkaar.
 
 {{blok:vs rompslomp tellow}}
 
-## Rompslomp en Tellow tarieven 2026: wat krijg je voor je geld?
+## Rompslomp en Tellow tarieven 2027: wat krijg je voor je geld?
 
 **Rompslomp** heeft vaste grenzen in de kleinere pakketten:
 

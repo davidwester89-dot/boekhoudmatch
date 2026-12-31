@@ -3,7 +3,7 @@ title: Voorlopige aanslag als zzp'er: zo voorkom je een naheffing
 seo_title: Voorlopige aanslag zzp: aanvragen, wijzigen en rente
 description: Hoe werkt de voorlopige aanslag voor zzp'ers? Wanneer je hem aanvraagt of wijzigt, hoe je belastingrente voorkomt en wat je nu al kunt doen.
 date: 2026-10-16
-updated: 2026-12-30
+updated: 2027-01-01
 checked: 2026-10-16
 image: voorlopige-aanslag-zzp
 image_alt: Tijdlijn voorlopige aanslag voor zzp'ers: formulier vanaf december, aangifte vóór 1 mei, belastingrente vanaf 1 juli
@@ -29,7 +29,7 @@ Voor ondernemers is dit het systeem om belasting gespreid te betalen. De Belasti
 
 ## Wanneer kun je hem aanvragen of wijzigen?
 
-Je regelt het in Mijn Belastingdienst, met DigiD. Het formulier voor een nieuw jaar komt online in december: het formulier voor 2026 was beschikbaar vanaf 1 december 2025. Had je al een voorlopige aanslag, dan verlengt de Belastingdienst die automatisch naar het volgende jaar.
+Je regelt het in Mijn Belastingdienst, met DigiD. Het formulier voor een nieuw jaar komt online in december: het formulier voor 2027 is beschikbaar sinds 1 december 2026. Had je al een voorlopige aanslag, dan verlengt de Belastingdienst die automatisch naar het volgende jaar.
 
 Wijzigen kan ook later in het jaar, en vaker dan één keer. In het scherm 'Winst uit onderneming' vul je je geschatte winst in.
 

@@ -1,10 +1,10 @@
 ---
 title: Btw-aangifte vanuit je boekhoudprogramma
 seo_title: Btw-aangifte vanuit je boekhoudprogramma | BoekhoudMatch
-description: Welke boekhoudprogramma's dienen je btw-aangifte direct in, en bij welke typ je zelf over? De deadlines van 2026 en per aanbieder wat de prijspagina zegt.
+description: Welke boekhoudprogramma's dienen je btw-aangifte direct in, en bij welke typ je zelf over? De deadlines van 2027 en per aanbieder wat de prijspagina zegt.
 crumb: Btw-aangifte
 published: 2026-10-10
-updated: 2026-12-18
+updated: 2027-01-01
 vendors: moneybird, rompslomp, tellow, silvasoft, moneymonk
 related:
 - Btw berekenen | /btw-berekenen/
@@ -22,12 +22,13 @@ De btw-aangifte is voor veel zzp'ers de belangrijkste reden om een boekhoudprogr
 
 De Belastingdienst werkt met btw-aangifte per maand, kwartaal of jaar; meestal per kwartaal. In je aangifte geef je de btw op die je aan klanten hebt berekend, en de btw die je mag aftrekken. Het verschil betaal je of krijg je terug. Je krijgt geen aanslag: je maakt het bedrag zelf over.
 
-Aangifte en betaling moeten binnen zijn vóór het einde van de maand na het tijdvak. Voor 2026 per kwartaal:
+Aangifte en betaling moeten binnen zijn vóór het einde van de maand na het tijdvak. Per kwartaal:
 
-- 1e kwartaal: uiterlijk 30 april 2026
-- 2e kwartaal: uiterlijk 31 juli 2026
-- 3e kwartaal: uiterlijk 31 oktober 2026
-- 4e kwartaal: uiterlijk 31 januari 2027
+- 4e kwartaal 2026: uiterlijk 31 januari 2027
+- 1e kwartaal 2027: uiterlijk 30 april 2027
+- 2e kwartaal 2027: uiterlijk 31 juli 2027
+- 3e kwartaal 2027: uiterlijk 31 oktober 2027
+- 4e kwartaal 2027: uiterlijk 31 januari 2028
 
 De Belastingdienst laat je met boekhoudsoftware insturen vanaf de 24e van de laatste maand van het tijdvak. Eerder insturen geeft een foutmelding. Zo doe je de aangifte stap voor stap: [btw-aangifte doen als zzp'er](/blog/btw-aangifte-doen-zzp/).
 

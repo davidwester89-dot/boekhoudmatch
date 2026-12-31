@@ -4,7 +4,7 @@ seo_title: Boekhoudprogramma starters 2027: kortingen en tips
 description: Net begonnen als zzp'er? Welk boekhoudprogramma past, welke starterskortingen er zijn en wat je vanaf dag één bijhoudt. Met prijs, bron en datum.
 crumb: Boekhoudprogramma starters
 published: 2026-10-10
-updated: 2026-12-30
+updated: 2027-01-01
 vendors: eboekhouden, moneymonk, informer, rompslomp
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
@@ -51,7 +51,7 @@ Een rekenvoorbeeld met de gewone maandprijzen van {{datum}} en de starterskortin
 
 - **e-Boekhouden ZZP**: 15 maanden gratis, daarna 9 maanden × {{p:eboekhouden/zzp}} = € 89,55.
 - **MoneyMonk Basis**: 15 maanden gratis, daarna 9 maanden × {{p:moneymonk/basis}} = € 81,00.
-- **Informer ZZP Basis**: 12 maanden gratis, daarna 12 maanden × {{p:informer/zzp-basis}} = € 180,00. Een koppeling met je eigen bank kost € 1 per maand extra.
+- **Informer ZZP Basis**: 12 maanden gratis, daarna 12 maanden × {{p:informer/zzp-basis}} = € 192,00. Een koppeling met je eigen bank kost € 1 per maand extra.
 - **Rompslomp Puur Factuur**, zonder starterskorting: 24 × {{p:rompslomp/puur}} = € 214,80.
 
 Dit is geen advies om op de laagste som te kiezen. De pakketten hebben verschillende grenzen: e-Boekhouden ZZP 240 boekingen per jaar, MoneyMonk Basis 20 banktransacties per maand en € 20.000 omzet, Informer ZZP Basis 30 transacties per maand, Rompslomp Puur Factuur 8 facturen en 5 uitgaven per maand. Groei je in je tweede jaar, dan verandert de som.
@@ -82,7 +82,7 @@ Kies een pakket dat past bij je eerste jaar, met ruimte om te groeien bij dezelf
 
 ### Wat kost boekhoudsoftware voor startende ondernemers?
 
-Een klein pakket kost {{p:rompslomp/puur}} tot {{p:informer/zzp-basis}} per maand. Met starterskorting betaal je de eerste 12 tot 15 maanden niets bij MoneyMonk en Informer, als je bedrijf net is ingeschreven bij de KVK. Over je eerste twee jaar kom je dan uit op € 81,00 (MoneyMonk Basis) tot € 180,00 (Informer ZZP Basis).
+Een klein pakket kost {{p:rompslomp/puur}} tot {{p:informer/zzp-basis}} per maand. Met starterskorting betaal je de eerste 12 tot 15 maanden niets bij MoneyMonk en Informer, als je bedrijf net is ingeschreven bij de KVK. Over je eerste twee jaar kom je dan uit op € 81,00 (MoneyMonk Basis) tot € 192,00 (Informer ZZP Basis).
 
 ### Welke starterskortingen zijn er?
 
