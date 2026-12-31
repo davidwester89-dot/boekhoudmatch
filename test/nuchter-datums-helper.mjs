@@ -83,7 +83,7 @@ export const CORTENA28_PADEN = new Set(['/boekhoudprogramma-vergelijken/', '/exa
 export const JAAR2027_PADEN = new Set(['/', '/blog/schijnzelfstandigheid-2027-zzp/', '/blog/belastingplan-2027-zzp/', '/zzp-netto-inkomen/', '/zzp-uurtarief/', '/bronnen/']);
 export const TAAL29_PADEN = new Set(['/blog/zakelijke-rekening-zzp/', '/cortena/']); // taalronde 29-12
 export const TAAL30_PADEN = new Set(['/boekhoudprogramma-vof/', '/blog/voorlopige-aanslag-zzp/', '/blog/verplichte-e-factuur-2030/']); // taalronde 30-12
-export const TAAL31_PADEN = new Set(['/overstappen-boekhoudprogramma/', '/kor-boekhoudprogramma/']); // taalronde 31-12
+export const TAAL31_PADEN = new Set(['/overstappen-boekhoudprogramma/', '/kor-boekhoudprogramma/', '/blog/boekhoudprogramma-peppol/']); // taalronde 31-12, Peppol: tijdlijn wetsvoorstel
 // Jaarwissel titels 30-12 (geplande taak): titel/H1 naar 2027 op keuzegidsen; updated 30-12.
 export const JAAR30_PADEN = new Set(['/boekhoudprogramma-bv/', '/boekhoudprogramma-vof/', '/boekhoudprogramma-eenmanszaak/', '/boekhoudprogramma-starters/', '/beste-boekhoudprogramma-zzp/', '/moneybird-alternatief/', '/gratis-boekhoudprogramma/']);
 // 30-12: MoneyMonk noemt prijzen excl. btw (gecontroleerd op de prijspagina); prijslijst op de homepage telt alleen facturen en bonnen.
