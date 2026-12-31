@@ -4,7 +4,7 @@ seo_title: KOR en boekhoudprogramma: wat heb je nodig? | BoekhoudMatch
 description: Gebruik je de kleineondernemersregeling? Wat je dan nog moet bijhouden, welke functies je niet nodig hebt en wat de match kiest zonder btw-aangifte.
 crumb: KOR en boekhoudsoftware
 published: 2026-10-10
-updated: 2026-12-17
+updated: 2026-12-31
 vendors: moneymonk, rompslomp, tellow, eboekhouden
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
@@ -58,7 +58,7 @@ Omdat de btw-functies wegvallen, worden de goedkoopste pakketten interessanter. 
 
 Let op de grenzen. Tellow Gratis heeft maximaal 3 facturen per maand. Rompslomp Starter kost per 1 november 2026 € 1,50 per factuur. Jortt Starter heeft geen boekhouding, alleen facturen, offertes en uren.
 
-Wil je een echte boekhouding voor weinig geld, kijk dan naar e-Boekhouden ZZP ({{p:eboekhouden/zzp}}, tot 240 boekingen per jaar), MoneyMonk Basis ({{p:moneymonk/basis}}, tot 20 banktransacties per maand) of Moneybird Compact ({{p:moneybird/compact}}, 1 factuur en 5 transacties per maand). Meer in [gratis boekhoudprogramma](/gratis-boekhoudprogramma/).
+Wil je een echte boekhouding voor weinig geld, kijk dan naar e-Boekhouden ZZP ({{p:eboekhouden/zzp}}, tot 240 boekingen per jaar), MoneyMonk Basis ({{p:moneymonk/basis}}, tot 20 banktransacties per maand) of Moneybird Compact ({{p:moneybird/compact}}, 1 factuur en 5 transacties per maand). Meer lees je in [gratis boekhoudprogramma](/gratis-boekhoudprogramma/).
 
 ## Uitkomst van de match met de KOR
 
@@ -88,7 +88,7 @@ Je doet geen btw-aangifte, maar je houdt nog steeds je verkopen, inkoopfacturen,
 
 ### Welk goedkoop boekhoudprogramma past bij de KOR?
 
-In onze gegevens e-Boekhouden ZZP ({{p:eboekhouden/zzp}}, tot 240 boekingen per jaar), MoneyMonk Basis ({{p:moneymonk/basis}}, tot 20 banktransacties per maand) of Moneybird Compact ({{p:moneybird/compact}}). Zonder maandprijs zijn er Tellow Gratis en Rompslomp Starter, elk met eigen grenzen.
+Volgens onze gegevens zijn dat e-Boekhouden ZZP ({{p:eboekhouden/zzp}}, tot 240 boekingen per jaar), MoneyMonk Basis ({{p:moneymonk/basis}}, tot 20 banktransacties per maand) en Moneybird Compact ({{p:moneybird/compact}}). Zonder maandprijs zijn er Tellow Gratis en Rompslomp Starter, elk met eigen grenzen.
 
 ### Kun je met de KOR btw terugvragen?
 

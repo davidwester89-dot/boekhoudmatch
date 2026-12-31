@@ -3,7 +3,7 @@ title: Overstappen naar een ander boekhoudprogramma
 seo_title: Overstappen boekhoudprogramma: zo doe je het | BoekhoudMatch
 description: Wil je overstappen naar een ander boekhoudprogramma? Wanneer je het beste wisselt, wat je meeneemt, wat je zeven jaar bewaart en hoe je de nieuwe kiest.
 crumb: Overstappen
-updated: 2026-12-18
+updated: 2026-12-31
 vendors: moneybird, rompslomp, jortt
 related:
 - Bankkoppeling: wel of niet? | /bankkoppeling-boekhoudprogramma/
@@ -68,7 +68,7 @@ Vooral tijd. Het abonnement zelf is meestal maandelijks opzegbaar, maar controle
 - het werk om relaties, openstaande facturen en de beginbalans over te zetten;
 - als je een boekhouder hebt: de uren die je boekhouder aan de overstap besteedt.
 
-Een overstap verdient zich terug als het nieuwe pakket goedkoper is bij jouw volume of je echt tijd scheelt. Een verschil van een paar euro per maand is dat vaak niet.
+Een overstap verdient zich terug als het nieuwe pakket goedkoper is bij jouw volume of je echt tijd scheelt. Een verschil van een paar euro per maand is dat vaak niet waard.
 
 ## Van eenmanszaak naar bv
 
