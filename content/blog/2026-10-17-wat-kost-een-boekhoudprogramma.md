@@ -1,10 +1,10 @@
 ---
-title: Wat kost een boekhoudprogramma in 2026?
-seo_title: Wat kost een boekhoudprogramma? Prijzen en limieten 2026
+title: Wat kost een boekhoudprogramma in 2027?
+seo_title: Wat kost een boekhoudprogramma? Prijzen en limieten 2027
 description: Wat kost een boekhoudprogramma per maand? Prijzen per pakket, waar gratis en goedkope abonnementen stoppen en wanneer betalen loont. Vergelijk direct.
 date: 2026-10-17
-updated: 2026-12-03
-checked: 2026-10-17
+updated: 2027-01-01
+checked: 2027-01-01
 image: wat-kost-een-boekhoudprogramma
 image_alt: Prijsladder boekhoudprogramma per maand: gratis met strenge limieten, tot € 10 met limieten op facturen of transacties, € 10 tot € 25 voor de meeste zzp'ers en vanaf € 25 meer gebruikers en rekeningen
 tools: /boekhoudprogramma-vergelijken/, /boekhoudprogramma-kiezen/
@@ -22,7 +22,7 @@ sources:
 - Belastingdienst: Zakelijke kosten | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/inkomstenbelasting/inkomstenbelasting_voor_ondernemers/zakelijke_kosten
 - Belastingdienst: Kleineondernemersregeling (KOR) | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/btw/hoe_werkt_de_btw/kleineondernemersregeling/
 ---
-Een boekhoudprogramma kost in 2026 tussen € 0 en € 54 per maand (bij maandbetaling). Wil je als zzp'er een automatische bankkoppeling én btw-aangifte in één pakket, dan betaal je bij negen van de tien aanbieders minder dan € 25 per maand. Het goedkoopste passende pakket hangt vooral af van je aantal facturen, bonnen en banktransacties.
+Een boekhoudprogramma kost in 2027 tussen € 0 en € 54 per maand (bij maandbetaling). Wil je als zzp'er een automatische bankkoppeling én btw-aangifte in één pakket, dan betaal je bij negen van de tien aanbieders minder dan € 25 per maand. Het goedkoopste passende pakket hangt vooral af van je aantal facturen, bonnen en banktransacties.
 
 > **Direct kiezen:** wil je weten welk pakket bij jouw aantallen het voordeligst is? [Doe de boekhoudmatch in 8 vragen](/boekhoudprogramma-kiezen/) of [vergelijk alle 40 pakketten naast elkaar](/boekhoudprogramma-vergelijken/).
 
@@ -34,7 +34,7 @@ Voor alleen de software betaal je minder. Wil je een automatische bankkoppeling 
 
 Wat kost een goed boekhoudprogramma dan? De kosten van een boekhoudprogramma als zzp'er hangen vooral af van hoeveel je factureert en hoeveel bonnen en bankbetalingen je verwerkt.
 
-## Prijzen per pakket 2026
+## Prijzen per pakket 2027
 
 Dit zijn de reguliere prijzen per maand bij maandbetaling, zoals de aanbieders ze op hun eigen site noemen. Tijdelijke acties en starterskortingen tellen we niet mee. De meeste aanbieders noemen bedragen exclusief btw.
 
@@ -46,12 +46,12 @@ Dit zijn de reguliere prijzen per maand bij maandbetaling, zoals de aanbieders z
 | [SnelStart](/snelstart/) | inKaart € 22,00 | inKaart € 22,00 |
 | [Tellow](/tellow/) | Gratis € 0 (3 facturen) | Basis € 12,99 |
 | [Rompslomp](/rompslomp/) | Starter € 0 (€ 1,50 per factuur) | Professional € 28,95 |
-| [Informer](/informer/) | ZZP Basis € 15 (30 transacties) | ZZP Plus € 23 |
-| [Exact Reeleezee](/exact/) | Slim Boekhouden Start € 18 | Slim Boekhouden € 43 |
+| [Informer](/informer/) | ZZP Basis € 16 (30 transacties) | ZZP Plus € 25 |
+| [Exact Reeleezee](/exact/) | Slim Boekhouden Start € 19,50 | Slim Boekhouden € 47 |
 | [Silvasoft](/silvasoft/) | Boekhouden € 13,95 (zonder facturen) | Boekhouden + Facturatie € 22,90 |
 | [MoneyMonk](/moneymonk/) | Basis € 9,00 (20 transacties) | Ultra € 37,50 |
 
-Rompslomp rekent met de tarieven die per 1 november 2026 gelden. Bij [SnelStart](/snelstart/) zijn inOrde en inStap goedkoper, maar die zijn bedoeld voor samenwerking met een boekhouder (inOrde krijg je alleen via een boekhouder).
+Rompslomp rekent met de tarieven die sinds 1 november 2026 gelden. Bij [SnelStart](/snelstart/) zijn inOrde en inStap goedkoper, maar die zijn bedoeld voor samenwerking met een boekhouder (inOrde krijg je alleen via een boekhouder).
 
 Alle pakketten naast elkaar, met functies per abonnement, zie je als je [boekhoudpakketten vergelijkt](/boekhoudprogramma-vergelijken/).
 
@@ -80,7 +80,7 @@ Zoek je een goedkoop boekhoudprogramma als zzp'er? Lees dan ook [goedkoopste boe
 ### € 10 tot € 25: hier zitten de meeste zzp'ers
 
 - **Bankkoppeling:** Moneybird Start (€ 18) koppelt geen externe bank, dat kan vanaf Groei. Bij Informer kost een koppeling met je eigen bank € 1 per rekening per maand, bij Silvasoft € 3.
-- **Facturen en boekingen:** Exact Reeleezee Slim Boekhouden Start (€ 18) geeft 10 facturen en 10 boekingen per maand. Rompslomp Basic (€ 14,95) 10 facturen en 10 uitgaven. Jortt ZZP (€ 21,95) tot 250 boekingen per maand.
+- **Facturen en boekingen:** Exact Reeleezee Slim Boekhouden Start (€ 19,50) geeft 10 facturen en 10 boekingen per maand. Rompslomp Basic (€ 14,95) 10 facturen en 10 uitgaven. Jortt ZZP (€ 21,95) tot 250 boekingen per maand.
 - **Btw-aangifte:** bij Tellow Basis (€ 12,99) is alles onbeperkt, maar dien je de btw-aangifte zelf in. Automatisch indienen kan vanaf Plus (€ 22,99).
 - **Gebruikers en rechtsvorm:** Moneybird Start heeft 1 gebruiker. Jortt ZZP is alleen voor een eenmanszaak.
 - **Support:** Tellow Plus geeft telefonische support. Bij MoneyMonk krijgen Pro en Ultra voorrang op support.
@@ -121,7 +121,7 @@ De meeste zzp'ers betalen tussen € 10 en € 25 per maand voor een pakket met 
 
 ### Welk boekhoudprogramma is het goedkoopst met btw-aangifte en bankkoppeling?
 
-MoneyMonk Basis kost € 9,00 per maand (tot 20 banktransacties per maand en € 20.000 omzet) en e-Boekhouden.nl ZZP kost € 9,95 per maand (tot 240 boekingen per jaar). Zonder transactielimiet ben je bij SnelStart inKaart (€ 22,00) of Informer ZZP Plus (€ 23,00 plus € 1 per rekening) het voordeligst uit.
+MoneyMonk Basis kost € 9,00 per maand (tot 20 banktransacties per maand en € 20.000 omzet) en e-Boekhouden.nl ZZP kost € 9,95 per maand (tot 240 boekingen per jaar). Zonder transactielimiet ben je bij SnelStart inKaart (€ 22,00) of Informer ZZP Plus (€ 25,00 plus € 1 per rekening) het voordeligst uit.
 
 ### Zijn de kosten van een boekhoudprogramma aftrekbaar?
 

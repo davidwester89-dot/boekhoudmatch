@@ -53,7 +53,7 @@ const goedkoopst = sit.find((s) => s.id === 'instap');
 const CDATA = PAKKETTEN.map((a) => [checked(a), a.naam]).sort((x, y) => x[0].localeCompare(y[0]));
 const C_OUD = CDATA[0][0], C_NIEUW = CDATA.at(-1)[0];
 // Laatste tekstwijziging van deze pagina (FAQ 'periodiek' i.p.v. 'Elke maand', techronde 19-11, push 23-11). Sitemapdatum = de nieuwste van tekst en prijscontrole.
-export const TEKST_UPDATED = '2026-12-28'; // 28-12: blok factuurverwerking (Cortena). Eerder 26-12: FAQ mkb (GSC pos 5-8). Eerder 17-12: e-Boekhouden geen partner meer (Awin stopt), FAQ zonder Awin. Eerder 15-12: FAQ noemt partnerprogramma Netto. Eerder 14-12: 14-12: taalronde (FAQ volgorde). Eerder 11-12: 11-12: link naar vs-gids e-Boekhouden vs Jortt. Eerder 8-12: 8-12: link naar nieuwe vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag (3-12)
+export const TEKST_UPDATED = '2027-01-01'; // 1-1: jaarwissel. 28-12: blok factuurverwerking (Cortena). Eerder 26-12: FAQ mkb (GSC pos 5-8). Eerder 17-12: e-Boekhouden geen partner meer (Awin stopt), FAQ zonder Awin. Eerder 15-12: FAQ noemt partnerprogramma Netto. Eerder 14-12: 14-12: taalronde (FAQ volgorde). Eerder 11-12: 11-12: link naar vs-gids e-Boekhouden vs Jortt. Eerder 8-12: 8-12: link naar nieuwe vs-gids Moneybird vs Jortt. Eerder: partners eerst + tag (Dave 2-12-2026); Tellow Compleet op aanvraag (3-12)
 const C_LATER = CDATA.filter(([d]) => d > C_OUD).map(([, n]) => n);
 const controleTekst = C_OUD === C_NIEUW ? `De laatste controle was op ${fmtDate(C_NIEUW)}.` : `De meeste prijzen zijn gecontroleerd op ${fmtDate(C_OUD)}. Die van ${new Intl.ListFormat('nl').format(C_LATER)} controleerden we later, het laatst op ${fmtDate(C_NIEUW)}.`;
 const prijs = (a, p) => PAKKETTEN.find((x) => x.id === a).plannen.find((x) => x.id === p).prijs;
@@ -69,7 +69,7 @@ const sel = (name, label, opts) => `<div class="field"><label for="f-${name}">${
 const chk = (name, label) => `<label class="check"><input type="checkbox" name="${name}" id="f-${name}"> <span>${label}</span></label>`;
 
 const body = `
-<h1>Boekhoudprogramma's vergelijken (2026)</h1>
+<h1>Boekhoudprogramma's vergelijken (2027)</h1>
 <p class="lead">Boekhoudpakketten vergelijken zonder tien prijspagina's open: alle ${N_PAK} pakketten van ${N_AANB} aanbieders naast elkaar, met prijs, limieten en functies.</p>
 <div class="actions"><a class="btn" href="/boekhoudprogramma-kiezen/">Liever advies op maat? Doe de match</a></div>
 <section class="band methodbox" aria-labelledby="methode"><h2 id="methode">Zo vergelijken we</h2>
@@ -127,7 +127,7 @@ ${faqHtml(faq)}
 `;
 
 export default {
-  path, title: 'Boekhoudpakket zzp vergelijken 2027 | BoekhoudMatch', og: 'vergelijken', ogTitle: 'Boekhoudprogramma\'s vergelijken 2026',
+  path, title: 'Boekhoudpakket zzp vergelijken 2027 | BoekhoudMatch', og: 'vergelijken', ogTitle: 'Boekhoudprogramma\'s vergelijken 2027',
   description: `Vergelijk ${N_PAK} pakketten van ${N_AANB} boekhoudprogramma's op prijs, limieten, btw-aangifte en bankkoppeling. Filter op je situatie. Met bron en datum.`,
   crumb: 'Boekhoudprogramma vergelijken', body, scripts: ['/js/vergelijken.js'], updated: [C_NIEUW, TEKST_UPDATED].sort().at(-1), stamp: { checked: PAKKETTEN.map(checked).sort()[0], updated: [C_NIEUW, TEKST_UPDATED].sort().at(-1) },
   schema: [faqSchema(faq), {

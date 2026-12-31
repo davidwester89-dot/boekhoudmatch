@@ -1,10 +1,10 @@
 ---
-title: Moneybird vs Jortt: prijzen en verschillen (2026)
-seo_title: Moneybird vs Jortt 2026: prijs en verschillen
+title: Moneybird vs Jortt: prijzen en verschillen (2027)
+seo_title: Moneybird vs Jortt 2027: prijs en verschillen
 description: Moneybird of Jortt? Prijzen, limieten, bankkoppeling, btw- en IB-aangifte naast elkaar, met de uitkomst van de match in drie situaties.
 crumb: Moneybird vs Jortt
 published: 2026-12-08
-updated: 2026-12-27
+updated: 2027-01-01
 vendors: moneybird, jortt
 related:
 - Moneybird: prijzen en pakketten | /moneybird/

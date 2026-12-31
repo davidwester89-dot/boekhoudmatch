@@ -1,10 +1,10 @@
 ---
-title: e-Boekhouden vs Jortt: prijzen en verschillen (2026)
-seo_title: e-Boekhouden vs Jortt 2026: prijs en limiet
+title: e-Boekhouden vs Jortt: prijzen en verschillen (2027)
+seo_title: e-Boekhouden vs Jortt 2027: prijs en limiet
 description: e-Boekhouden.nl of Jortt? Prijzen, boekingslimiet, bankkoppeling, btw- en IB-aangifte naast elkaar, met de uitkomst van de match in drie situaties.
 crumb: e-Boekhouden vs Jortt
 published: 2026-12-11
-updated: 2026-12-14
+updated: 2027-01-01
 vendors: eboekhouden, jortt
 related:
 - e-Boekhouden: prijzen en pakketten | /e-boekhouden/

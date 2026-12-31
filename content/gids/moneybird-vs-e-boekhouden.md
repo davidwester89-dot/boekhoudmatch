@@ -1,10 +1,10 @@
 ---
-title: Moneybird vs e-Boekhouden: prijzen en verschillen (2026)
-seo_title: Moneybird vs e-Boekhouden 2026: verschillen | BoekhoudMatch
+title: Moneybird vs e-Boekhouden: prijzen en verschillen (2027)
+seo_title: Moneybird vs e-Boekhouden 2027: verschillen | BoekhoudMatch
 description: Moneybird of e-Boekhouden? Prijzen, limieten, btw-aangifte en bankkoppeling naast elkaar, met de uitkomst van de match in drie situaties. Met bron.
 crumb: Moneybird vs e-Boekhouden
 published: 2026-10-10
-updated: 2026-12-17
+updated: 2027-01-01
 vendors: moneybird, eboekhouden
 related:
 - Moneybird: prijzen en pakketten | /moneybird/

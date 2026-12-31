@@ -42,8 +42,8 @@ test('Jortt deep-dive: interne links en FAQPage-schema zonder HTML', () => {
 });
 
 test('Jortt deep-dive: bijwerkdatum = pushdatum (L7) in stamp en dateModified; extra bronnen onderaan', () => {
-  assert.equal(p.updated, '2026-12-28'); // 28-12 taalronde; 22-12 AEO: FAQ pakketten; eerder 14-12 taalronde; eerder 11-12 link naar vs-gids e-Boekhouden vs Jortt
-  assert.equal(p.schema[0].mainEntityOfPage.dateModified, '2026-12-28');
+  assert.equal(p.updated, '2027-01-01'); // 1-1 jaarwissel; 28-12 taalronde; 22-12 AEO: FAQ pakketten; eerder 14-12 taalronde; eerder 11-12 link naar vs-gids e-Boekhouden vs Jortt
+  assert.equal(p.schema[0].mainEntityOfPage.dateModified, '2027-01-01');
   assert.match(p.body, /jortt\.nl\/uitleg\/faq\/prijswijziging-jortt\/" rel="noopener"/);
   assert.match(p.body, /jortt\.nl\/boekhouder\/" rel="noopener"/);
 });
@@ -56,7 +56,7 @@ test('Andere aanbiederpagina\'s: geen verdieping, Moneybird-vraag blijft een eig
 });
 
 test('Jortt: eigen title en meta (SEO 29-10), og:title gelijk, bedragen uit pakketten.js', () => {
-  const title = 'Jortt kosten 2026: prijs per maand en jaar | BoekhoudMatch';
+  const title = 'Jortt kosten 2027: prijs per maand en jaar | BoekhoudMatch';
   const meta = `Jortt ZZP kost ${eur(pl('zzp').prijs)} per maand of ${eur(pl('zzp').prijsJaar)} bij jaarbetaling (excl. btw). Bekijk pakketten, limieten, extra kosten en voorwaarden.`;
   assert.equal(pl('starter').prijs, 0);
   assert.equal(p.title, title);
@@ -68,7 +68,7 @@ test('Jortt: eigen title en meta (SEO 29-10), og:title gelijk, bedragen uit pakk
   assert.doesNotMatch(p.description, /&nbsp;|\u00a0|\{\{/);
   // Andere aanbieders houden het sjabloon.
   const mb = aanbiederPages.find((x) => x.path === '/moneybird/');
-  assert.equal(mb.title, 'Moneybird kosten 2026: prijs per maand | BoekhoudMatch');
+  assert.equal(mb.title, 'Moneybird kosten 2027: prijs per maand | BoekhoudMatch');
   assert.equal(mb.ogTitle, 'Moneybird: prijzen en pakketten');
 });
 

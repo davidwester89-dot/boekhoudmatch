@@ -1,9 +1,9 @@
 ---
-title: Goedkoopste boekhoudprogramma voor zzp'ers (2026)
-seo_title: Goedkoopste boekhoudprogramma zzp 2026 | BoekhoudMatch
+title: Goedkoopste boekhoudprogramma voor zzp'ers (2027)
+seo_title: Goedkoopste boekhoudprogramma zzp 2027 | BoekhoudMatch
 description: Wat is het goedkoopste boekhoudprogramma? Het goedkoopste pakket van 10 aanbieders op prijs, met de limieten erbij. Prijzen van de aanbieders zelf.
 crumb: Goedkoopste boekhoudprogramma
-updated: 2026-12-30
+updated: 2027-01-01
 published: 2026-10-16
 vendors: moneybird, rompslomp, moneymonk, snelstart, eboekhouden, tellow, silvasoft, informer, exact, jortt
 related:
@@ -11,7 +11,7 @@ related:
 - Beste boekhoudprogramma voor zzp'ers | /beste-boekhoudprogramma-zzp/
 - Boekhouden als zzp'er | /blog/boekhouden-als-zzper/
 ---
-Het goedkoopste pakket is niet altijd het goedkoopste voor jou. Wie over een limiet gaat, moet upgraden. Hieronder zie je per aanbieder het goedkoopste pakket mét de limiet. Alle prijzen komen van de prijspagina's van de aanbieders, gecontroleerd op {{datum}} (Informer op 11 oktober 2026).
+Het goedkoopste pakket is niet altijd het goedkoopste voor jou. Wie over een limiet gaat, moet upgraden. Hieronder zie je per aanbieder het goedkoopste pakket mét de limiet. Alle prijzen komen van de prijspagina's van de aanbieders, gecontroleerd op {{datum}} (Informer en Exact op 1 januari 2027).
 
 {{blok:cta}}
 

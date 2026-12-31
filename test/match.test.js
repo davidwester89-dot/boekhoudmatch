@@ -11,7 +11,7 @@ test('data: elke aanbieder heeft bron-URL van eigen domein, plannen met prijs, e
   for (const a of PAKKETTEN) {
     const host = new URL(a.site).hostname.replace(/^www\./, '');
     assert.ok(a.bronnen.length > 0, a.id);
-    for (const b of a.bronnen) assert.ok(new URL(b.url).hostname.endsWith(host), `${a.id} bron ${b.url} niet van eigen site`);
+    for (const b of a.bronnen) assert.ok(new URL(b.url).hostname.endsWith(host) || (a.id === 'exact' && new URL(b.url).hostname === 'support.reeleezee.nl'), `${a.id} bron ${b.url} niet van eigen site`);
     for (const p of a.plannen) assert.ok(typeof p.prijs === 'number' && p.prijs >= 0, `${a.id}/${p.id}`);
   }
   assert.equal(PAKKETTEN.length, 11); // 11-12-2026: Netto erbij
@@ -98,7 +98,7 @@ test('KOR: btw-aangifte is geen eis, dus geen btw-punten', () => {
 
 test('meerprijs bankkoppeling en prijs per factuur worden in de prijs meegeteld', () => {
   const inf = PAKKETTEN.find((p) => p.id === 'informer');
-  assert.equal(beoordeel(inf, inf.plannen[0], normaliseer({ ...basis, facturen: 2, uitgaven: 5 })).prijs, 16);
+  assert.equal(beoordeel(inf, inf.plannen[0], normaliseer({ ...basis, facturen: 2, uitgaven: 5 })).prijs, 17);
   const rs = PAKKETTEN.find((p) => p.id === 'rompslomp');
   assert.equal(beoordeel(rs, rs.plannen[0], normaliseer({ ...basis, facturen: 5, uitgaven: 5, bank: 'maakt-niet-uit' })).prijs, 7.5);
 });

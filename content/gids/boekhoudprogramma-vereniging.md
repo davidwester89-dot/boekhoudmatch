@@ -1,11 +1,11 @@
 ---
-title: Boekhoudprogramma voor een vereniging of stichting (2026)
+title: Boekhoudprogramma voor een vereniging of stichting (2027)
 seo_title: Boekhoudprogramma vereniging of stichting: ook gratis
 description: Boekhoudprogramma voor je vereniging of stichting: gratis voor een ANBI bij Informer, vanaf € 9,50 per maand bij e-Boekhouden. Vergelijk de prijzen.
 crumb: Boekhoudprogramma vereniging
 published: 2026-12-02
-updated: 2026-12-27
-checked: 2026-12-01
+updated: 2027-01-01
+checked: 2027-01-01
 related:
 - Gratis boekhoudprogramma | /gratis-boekhoudprogramma/
 - Boekhoudprogramma voor een vof | /boekhoudprogramma-vof/
@@ -23,10 +23,10 @@ Ben je penningmeester van een vereniging of stichting? Dan wil je contributie in
 
 Gratis kan in twee situaties:
 
-- **Je stichting heeft de ANBI-status:** dan is Informer Non-Profit Ambitie gratis. Normaal kost dat pakket € 23 per maand.
+- **Je stichting heeft de ANBI-status:** dan is Informer Non-Profit Ambitie gratis. Normaal kost dat pakket € 25 per maand.
 - **Je vereniging of stichting is net opgericht:** dan boekhoud je bij e-Boekhouden.nl gratis tot 15 maanden na de inschrijving bij de KVK. Daarna betaal je vanaf € 9,50 per maand voor Boekhouden.
 
-Een kleine stichting zonder ANBI-status is dus na de startperiode het goedkoopst uit met e-Boekhouden.nl Boekhouden: € 9,50 × 12 = € 114 per jaar. Bij Informer kost Non-Profit Start € 15 × 12 = € 180 per jaar, met maximaal 30 bankbetalingen per maand.
+Een kleine stichting zonder ANBI-status is dus na de startperiode het goedkoopst uit met e-Boekhouden.nl Boekhouden: € 9,50 × 12 = € 114 per jaar. Bij Informer kost Non-Profit Start € 16 × 12 = € 192 per jaar, met maximaal 30 bankbetalingen per maand.
 
 ## Wat heeft een vereniging nodig?
 
@@ -40,17 +40,17 @@ Een vereniging werkt anders dan een zzp'er. Je stuurt niet een paar facturen aan
 
 ## De opties op een rij
 
-Prijzen per maand, zoals de aanbieder ze op 1 december 2026 op de eigen site zet. Informer en Jortt noemen ze exclusief btw; e-Boekhouden.nl vermeldt dit bij deze prijzen niet.
+Prijzen per maand, zoals de aanbieder ze op 1 januari 2027 op de eigen site zet. Informer en Jortt noemen ze exclusief btw; e-Boekhouden.nl vermeldt dit bij deze prijzen niet.
 
 | Aanbieder | Pakket | Prijs p/m | Wat de aanbieder noemt |
 | --- | --- | --- | --- |
 | e-Boekhouden.nl | Boekhouden | € 9,50 | Onbeperkt boekingen, btw-aangifte en bankkoppeling, rapportages, beperkte ledenadministratie |
 | e-Boekhouden.nl | Ledenadministratie | € 8,50 | Onbeperkt leden, contributie innen via incasso, nieuwsbrieven, beperkt aantal boekingen |
 | e-Boekhouden.nl | Boekhouden + Leden | € 18,00 | Boekhouding plus volledige ledenadministratie, incasso en nieuwsbrieven, onbeperkt boekingen en leden |
-| Informer | Non-Profit Start | € 15 | 30 bankbetalingen per maand, 1 gebruiker (plus je boekhouder) |
-| Informer | Non-Profit Ambitie | € 23 | Onbeperkt bankbetalingen, 1 gebruiker (plus je boekhouder); gratis voor ANBI-stichtingen |
-| Informer | Non-Profit Groei | € 34 | 2 gebruikers, 2 administraties |
-| Informer | Non-Profit Totaal | € 45 | 3 gebruikers (plus 1 voor de boekhouder), 3 administraties |
+| Informer | Non-Profit Start | € 16 | 30 bankbetalingen per maand, 1 gebruiker (plus je boekhouder) |
+| Informer | Non-Profit Ambitie | € 25 | Onbeperkt bankbetalingen, 1 gebruiker (plus je boekhouder); gratis voor ANBI-stichtingen |
+| Informer | Non-Profit Groei | € 36 | 2 gebruikers, 2 administraties |
+| Informer | Non-Profit Totaal | € 48 | 3 gebruikers (plus 1 voor de boekhouder), 3 administraties |
 | Jortt | MKB | {{p:jortt/mkb}} | Voor een bv, vof, stichting of andere rechtsvorm; automatisch incasseren zit in Plus ({{p:jortt/plus}}) |
 
 Bij Informer kost de automatische bankkoppeling € 1 per maand extra per rekening. De andere aanbieders in onze vergelijking hebben geen apart pakket voor verenigingen op hun site staan. Dat wil niet zeggen dat het niet kan; vraag het in dat geval na bij de aanbieder.
@@ -63,7 +63,7 @@ Voor het bestuur, de kascontrole en de ALV staan de overzichten klaar, zoals de 
 
 ## Informer: gratis voor ANBI-stichtingen
 
-Informer richt zich met de Non-Profit-pakketten vooral op stichtingen. Heeft je stichting de ANBI-status, dan gebruik je het boekhoudprogramma gratis; normaal kost dat pakket € 23 per maand. Je koppelt je bank, waarna donaties en contributies automatisch binnenkomen en geboekt worden. Per project maak je een eigen categorie aan.
+Informer richt zich met de Non-Profit-pakketten vooral op stichtingen. Heeft je stichting de ANBI-status, dan gebruik je het boekhoudprogramma gratis; normaal kost dat pakket € 25 per maand. Je koppelt je bank, waarna donaties en contributies automatisch binnenkomen en geboekt worden. Per project maak je een eigen categorie aan.
 
 Een ANBI moet elk jaar de financiële cijfers publiceren in een vast format van de Belastingdienst. Informer biedt daarvoor een Excel-bestand met dat format en de vertaling van de grootboekrekeningen. Een ledenadministratie noemt Informer niet op de pagina.
 
@@ -88,7 +88,7 @@ Van de aanbieders die we vergelijken, hebben e-Boekhouden.nl en Informer een eig
 
 ### Wat kost een boekhoudprogramma voor een vereniging?
 
-Bij e-Boekhouden.nl kost Boekhouden € 9,50 per maand en Boekhouden + Leden € 18,00 per maand. Bij Informer begint Non-Profit Start bij € 15 per maand. Prijzen zoals de aanbieders ze op 1 december 2026 noemen.
+Bij e-Boekhouden.nl kost Boekhouden € 9,50 per maand en Boekhouden + Leden € 18,00 per maand. Bij Informer begint Non-Profit Start bij € 16 per maand. Prijzen zoals de aanbieders ze op 1 januari 2027 noemen.
 
 ### Is er een gratis boekhoudprogramma voor een stichting?
 

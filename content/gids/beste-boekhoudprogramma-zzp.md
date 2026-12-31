@@ -1,9 +1,9 @@
 ---
 title: Beste boekhoudprogramma voor zzp'ers in 2027
 seo_title: Beste boekhoudprogramma zzp 2027: top per situatie
-description: Welk boekhoudprogramma is het beste voor jou als zzp'er? Per situatie het goedkoopste passende pakket, met prijs en limiet. Bijgewerkt dec. 2026.
+description: Welk boekhoudprogramma is het beste voor jou als zzp'er? Per situatie het goedkoopste passende pakket, met prijs en limiet. Bijgewerkt jan. 2027.
 crumb: Beste boekhoudprogramma zzp
-updated: 2026-12-30
+updated: 2027-01-01
 published: 2026-10-10
 update: Alle prijzen opnieuw gecontroleerd en MoneyMonk toegevoegd. Rompslomp rekent per 1 november 2026 met nieuwe tarieven; die gebruiken we al.
 vendors: rompslomp, jortt, tellow, moneymonk
@@ -45,7 +45,7 @@ Tel dus eerst je eigen volume: elke factuur en elke bon levert ook een bankbetal
 
 ### 2. Btw-aangifte: direct indienen of zelf overtypen
 
-Bijna elk pakket rekent je btw uit. Het verschil zit in het indienen: rechtstreeks vanuit het programma, of zelf de bedragen overtypen bij de Belastingdienst. Aangifte en betaling moeten binnen zijn vóór het einde van de maand na het kwartaal (bijvoorbeeld 31 oktober 2026 voor het derde kwartaal).
+Bijna elk pakket rekent je btw uit. Het verschil zit in het indienen: rechtstreeks vanuit het programma, of zelf de bedragen overtypen bij de Belastingdienst. Aangifte en betaling moeten binnen zijn vóór het einde van de maand na het kwartaal (bijvoorbeeld 30 april 2027 voor het eerste kwartaal).
 
 Bij Tellow Gratis en Basis dien je zelf in; vanaf Plus ({{p:tellow/plus}}) kan het direct. Bij Rompslomp kan het vanaf Puur Factuur. Meer daarover lees je in [btw-aangifte vanuit je boekhoudprogramma](/btw-aangifte-boekhoudprogramma/).
 

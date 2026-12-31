@@ -137,6 +137,6 @@ ${faqHtml(faq)}
 export default {
   path, title: 'Boekhoudprogramma kiezen als zzp\'er | BoekhoudMatch', og: 'match', ogTitle: 'Welk boekhoudprogramma past bij jou?',
   description: `Welk boekhoudprogramma past bij jouw zzp-bedrijf? 8 vragen, ${PAKKETTEN.length} aanbieders, actuele prijzen en eerlijk uitgelegd waarom. Gratis, zonder account.`,
-  crumb: 'Boekhoudprogramma kiezen', body, scripts: ['/js/kiezen.js', '/js/video.js'], updated: '2026-12-22', stamp: { updated: '2026-12-22' }, // 22-12: AEO, twee FAQ's. 17-12: Awin weg uit FAQ. 15-12: FAQ noemt partnerprogramma Netto
-  schema: [{ ...webApp({ name: 'Boekhoudprogramma-match', url: SITE.domain + path, description: 'Vind het boekhoudprogramma dat bij je onderneming past.' }), dateModified: '2026-12-22' }, faqSchema(faq), videoSchema],
+  crumb: 'Boekhoudprogramma kiezen', body, scripts: ['/js/kiezen.js', '/js/video.js'], updated: '2027-01-01', stamp: { updated: '2027-01-01' }, // 1-1: prijzen Informer en Exact in de match. 22-12: AEO, twee FAQ's. 17-12: Awin weg uit FAQ. 15-12: FAQ noemt partnerprogramma Netto
+  schema: [{ ...webApp({ name: 'Boekhoudprogramma-match', url: SITE.domain + path, description: 'Vind het boekhoudprogramma dat bij je onderneming past.' }), dateModified: '2027-01-01' }, faqSchema(faq), videoSchema],
 };

@@ -73,11 +73,11 @@ test('aanbiederpagina Informer/Exact: bronlink zonder btn/sponsored/partnernoot;
     assert.equal(html.split(NOOT_HTML).length - 1, 0, id);
     assert.doesNotMatch(html, /<p class="pnoot">/);
 
-    const datum = id === 'exact' ? '2026-12-28' : '2026-11-18';
+    const datum = '2027-01-01'; // jaarwissel: nieuwe prijzen, gecontroleerd op dezelfde dag
     assert.equal(p.updated, datum);
     assert.equal(p.stamp.updated, datum);
     assert.equal(p.stamp.checked, checked(byId[id]));
-    assert.notEqual(p.stamp.checked, datum);
+    assert.equal(p.stamp.checked, datum);
     assert.equal(p.schema.find((s) => s['@type'] === 'Service').mainEntityOfPage.dateModified, datum);
   }
 });

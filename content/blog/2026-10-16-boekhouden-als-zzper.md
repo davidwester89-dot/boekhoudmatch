@@ -3,7 +3,7 @@ title: Boekhouden als zzp'er: zo doe je het
 seo_title: Boekhouden als zzp'er: zo doe je het in 5 stappen
 description: Hoe moet je boekhouden als zzp'er? In 5 stappen: wat je bijhoudt, btw-aangifte, bewaarplicht, zakelijke rekening en een passend boekhoudprogramma.
 date: 2026-10-16
-updated: 2026-11-24
+updated: 2027-01-01
 checked: 2026-10-16
 tools: /boekhoudprogramma-kiezen/, /boekhoudprogramma-vergelijken/
 sources:
@@ -41,10 +41,10 @@ De meeste zzp'ers doen per kwartaal btw-aangifte. Aangifte en betaling moeten op
 
 | Tijdvak | Uiterlijk binnen |
 |---|---|
-| 3e kwartaal 2026 | 31 oktober 2026 |
 | 4e kwartaal 2026 | 31 januari 2027 |
+| 1e kwartaal 2027 | 30 april 2027 |
 
-Beide data vallen in een weekend, dus regel het eerder. Je verwerkt per kwartaal de btw op je verkoopfacturen en trekt de btw op je zakelijke inkopen af. Zonder overzicht van je in- en verkopen lukt dat niet; daarom is stap 1 zo belangrijk. Hoe de aangifte werkt, lees je in [btw-aangifte doen als zzp'er](/blog/btw-aangifte-doen-zzp/). Welke pakketten de aangifte voor je klaarzetten, staat in [btw-aangifte vanuit je boekhoudprogramma](/btw-aangifte-boekhoudprogramma/). Valt je omzet laag uit, bekijk dan de [KOR](/kor-boekhoudprogramma/).
+31 januari 2027 valt op een zondag, dus regel het eerder. Je verwerkt per kwartaal de btw op je verkoopfacturen en trekt de btw op je zakelijke inkopen af. Zonder overzicht van je in- en verkopen lukt dat niet; daarom is stap 1 zo belangrijk. Hoe de aangifte werkt, lees je in [btw-aangifte doen als zzp'er](/blog/btw-aangifte-doen-zzp/). Welke pakketten de aangifte voor je klaarzetten, staat in [btw-aangifte vanuit je boekhoudprogramma](/btw-aangifte-boekhoudprogramma/). Valt je omzet laag uit, bekijk dan de [KOR](/kor-boekhoudprogramma/).
 
 ## 3. Bewaar je administratie
 

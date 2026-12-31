@@ -21,7 +21,7 @@ export const VOORBEELDEN = [
 ];
 export const matchUrl = (a) => '/boekhoudprogramma-kiezen/?' + new URLSearchParams({ rechtsvorm: a.rechtsvorm, facturen: a.facturen, uitgaven: a.uitgaven, btw: a.btw, bank: a.bank, offertes: a.extra.includes('offertes') ? '1' : '0', uren: a.extra.includes('uren') ? '1' : '0', ib: a.ib, budget: a.budget === Infinity ? 'geen' : String(a.budget) }).toString();
 // Homepage: opbouw en tekst in src/home.mjs.
-const HOME_UPD = '2026-12-30'; // 30-12: prijslijst telt alleen facturen en bonnen. 29-12: bon rekent met 2027. Eerder 27-12: nieuwe opbouw en stijl
+const HOME_UPD = '2027-01-01'; // 1-1: prijzen Informer en Exact. 30-12: prijslijst telt alleen facturen en bonnen. 29-12: bon rekent met 2027. Eerder 27-12: nieuwe opbouw en stijl
 export const home = {
   path: '/',
   title: 'Boekhoudprogramma zzp: welk pakket past? | BoekhoudMatch',
@@ -96,8 +96,8 @@ export const bronnen = {
   path: '/bronnen/',
   title: 'Bronnen en cijfers 2027 | BoekhoudMatch',
   description: 'Alle bedragen en prijzen die onze tools gebruiken, met officiële bron en controledatum: inkomstenbelasting 2027 en 2026, zelfstandigenaftrek, Zvw en btw.',
-  crumb: 'Bronnen en cijfers', updated: '2026-12-29',
-  stamp: { checked: [CHECKED, ...PAKKETTEN.map((a) => a.gecontroleerd || PCHECKED)].sort()[0], updated: '2026-12-29' },
+  crumb: 'Bronnen en cijfers', updated: '2027-01-01',
+  stamp: { checked: [CHECKED, ...PAKKETTEN.map((a) => a.gecontroleerd || PCHECKED)].sort()[0], updated: '2027-01-01' },
   // CollectionPage i.p.v. WebPage: layout heeft al Organization+WebSite, geen tweede WebPage. SEO-les 19-11: lastmod-lift vereist dateModified.
   schema: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Bronnen en cijfers', url: SITE.domain + '/bronnen/', dateModified: '2026-12-29', inLanguage: 'nl-NL' }],
   body: `
@@ -121,7 +121,7 @@ ${sourceList(['minimumloon_2027', 'minimumloon_2026', 'rechtsvermoeden_2027'], S
 <p>Voor de gids <a href="/bankkoppeling-boekhoudprogramma/">bankkoppeling in je boekhoudprogramma</a>.</p>
 <ul class="sources"><li><a href="https://kennisplein.snelstart.nl/klanten/s/article/de-nieuwe-generatie-bankkoppeling-via-psd2" rel="noopener">SnelStart Kennisplein – Een bankkoppeling maken</a></li><li><a href="https://kennisplein.snelstart.nl/klanten/s/article/een-uitgebreide-bankkoppeling-maken" rel="noopener">SnelStart Kennisplein – Een standaard of een uitgebreide bankkoppeling</a></li><li><a href="https://helpcenter.moneybird.nl/nl/articles/208068-bankkoppeling-via-ponto" rel="noopener">Moneybird Kennisbank – Bankkoppeling via Ponto</a></li><li><a href="https://helpcenter.moneybird.nl/nl/articles/208119-bankkoppeling-rabobank" rel="noopener">Moneybird Kennisbank – Bankkoppeling Rabobank</a></li></ul>
 <h2>Wijzigingen</h2>
-<ul><li>29 december 2026: belastingregels, minimumloon en Zvw-bijdrage voor 2027 toegevoegd.</li><li>24 november 2026: Silvasoft-bronnen voor de proefperiode toegevoegd (home en gratis uitproberen).</li><li>19 oktober 2026: minimumloon 2026 (Rijksoverheid) en bankkoppelingen per bank (SnelStart, Moneybird) als bron toegevoegd.</li><li>11 oktober 2026: Informer MKB Basis aangepast naar € 34 p/m, zoals op informer.nl/prijzen staat.</li><li>10 oktober 2026: de energietools (einde salderen en thuisbatterij) en hun bronnen verwijderd; ze vielen buiten het zzp-thema.</li><li>10 oktober 2026: MoneyMonk toegevoegd (prijzen van moneymonk.nl). Alle prijzen opnieuw gecontroleerd; geen wijzigingen.</li><li>10 oktober 2026: Silvasoft toegevoegd als 9e aanbieder (prijzen en functies van silvasoft.nl).</li><li>9 oktober 2026: nieuw design en blog.</li><li>8 oktober 2026: eerste versie. Rompslomp: tarieven per 1 november 2026.</li></ul>`,
+<ul><li>1 januari 2027: nieuwe prijzen van Informer en Exact verwerkt.</li><li>29 december 2026: belastingregels, minimumloon en Zvw-bijdrage voor 2027 toegevoegd.</li><li>24 november 2026: Silvasoft-bronnen voor de proefperiode toegevoegd (home en gratis uitproberen).</li><li>19 oktober 2026: minimumloon 2026 (Rijksoverheid) en bankkoppelingen per bank (SnelStart, Moneybird) als bron toegevoegd.</li><li>11 oktober 2026: Informer MKB Basis aangepast naar € 34 p/m, zoals op informer.nl/prijzen staat.</li><li>10 oktober 2026: de energietools (einde salderen en thuisbatterij) en hun bronnen verwijderd; ze vielen buiten het zzp-thema.</li><li>10 oktober 2026: MoneyMonk toegevoegd (prijzen van moneymonk.nl). Alle prijzen opnieuw gecontroleerd; geen wijzigingen.</li><li>10 oktober 2026: Silvasoft toegevoegd als 9e aanbieder (prijzen en functies van silvasoft.nl).</li><li>9 oktober 2026: nieuw design en blog.</li><li>8 oktober 2026: eerste versie. Rompslomp: tarieven per 1 november 2026.</li></ul>`,
 };
 
 // Datum van de laatste inhoudelijke wijziging van /over/ (los van SITE.updated): lastmod in de sitemap.
