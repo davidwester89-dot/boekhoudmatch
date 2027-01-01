@@ -23,7 +23,7 @@ sources:
 - Internetconsultatie: Concept memorie van toelichting Zelfstandigenwet, § 11.1 Inwerkingtreding (pdf) | https://www.internetconsultatie.nl/verduidelijkingzelfstandigenwet/document/16199
 - Belastingdienst: Wanneer is sprake van loondienst? | https://www.belastingdienst.nl/wps/wcm/connect/nl/arbeidsrelaties/content/wanneer-is-sprake-van-loondienst
 ---
-Schijnzelfstandigheid is in 2027 voor zzp'ers geen ver-van-je-bed-show meer. Je werkt als zelfstandige, maar in de praktijk lijkt het op loondienst. De Belastingdienst handhaaft daar sinds 2025 weer op. En sinds 31 december 2026 geldt een nieuwe regel voor zzp'ers met een laag uurtarief. In 2027 ligt de grens op € 39 per uur.
+Schijnzelfstandigheid is in 2027 voor zzp'ers geen ver-van-je-bedshow meer. Je werkt als zelfstandige, maar in de praktijk lijkt het op loondienst. De Belastingdienst handhaaft daar sinds 2025 weer op. En sinds 31 december 2026 geldt een nieuwe regel voor zzp'ers met een laag uurtarief. In 2027 ligt de grens op € 39 per uur.
 
 Hier lees je wat er nu geldt, wat er nog komt en wat je zelf kunt doen.
 
@@ -43,7 +43,7 @@ In 2025 legde de Belastingdienst nog geen boetes op voor schijnzelfstandigheid. 
 
 Verzuimboetes legt de Belastingdienst nog niet op. Dat zijn boetes waarvoor geen opzet of grove schuld nodig is.
 
-## Wat verandert er op 1 januari 2027?
+## Wat verandert er in 2027?
 
 Eerst zouden verzuimboetes vanaf 1 januari 2027 weer mogelijk zijn. De Tweede Kamer vroeg in december 2026 om uitstel, en het kabinet voert dat uit. Dat betekent:
 
@@ -86,8 +86,8 @@ Ook fiscaal is er in 2027 het nodige veranderd. Dat lees je in [Belastingplan 20
 
 1. **Kijk naar je opdrachtgevers.** Werk je lang voor één opdrachtgever, op vaste tijden en onder zijn leiding? Bespreek dan samen hoe jullie werken. De Belastingdienst zegt dat opdrachtgever en opdrachtnemer dat samen beoordelen, en ook regelmatig opnieuw.
 2. **Bepaal je eigen tarief.** Zit je onder of rond de € 39 per uur, reken dan na of dat tarief klopt. Kijk met de [netto-inkomencalculator](/zzp-netto-inkomen/) wat er na belasting overblijft.
-3. **Werk met een modelovereenkomst? Werk er dan ook naar.** De Belastingdienst beoordeelt sinds 6 september 2024 geen nieuwe modelovereenkomsten meer. Bestaande blijven in principe geldig tot en met 31 december 2029, maar alleen als je echt werkt zoals erin staat.
-4. **Laat je opdrachtgever de webmodule invullen.** De Webmodule Beoordeling Arbeidsrelatie van het ministerie van SZW is bedoeld voor opdrachtgevers. De uitkomst is een aanwijzing, geen oordeel. Twijfel je allebei, dan kan je opdrachtgever een verzoek om vooroverleg doen bij de Belastingdienst.
+3. **Werk je met een modelovereenkomst? Werk er dan ook naar.** De Belastingdienst beoordeelt sinds 6 september 2024 geen nieuwe modelovereenkomsten meer. Bestaande blijven in principe geldig tot en met 31 december 2029, maar alleen als je echt werkt zoals erin staat.
+4. **Laat je opdrachtgever de webmodule invullen.** De Webmodule Beoordeling Arbeidsrelatie van het ministerie van SZW is bedoeld voor opdrachtgevers. De uitkomst is een aanwijzing, geen oordeel. Twijfelen jullie allebei, dan kan je opdrachtgever een verzoek om vooroverleg doen bij de Belastingdienst.
 5. **Houd je administratie op orde.** Bewaar offertes, facturen, contracten en je uren. Daarmee laat je zien dat je zelfstandig werkt. Lees hoe in [urenregistratie voor zzp'ers](/urenregistratie-zzp/) en [bewaarplicht administratie](/blog/bewaarplicht-administratie-zzp/). Zoek je een boekhoudprogramma dat hierbij helpt, doe dan de [boekhoudmatch](/boekhoudprogramma-kiezen/).
 
 ## Veelgestelde vragen
@@ -102,4 +102,4 @@ Ja. Het rechtsvermoeden geldt sinds 31 december 2026. De grens is in 2027 € 39
 
 ### Moet ik mijn tarief verhogen naar € 39?
 
-Dat hoeft niet. De wet stelt geen minimumtarief, het gaat om een vermoeden. Het geeft je wel een sterkere positie als je eigenlijk als werknemer werkt.
+Dat hoeft niet. De wet stelt geen minimumtarief; het gaat om een vermoeden. Het geeft je wel een sterkere positie als je eigenlijk als werknemer werkt.
