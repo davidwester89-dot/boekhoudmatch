@@ -87,7 +87,7 @@ Zoek je een goedkoop boekhoudprogramma als zzp'er? Lees dan ook [goedkoopste boe
 
 ### Vanaf € 25: meer gebruikers en rekeningen
 
-Hier verdwijnen bij de meeste aanbieders de laatste limieten. Je krijgt vaak meer gebruikers en meer gekoppelde bankrekeningen. Dat is vooral nuttig bij veel bankbetalingen, bijvoorbeeld met een webshop, of als je met meer mensen in de administratie werkt. Waar je bij een webshop op let bij koppelingen, btw en OSS, lees je in [boekhoudprogramma webshop](/blog/boekhoudprogramma-webshop/).
+Hier verdwijnen bij de meeste aanbieders de laatste limieten. Je krijgt vaak meer gebruikers en meer gekoppelde bankrekeningen. Dat is vooral nuttig bij veel bankbetalingen, bijvoorbeeld met een webshop, of als je met meerdere mensen in de administratie werkt. Waar je bij een webshop op let bij koppelingen, btw en OSS, lees je in [boekhoudprogramma webshop](/blog/boekhoudprogramma-webshop/).
 
 ## Zijn de kosten van een boekhoudprogramma aftrekbaar?
 

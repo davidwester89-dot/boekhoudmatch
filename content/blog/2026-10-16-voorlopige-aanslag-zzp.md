@@ -41,7 +41,7 @@ Wijzigen is niet verplicht, maar wel verstandig als je winst duidelijk anders ui
 - je stopt dit jaar met je onderneming (stakingswinst kan je inkomen verhogen);
 - je inkomsten uit loondienst of je hypotheekrente veranderen.
 
-Let ook op wetswijzigingen. Daalt een aftrekpost, zoals de zelfstandigenaftrek, dan stijgt je belastbare winst. Lees in [Belastingplan 2027 voor zzp'ers](/blog/belastingplan-2027-zzp/) wat er volgend jaar verandert.
+Let ook op wetswijzigingen. Daalt een aftrekpost, zoals de zelfstandigenaftrek, dan stijgt je belastbare winst. Lees in [Belastingplan 2027 voor zzp'ers](/blog/belastingplan-2027-zzp/) wat er in 2027 verandert.
 
 ## Hoe voorkom je belastingrente?
 
