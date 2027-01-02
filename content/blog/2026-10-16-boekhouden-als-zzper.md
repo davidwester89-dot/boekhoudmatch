@@ -3,7 +3,7 @@ title: Boekhouden als zzp'er: zo doe je het
 seo_title: Boekhouden als zzp'er: zo doe je het in 5 stappen
 description: Hoe moet je boekhouden als zzp'er? In 5 stappen: wat je bijhoudt, btw-aangifte, bewaarplicht, zakelijke rekening en een passend boekhoudprogramma.
 date: 2026-10-16
-updated: 2027-01-01
+updated: 2027-01-02
 checked: 2026-10-16
 tools: /boekhoudprogramma-kiezen/, /boekhoudprogramma-vergelijken/
 sources:
@@ -25,7 +25,7 @@ De Belastingdienst rekent alles wat je over je bedrijf vastlegt tot je administr
 - bankafschriften
 - contracten en andere afspraken met klanten
 - je agenda en berichten zoals e-mails
-- je kilometers met een zakelijke auto, als je die hebt
+- je zakelijke kilometers, ook met je eigen auto of fiets: daar hoort een [kilometervergoeding](/blog/kilometervergoeding-zzp/) bij
 
 Waarom dit ertoe doet: is je administratie niet volledig, dan kan de Belastingdienst je omzet en winst zelf vaststellen. Ben je het daar niet mee eens, dan moet jij bewijzen dat het niet klopt. Dat heet omkering van de bewijslast. Zonder goede administratie kun je ook geen gebruik maken van regelingen zoals de KOR.
 

@@ -9,7 +9,7 @@ export const REGELS = [
   [/^\/blog\/$/, 'blog'], [/^\/(gidsen|bronnen)\/$/, 'gidsen'], [/^\/contact\//, 'contact'], [/^\/(privacy|disclaimer|voorwaarden)\//, 'privacy'],
   [/^\/over\//, 'pakket'], [/boekhoudprogramma-kiezen/, 'pakket'], [/boekhoudprogramma-vergelijken/, 'vergelijken'], [/-vs-/, paar], [/-vs-|alternatief/, 'versus'],
   [/salderen|belastingplan|schijnzelf/, 'jaar2027'], [/bankkoppeling|zakelijke-rekening/, 'bank'], [/peppol|e-factuur/, 'peppol'], [/webshop/, 'webshop'],
-  [/bewaarplicht/, 'ordners'], [/btw|kor-/, 'btw'], [/voorschotfactuur|factuur/, 'factuur'], [/uren|uurtarief/, 'uren'], [/overstap/, 'overstap'],
+  [/bewaarplicht/, 'ordners'], [/kilometer/, 'rekenen'], [/btw|kor-/, 'btw'], [/voorschotfactuur|factuur/, 'factuur'], [/uren|uurtarief/, 'uren'], [/overstap/, 'overstap'],
   [/inkomen|inkomstenbelasting|voorlopige|kia/, 'inkomen'], [/kost|gratis|prijs/, 'kosten'], [/terugverdien/, 'rekenen'],
   [/boekhouden-als|wat-is-boekhouden|waarom/, 'ordners'], [/vereniging|vof|-bv/, 'ordners'], [/beste/, 'vergelijken'], [PAKKET, 'pakket'], [/^\//, 'pakket'],
 ];
