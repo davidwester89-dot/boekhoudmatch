@@ -4,7 +4,7 @@ seo_title: Bankkoppeling boekhoudprogramma: per pakket | BoekhoudMatch
 description: Automatische bankkoppeling of zelf importeren? SnelStart koppelt de Rabobank in elk pakket, Moneybird vanaf Groei. Per aanbieder wat het extra kost.
 crumb: Bankkoppeling
 published: 2026-10-23
-updated: 2027-01-01
+updated: 2027-01-02
 vendors: moneybird, informer, silvasoft, moneymonk, rompslomp
 sources:
 - SnelStart Kennisplein: een bankkoppeling maken | https://kennisplein.snelstart.nl/klanten/s/article/de-nieuwe-generatie-bankkoppeling-via-psd2
@@ -61,22 +61,22 @@ Bij de andere aanbieders zie je hierboven vanaf welk pakket de koppeling werkt.
 
 ## SnelStart koppelen met de Rabobank
 
-De standaard bankkoppeling van SnelStart is gratis en zit in elk pakket, vanaf inOrde. Je maakt hem in een online administratie, in twee stappen:
+De standaardbankkoppeling van SnelStart is gratis en zit in elk pakket, vanaf inOrde. Je maakt hem in een online administratie, in twee stappen:
 
 1. **Klantonderzoek.** SnelStart controleert eerst wie je bent. Zet vooraf je bedrijfsgegevens goed, zoals je KVK- en btw-nummer. De beoordeling duurt maximaal 7 werkdagen.
 2. **Koppeling activeren.** Daarna kies je je rekening. Transacties van vóór die dag haal je op met "historische transacties ophalen".
 
-Bij de Rabobank, ING en Knab kun je ook de uitgebreide koppeling van je bank kiezen. Daarmee koppel je ook je zakelijke spaarrekening. SnelStart rekent er niets voor, je bank misschien wel. Bij ING en ABN AMRO werkt de standaard koppeling op dezelfde manier. Let op: met een actieve koppeling kun je geen bankafschriften meer handmatig inlezen.
+Bij de Rabobank, ING en Knab kun je ook de uitgebreide koppeling van je bank kiezen. Daarmee koppel je ook je zakelijke spaarrekening. SnelStart rekent er niets voor, je bank misschien wel. Bij ING en ABN AMRO werkt de standaardkoppeling op dezelfde manier. Let op: met een actieve koppeling kun je geen bankafschriften meer handmatig inlezen.
 
 ## Moneybird: automatische bankkoppeling instellen
 
-Bij Moneybird koppel je je bank via Ponto, vanaf het pakket Groei. Ponto heeft een PSD2-vergunning van de Belgische Nationale Bank. Je gaat naar Instellingen > Bank > Rekeningen, klikt op "Toevoegen" en kiest via "Koppel een andere bank" voor "Koppel een bestaande rekening". Via Ponto kunnen onder meer ABN AMRO, ING en Rabobank. Bij de Rabobank lukt het alleen met Rabo Business Banking. Spaarrekeningen gaan via Ponto alleen bij Knab.
+Bij Moneybird koppel je je bank via Ponto, vanaf het pakket Groei. Ponto heeft een PSD2-vergunning van de Belgische Nationale Bank. Je gaat naar Instellingen > Bank > Rekeningen, klikt op "Toevoegen" en kiest via "Koppel een andere bank" voor "Koppel een bestaande rekening". Via Ponto koppel je onder meer ABN AMRO, ING en Rabobank. Bij de Rabobank lukt het alleen met Rabo Business Banking. Spaarrekeningen gaan via Ponto alleen bij Knab.
 
 De koppeling zit in je pakket. Wil je ook betalingen vanuit Moneybird starten, dan betaal je € 1 per rekening per maand en € 0,03 per betaling (excl. btw).
 
 ## Elke 180 dagen opnieuw toestemming geven
 
-Een PSD2-koppeling blijft niet eeuwig staan. Bij de standaard koppeling van SnelStart geef je elke 180 dagen opnieuw toestemming; tien dagen vooraf krijg je een mail. Bij Moneybird verloopt de Ponto-koppeling bij veel banken na 180 dagen, en je krijgt 16, 7 en 1 dag vooraf een mail. Komen er geen transacties meer binnen? Dan is opnieuw toestemming geven vaak de oplossing. Dat duurt een paar minuten. De uitgebreide koppeling van je bank bij SnelStart hoef je niet te verlengen.
+Een PSD2-koppeling blijft niet eeuwig staan. Bij de standaardkoppeling van SnelStart geef je elke 180 dagen opnieuw toestemming; tien dagen vooraf krijg je een mail. Bij Moneybird verloopt de Ponto-koppeling bij veel banken na 180 dagen, en je krijgt 16, 7 en 1 dag vooraf een mail. Komen er geen transacties meer binnen? Dan is opnieuw toestemming geven vaak de oplossing. Dat duurt een paar minuten. De uitgebreide koppeling van je bank bij SnelStart hoef je niet te verlengen.
 
 ## Wat kost het echt?
 
@@ -110,7 +110,7 @@ Een verbinding tussen je boekhoudprogramma en je zakelijke rekening, waardoor je
 
 ### Heeft SnelStart een koppeling met de Rabobank?
 
-Ja. De standaard bankkoppeling werkt met zakelijke betaalrekeningen bij de Rabobank en zit gratis in je pakket. Voor je spaarrekening kies je de uitgebreide koppeling van de Rabobank; daar kan de bank kosten voor rekenen.
+Ja. De standaardbankkoppeling werkt met zakelijke betaalrekeningen bij de Rabobank en zit gratis in je pakket. Voor je spaarrekening kies je de uitgebreide koppeling van de Rabobank; daar kan de bank kosten voor rekenen.
 
 ### Heeft Moneybird een automatische bankkoppeling?
 
