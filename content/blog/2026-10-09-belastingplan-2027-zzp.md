@@ -3,7 +3,7 @@ title: Belastingplan 2027: dit verandert er voor zzp'ers
 seo_title: Belastingplan 2027 voor zzp'ers: dit verandert er
 description: Aangenomen: lagere zelfstandigenaftrek, startersaftrek bijna weg, hogere tarieven en € 0,25 per kilometer: het Belastingplan 2027 voor zzp'ers.
 date: 2026-10-09
-updated: 2026-12-29
+updated: 2027-01-02
 tools: /zzp-netto-inkomen/, /zzp-uurtarief/, /boekhoudprogramma-kiezen/
 sources:
 - Rijksoverheid: Prinsjesdag, Belastingplan 2027 | https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/belastingplan
@@ -63,7 +63,7 @@ De heffingskortingen stijgen dus ook iets. Of je er per saldo op vooruitgaat of 
 
 ## Kilometervergoeding: € 0,25 in plaats van € 0,23
 
-Rijd je met je privéauto voor je bedrijf? Dan mag je per zakelijke kilometer een vast bedrag aftrekken van je winst. Dat bedrag gaat van € 0,23 naar € 0,25 per kilometer, met terugwerkende kracht tot 1 januari 2026. Dat staat nu in de wet.
+Rijd je met je privéauto voor je bedrijf? Dan mag je per zakelijke kilometer een vast bedrag aftrekken van je winst. Dat bedrag gaat van € 0,23 naar € 0,25 per kilometer, met terugwerkende kracht tot 1 januari 2026. Dat staat nu in de wet. Wat je aan je klant mag rekenen en hoe het met de btw zit, lees je bij [kilometervergoeding voor zzp'ers](/blog/kilometervergoeding-zzp/).
 
 **Tip:** houd een kilometeradministratie bij (datum, adres, doel en aantal kilometers). Zonder rittenregistratie is de aftrek lastig te onderbouwen.
 
@@ -82,4 +82,4 @@ Rijd je met je privéauto voor je bedrijf? Dan mag je per zakelijke kilometer ee
 4. **Starter? Plan je investeringen.** Over 2026 kun je de startersaftrek nog gebruiken. Kijk ook of een investering die je toch al van plan was, nog in 2026 past. Overleg bij twijfel met een adviseur.
 5. **Houd je uren en kilometers bij.** Het urencriterium van 1.225 uur blijft de sleutel tot de zelfstandigenaftrek, en een rittenregistratie maakt de kilometeraftrek makkelijk.
 
-Een goed boekhoudprogramma helpt hierbij: veel pakketten houden je uren en kilometers bij en laten zien hoeveel je opzij moet zetten. Met de [boekhoudmatch](/boekhoudprogramma-kiezen/) zie je in 8 vragen welk pakket bij je past.
+Een goed boekhoudprogramma helpt hierbij: in veel pakketten houd je je uren bij en zie je hoeveel btw je opzij moet zetten. Met de [boekhoudmatch](/boekhoudprogramma-kiezen/) zie je in 8 vragen welk pakket bij je past.
