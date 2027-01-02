@@ -70,7 +70,7 @@ ${volgendeStap([['Uurtarief berekenen', '/zzp-uurtarief/'], ['Urenregistratie vo
 export default {
   path,
   title: 'Zzp bruto netto berekenen 2027 | BoekhoudMatch', og: 'netto', ogTitle: 'Zzp bruto netto berekenen (2027)',
-  description: 'Van bruto winst naar netto per maand als zzp\'er in 2027 of 2026: met zelfstandigenaftrek, mkb-winstvrijstelling en Zvw. Plus hoeveel je moet reserveren.',
+  description: 'Van brutowinst naar netto per maand als zzp\'er in 2027 of 2026: met zelfstandigenaftrek, mkb-winstvrijstelling en Zvw. Plus hoeveel je moet reserveren.',
   crumb: 'Netto-inkomen zzp', updated: NETTO_UPDATED, stamp: { updated: NETTO_UPDATED },
   body,
   scripts: ['/js/zzpnetto.js'],
